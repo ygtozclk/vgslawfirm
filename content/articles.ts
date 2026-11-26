@@ -342,6 +342,315 @@ This content is for general informational purposes only and does not constitute 
     },
   },
   {
+    slug: 'keytruda-sgk-karsiliyor-mu',
+    categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
+    featured: false,
+    drugName: { tr: 'Keytruda (Pembrolizumab)', en: 'Keytruda (Pembrolizumab)' },
+    readingTime: 8,
+    author: 'Av. Barış Ürün',
+    authorSlug: 'baris-urun',
+    authorTitle: 'Avukat',
+    authorBar: 'Ankara Barosu',
+    publishedAt: '2026-11-26',
+    related: {
+      articles: ['enhertu-sgk-karsiliyor-mu', 'prexet-sgk-karsiliyor-mu'],
+      kararlar: [
+        'mide-kanseri-keytruda-idare-mahkemesi-karari',
+        'meme-kanseri-keytruda-idare-mahkemesi-karari',
+      ],
+    },
+    tr: {
+      title: "Keytruda (Pembrolizumab) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
+      summary:
+        "Keytruda'nın SGK tarafından hangi kanser türlerinde karşılandığı, ödeme kapsamı dışında kalan kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      content: `
+**Keytruda (pembrolizumab)**, Türkiye'de en sık reçete edilen immünoterapi ilaçlarından biridir. SGK, Temmuz 2025'te Keytruda'yı belirli endikasyonlarda geri ödeme kapsamına almıştır. Ancak bu kapsam sınırlıdır: ilaç **yalnızca Sağlık Uygulama Tebliği'nde (SUT) sayılan kanser türlerinde ve koşullarda** SGK tarafından karşılanmakta, ruhsatlı olduğu diğer pek çok kullanımda ise ödeme yapılmamaktadır. Bu yazıda Keytruda'nın hangi durumlarda karşılandığını, hangi durumlarda karşılanmadığını, güncel fiyatını ve ödeme yapılmadığında izlenebilecek hukuki yolu ele alıyoruz.
+
+## Keytruda (Pembrolizumab) Nedir?
+
+Keytruda, bağışıklık sisteminin kanser hücrelerini tanımasını engelleyen **PD-1** reseptörünü bloke eden bir immünoterapi ilacıdır. Ruhsat sahibi Merck Sharp & Dohme'dir ve Türkiye'de 2016 yılından bu yana ruhsatlıdır. Türkiye ruhsatı kapsamındaki başlıca kullanım alanları şunlardır:
+
+- Malign melanom
+- Küçük hücreli dışı akciğer kanseri (KHDAK)
+- Üçlü negatif meme kanseri
+- Baş-boyun yassı hücreli kanseri
+- Ürotelyal (mesane) kanser
+- Böbrek kanseri
+- Yemek borusu (özofagus) kanseri
+- Kolorektal kanser ve MSI-H/dMMR tümörler
+- Klasik Hodgkin lenfoma
+
+Bu listedeki her kullanım ruhsatlıdır, ancak **ruhsatlı olmak SGK'nın ödeme yapacağı anlamına gelmez.** Geri ödeme yalnızca SUT'ta ayrıca tanımlanan durumlarda yapılır.
+
+## SGK Keytruda'yı Hangi Durumlarda Karşılıyor?
+
+Temmuz 2025'ten itibaren SGK, Keytruda'yı aşağıdaki kullanımlarda SUT'ta belirlenen koşullarla karşılamaktadır:
+
+| Kullanım | Başlıca koşullar |
+|---|---|
+| Metastatik yassı hücreli olmayan KHDAK, birinci basamak | Platin ve pemetreksed ile birlikte; PD-L1 %50'nin altında; EGFR, ALK, ROS1 değişikliği yok |
+| Metastatik yassı hücreli KHDAK, birinci basamak | Karboplatin ve paklitaksel ile birlikte; PD-L1 %50'nin altında |
+| Metastatik KHDAK, birinci basamak, tek başına | PD-L1 %50 ve üzeri |
+| Erken evre yüksek riskli üçlü negatif meme kanseri | Ameliyat öncesi kemoterapi ile birlikte ve ameliyat sonrasında |
+| Metastatik veya ameliyat edilemeyen nüks üçlü negatif meme kanseri, birinci basamak | PD-L1 CPS ≥10; kemoterapi ile birlikte |
+| Nazofarenks dışı baş-boyun yassı hücreli kanser, birinci basamak | PD-L1 CPS ≥1; süre sınırı ile |
+
+Bu kullanımlarda ayrıca genel koşullar aranır: hastanın genel durumunun tedaviye elverişli olması (ECOG 0-1), tedavinin tıbbi onkoloji uzmanınca sağlık kurulu raporuna dayanılarak reçete edilmesi ve SUT'ta belirlenen kür veya süre sınırlarına uyulması.
+
+## SGK Keytruda'yı Hangi Durumlarda Karşılamıyor?
+
+Yukarıdaki tabloda yer almayan **tüm kullanımlar** SGK ödeme kapsamı dışındadır. Uygulamada en sık karşılaşılan durumlar şunlardır:
+
+- **Mide kanseri**, yemek borusu kanseri, mesane kanseri, böbrek kanseri, melanom ve kolorektal kanser gibi ruhsatlı ancak SUT'ta ödeme koşulu tanımlanmamış endikasyonlar,
+- SUT'ta sayılan bir kanser türünde, ancak **PD-L1 değeri, tedavi basamağı veya kombinasyon** koşulunun sağlanmadığı durumlar,
+- SUT'ta öngörülen **kür veya süre sınırının aşılması** gereken durumlar,
+- Ruhsat dışı (endikasyon dışı) kullanımlar.
+
+Bu durumlarda SGK başvuruyu reddetmekte ve hasta ilacı kendi imkanlarıyla temin etmek zorunda kalmaktadır.
+
+## Keytruda 2026 Fiyatı
+
+Güncel ilaç fiyat listesine göre **Keytruda 100 mg/4 ml** flakonun perakende satış fiyatı **88.783,52 TL**'dir (2026 yılı ilk yarısı itibarıyla). Standart doz olan 200 mg için her kürde 2 flakon kullanıldığından **tek kürün maliyeti yaklaşık 177.500 TL**'dir. İlaç genellikle üç haftada bir uygulandığından birkaç aylık tedavinin maliyeti milyonlarca liraya ulaşabilir. Güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
+
+## SGK Ret Verdiğinde İzlenecek Hukuki Yol
+
+1. **Sağlık kurulu raporu ve reçete:** Tedaviyi yürüten onkoloji uzmanlarınca ilacın hasta için gerekli olduğunu ve muadilinin bulunmadığını belirten rapor düzenlenir. PD-L1 sonucu ve tedavi geçmişi raporda açıkça yer almalıdır.
+2. **Endikasyon dışı onay (gerekiyorsa):** Kullanım ruhsat dışıysa Türkiye İlaç ve Tıbbi Cihaz Kurumu'ndan (TİTCK) hasta bazında onay alınır.
+3. **SGK'ya yazılı başvuru:** İlaç bedelinin karşılanması için rapor, reçete ve varsa ödeme belgeleriyle SGK'ya başvurulur.
+4. **Dava açılması:** Ret veya süresinde cevap verilmemesi üzerine, sigortalılık statüsüne göre **iş mahkemesinde** veya **idare mahkemesinde** dava açılır.
+5. **Geçici koruma talebi:** Dava dilekçesiyle birlikte ihtiyati tedbir (iş mahkemesi) veya yürütmenin durdurulması (idare mahkemesi) talep edilir.
+6. **Sağlık kurulu / bilirkişi incelemesi ve karar:** Mahkeme, ilacın hasta için tıbben gerekli olup olmadığını onkoloji uzmanlarına değerlendirtir ve buna göre karar verir.
+
+Kısmen ödeme kapsamında olan bir ilaçta, SGK'nın reddinin **hangi gerekçeye dayandığı** (SUT'ta hiç tanımlanmamış endikasyon mu, PD-L1 veya basamak koşulu mu, kür sınırı mı) davanın kurgulanması bakımından belirleyicidir. Bu nedenle ret yazısının dikkatle incelenmesi gerekir.
+
+## Takip Ettiğimiz Keytruda Davalarından Kararlar
+
+VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyalarda Keytruda'ya ilişkin verilen kararların anonimleştirilmiş tam metinlerini yayımlıyoruz:
+
+- [Mide kanseri — İdare mahkemesi kararı](/tr/kararlarimiz/mide-kanseri-keytruda-idare-mahkemesi-karari): Mide kanseri, SUT'ta Keytruda için ödeme koşulu tanımlanmamış bir kullanımdır. Mahkeme, SGK'nın ret işlemini iptal ederek davacının ödediği ilaç bedelinin yasal faiziyle iadesine karar vermiştir.
+- [Meme kanseri — Ankara 18. İdare Mahkemesi kararı](/tr/kararlarimiz/meme-kanseri-keytruda-idare-mahkemesi-karari): Keytruda'nın ödeme kapsamına alınmasından önceki bir dönemde, ret işleminin iptaline ve harcanan ilaç bedelinin yasal faiziyle iadesine karar verilmiştir.
+
+Kararlar ilk derece kararlarıdır ve kanun yolu açıktır. Her dosya kendi tıbbi ve hukuki koşulları içinde değerlendirilir.
+
+## Gerekli Belgeler
+
+| Belge | Açıklama |
+|---|---|
+| Sağlık kurulu raporu | İlacın gerekliliğini, tedavi basamağını ve muadil bulunmadığını belirtmelidir |
+| Patoloji ve PD-L1 sonucu | Tanıyı ve PD-L1 / CPS değerini gösterir |
+| Epikriz ve tedavi geçmişi | Önceki tedavileri ve hastalığın seyrini gösterir |
+| Reçete | Tıbbi onkoloji uzmanınca düzenlenir |
+| TİTCK onayı | Endikasyon dışı kullanımlarda gereklidir |
+| SGK başvurusu ve ret yazısı | Dava şartı olan ön başvurunun ispatıdır |
+| Fatura ve ödeme belgeleri | İlaç cepten alındıysa iade talebinin dayanağıdır |
+
+Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. SUT koşulları ve fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Keytruda'nın SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
+      `.trim(),
+      seoTitle: 'Keytruda SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk',
+      seoDescription:
+        "Keytruda'nın SGK tarafından hangi kanser türlerinde karşılandığı, kapsam dışı kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      faq: [
+        {
+          question: "Keytruda SGK ödeme listesinde var mı?",
+          answer:
+            "Evet, Temmuz 2025'ten itibaren belirli akciğer kanseri, üçlü negatif meme kanseri ve baş-boyun kanseri kullanımlarında SUT koşullarıyla ödenmektedir. Bu kullanımlar dışında SGK ödeme yapmamaktadır.",
+        },
+        {
+          question: "Mide kanserinde Keytruda'yı SGK karşılıyor mu?",
+          answer:
+            "Hayır. Mide kanseri Keytruda için SUT'ta ödeme koşulu tanımlanmış kullanımlar arasında yer almamaktadır. Bu durumda SGK'nın ret işlemine karşı dava açılabilir.",
+        },
+        {
+          question: "PD-L1 değerim SUT'taki sınırın altında kaldı, ne yapabilirim?",
+          answer:
+            "SUT'taki PD-L1 veya CPS koşulunun sağlanmaması SGK'nın ret gerekçesi olabilir. Hekim ilacı yine de tıbben gerekli görüyorsa, ret işlemine karşı dava yoluna başvurulabilir.",
+        },
+        {
+          question: "Keytruda için ödediğim parayı geri alabilir miyim?",
+          answer:
+            "Dava öncesinde ödenen ilaç bedellerinin iadesi davada talep edilebilir. Takip ettiğimiz dosyalarda mahkemeler ödenen bedellerin yasal faiziyle iadesine karar vermiştir.",
+        },
+        {
+          question: "Dava sürerken Keytruda'ya nasıl ulaşırım?",
+          answer:
+            "Dava dilekçesiyle birlikte ihtiyati tedbir veya yürütmenin durdurulması talep edilebilir. Talebin kabulü halinde ilaç bedeli kararda belirtilen süre boyunca SGK tarafından karşılanır.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "Keytruda SGK başvurusu dilekçesi nasıl hazırlanır?",
+          answer:
+            "Başvuruda tanı, ilacın adı, dozu ve tedavi basamağı açıkça yazılır. Dilekçeye sağlık kurulu raporu, patoloji ve PD-L1 sonucu, reçete, varsa TİTCK onayı ve daha önce ödenen bedellere ait faturalar eklenir. Başvurunun yazılı yapılması ve evrak kayıt numarasının saklanması önemlidir.",
+        },
+        {
+          question: "SGK Keytruda talebini neden reddeder?",
+          answer:
+            "En sık ret gerekçeleri; kanser türünün SUT'ta tanımlı kullanımlar arasında olmaması, PD-L1 veya CPS değerinin SUT'taki sınırı karşılamaması, tedavi basamağı veya kombinasyonun uyuşmaması ve kür ya da süre sınırının aşılmasıdır.",
+        },
+        {
+          question: "Keytruda yurt dışında daha ucuz mu?",
+          answer:
+            "Keytruda Türkiye'de ruhsatlı ve eczanelerde bulunan bir ilaçtır. Yurt dışı fiyatları ülkeye göre değişmekle birlikte genellikle Türkiye'deki fiyatın üzerindedir. Bedelin SGK'dan talep edilmesinde ilacın nereden temin edildiği değil, tıbbi gereklilik ve SGK'nın ret gerekçesi belirleyicidir.",
+        },
+        {
+          question: "Keytruda davası ne kadar sürer?",
+          answer:
+            "Geçici koruma talepleri genellikle dava açıldıktan kısa süre sonra değerlendirilir. Davanın esasına ilişkin karar ise mahkemenin iş yüküne ve sağlık kurulu incelemesine göre aylar sürebilir.",
+        },
+        {
+          question: "Keytruda davası hangi mahkemede görülür?",
+          answer:
+            "4/a ve 4/b kapsamındaki sigortalılar için iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler için idare mahkemesinde görülür.",
+        },
+      ],
+    },
+    en: {
+      title: 'Does SGK Cover Keytruda (Pembrolizumab)? 2026 Price and Litigation',
+      summary:
+        "In which cancer types SGK covers Keytruda, uses outside reimbursement, its 2026 price, and claiming the drug cost through litigation.",
+      content: `
+**Keytruda (pembrolizumab)** is one of the most frequently prescribed immunotherapy drugs in Turkey. In July 2025, SGK brought Keytruda under reimbursement in certain indications. This coverage is limited, however: the drug is covered by SGK **only in the cancer types and under the conditions listed in the Health Implementation Communiqué (SUT)**, and no payment is made in many of its other authorised uses. In this article we explain in which situations Keytruda is covered and in which it is not, its current price, and the legal route available when payment is refused.
+
+## What Is Keytruda (Pembrolizumab)?
+
+Keytruda is an immunotherapy drug that blocks the **PD-1** receptor, which prevents the immune system from recognising cancer cells. The marketing authorisation holder is Merck Sharp & Dohme, and it has been authorised in Turkey since 2016. Its main areas of use under the Turkish authorisation are:
+
+- Malignant melanoma
+- Non-small cell lung cancer (NSCLC)
+- Triple-negative breast cancer
+- Squamous cell carcinoma of the head and neck
+- Urothelial (bladder) cancer
+- Kidney cancer
+- Oesophageal cancer
+- Colorectal cancer and MSI-H/dMMR tumours
+- Classical Hodgkin lymphoma
+
+Every use on this list is authorised, but **being authorised does not mean SGK will pay.** Reimbursement is made only in the situations separately defined in the SUT.
+
+## In Which Situations Does SGK Cover Keytruda?
+
+Since July 2025, SGK has covered Keytruda in the following uses, subject to the conditions set out in the SUT:
+
+| Use | Main conditions |
+|---|---|
+| Metastatic non-squamous NSCLC, first line | With platinum and pemetrexed; PD-L1 below 50%; no EGFR, ALK or ROS1 alteration |
+| Metastatic squamous NSCLC, first line | With carboplatin and paclitaxel; PD-L1 below 50% |
+| Metastatic NSCLC, first line, monotherapy | PD-L1 50% or higher |
+| Early-stage high-risk triple-negative breast cancer | With chemotherapy before surgery and after surgery |
+| Metastatic or inoperable recurrent triple-negative breast cancer, first line | PD-L1 CPS ≥10; with chemotherapy |
+| Head and neck squamous cell cancer other than nasopharynx, first line | PD-L1 CPS ≥1; with a duration limit |
+
+General conditions also apply to these uses: the patient's general condition must be suitable for treatment (ECOG 0-1), the treatment must be prescribed by a medical oncologist on the basis of a health board report, and the cycle or duration limits set out in the SUT must be observed.
+
+## In Which Situations Does SGK Not Cover Keytruda?
+
+**All uses** not listed in the table above fall outside SGK coverage. The situations most often encountered in practice are:
+
+- Indications that are authorised but have no reimbursement condition defined in the SUT, such as **gastric cancer**, oesophageal cancer, bladder cancer, kidney cancer, melanoma and colorectal cancer,
+- Cases involving a cancer type listed in the SUT but where the **PD-L1 value, line of treatment or combination** condition is not met,
+- Cases where the **cycle or duration limit** set in the SUT needs to be exceeded,
+- Off-label uses.
+
+In these situations SGK rejects the application and the patient has to obtain the drug at their own expense.
+
+## Keytruda 2026 Price
+
+According to the current drug price list, the retail price of a **Keytruda 100 mg/4 ml** vial is **88,783.52 TL** (as of the first half of 2026). Since 2 vials are used per cycle for the standard 200 mg dose, **the cost of a single cycle is approximately 177,500 TL**. As the drug is usually administered every three weeks, a few months of treatment can cost millions of lira. We recommend confirming the current price with the pharmacy from which you will obtain the drug.
+
+## Legal Route When SGK Refuses
+
+1. **Health board report and prescription:** The treating oncology specialists issue a report stating that the drug is necessary for the patient and that no equivalent exists. The PD-L1 result and treatment history should be clearly stated in the report.
+2. **Off-label approval (if required):** If the use is off-label, patient-specific approval is obtained from the Turkish Medicines and Medical Devices Agency (TİTCK).
+3. **Written application to SGK:** An application is made to SGK for coverage of the drug cost, together with the report, the prescription and any payment records.
+4. **Filing the lawsuit:** Upon refusal or failure to respond in time, a case is filed before the **labour court** or the **administrative court**, depending on the patient's insurance status.
+5. **Request for interim protection:** Together with the statement of claim, an interim injunction (labour court) or a stay of execution (administrative court) is requested.
+6. **Health board / expert examination and decision:** The court has oncology specialists assess whether the drug is medically necessary for the patient and decides accordingly.
+
+For a drug that is partially reimbursed, **the ground on which SGK's refusal is based** (an indication not defined in the SUT at all, a PD-L1 or treatment-line condition, or a cycle limit) is decisive in how the case is framed. The refusal letter must therefore be examined carefully.
+
+## Decisions From the Keytruda Cases We Handle
+
+At VGS Hukuk & Danışmanlık, we publish the anonymised full texts of decisions concerning Keytruda issued in the cases we handle (the decision texts are in Turkish):
+
+- [Gastric cancer — administrative court decision](/tr/kararlarimiz/mide-kanseri-keytruda-idare-mahkemesi-karari): Gastric cancer is a use for which no reimbursement condition has been defined for Keytruda in the SUT. The court annulled SGK's refusal and ordered the drug cost paid by the claimant to be refunded with statutory interest.
+- [Breast cancer — Ankara 18th Administrative Court decision](/tr/kararlarimiz/meme-kanseri-keytruda-idare-mahkemesi-karari): In a period before Keytruda was brought under reimbursement, the court annulled the refusal and ordered the drug costs incurred to be refunded with statutory interest.
+
+These are first-instance decisions and are open to appeal. Each file is assessed within its own medical and legal circumstances.
+
+## Required Documents
+
+| Document | Description |
+|---|---|
+| Health board report | Should state the necessity of the drug, the line of treatment and the absence of an equivalent |
+| Pathology and PD-L1 result | Shows the diagnosis and the PD-L1 / CPS value |
+| Discharge summary and treatment history | Shows previous treatments and the course of the disease |
+| Prescription | Issued by a medical oncologist |
+| TİTCK approval | Required for off-label use |
+| SGK application and refusal letter | Proof of the prior application, which is a precondition for the lawsuit |
+| Invoices and payment records | Basis for the refund claim if the drug was paid for out of pocket |
+
+This content is for general informational purposes only and does not constitute legal advice. SUT conditions and price information are valid as of the publication date and may change. You can contact VGS Hukuk & Danışmanlık to have your specific situation regarding SGK coverage of Keytruda assessed.
+      `.trim(),
+      seoTitle: 'Does SGK Cover Keytruda? 2026 Price and Litigation | VGS Law',
+      seoDescription:
+        "In which cancer types SGK covers Keytruda, uses outside reimbursement, its 2026 price, and claiming the drug cost through litigation.",
+      faq: [
+        {
+          question: "Is Keytruda on the SGK reimbursement list?",
+          answer:
+            "Yes. Since July 2025 it has been reimbursed, subject to SUT conditions, in certain uses in lung cancer, triple-negative breast cancer and head and neck cancer. SGK does not pay outside these uses.",
+        },
+        {
+          question: "Does SGK cover Keytruda in gastric cancer?",
+          answer:
+            "No. Gastric cancer is not among the uses for which a reimbursement condition has been defined for Keytruda in the SUT. In this case, a lawsuit can be filed against SGK's refusal.",
+        },
+        {
+          question: "My PD-L1 value is below the SUT threshold. What can I do?",
+          answer:
+            "Failure to meet the PD-L1 or CPS condition in the SUT may be a ground for refusal by SGK. If the physician still considers the drug medically necessary, legal action can be taken against the refusal.",
+        },
+        {
+          question: "Can I recover the money I paid for Keytruda?",
+          answer:
+            "The refund of drug costs paid before the lawsuit can be claimed in the case. In the cases we handle, the courts have ordered the amounts paid to be refunded with statutory interest.",
+        },
+        {
+          question: "How can I access Keytruda while the case is ongoing?",
+          answer:
+            "An interim injunction or a stay of execution can be requested together with the statement of claim. If the request is granted, the drug cost is covered by SGK for the period specified in the decision.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "How Should a Keytruda SGK Application Petition Be Prepared?",
+          answer:
+            "The application should clearly state the diagnosis, the name and dose of the drug and the line of treatment. The health board report, the pathology and PD-L1 result, the prescription, any TİTCK approval and invoices for amounts already paid are attached. It is important to make the application in writing and keep the registry number.",
+        },
+        {
+          question: "Why Does SGK Refuse Keytruda Requests?",
+          answer:
+            "The most common grounds for refusal are that the cancer type is not among the uses defined in the SUT, that the PD-L1 or CPS value does not meet the SUT threshold, that the line of treatment or combination does not match, and that the cycle or duration limit has been exceeded.",
+        },
+        {
+          question: "Is Keytruda Cheaper Abroad?",
+          answer:
+            "Keytruda is authorised in Turkey and available in pharmacies. Prices abroad vary by country but are generally higher than the price in Turkey. When claiming the cost from SGK, what matters is not where the drug was obtained but medical necessity and the ground for SGK's refusal.",
+        },
+        {
+          question: "How Long Does a Keytruda Case Take?",
+          answer:
+            "Requests for interim protection are generally assessed shortly after the case is filed. A decision on the merits, however, may take months depending on the court's workload and the health board examination.",
+        },
+        {
+          question: "Which Court Hears a Keytruda Case?",
+          answer:
+            "It is heard by the labour court for insured persons under 4/a and 4/b, and by the administrative court for civil servants and persons covered by the Emekli Sandığı.",
+        },
+      ],
+    },
+  },
+  {
     slug: 'perjeta-sgk-karsiliyor-mu',
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
