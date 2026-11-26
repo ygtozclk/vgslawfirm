@@ -9,6 +9,7 @@ import { getAllKararlar } from '@/content/kararlar'
 import ArticleCard from '@/components/ArticleCard'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import DrugLinkList from '@/components/DrugLinkList'
+import { fitList } from '@/lib/seo'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
@@ -20,24 +21,25 @@ export async function generateMetadata({
   const { lang } = await params
   if (!hasLocale(lang)) return {}
   const locale = lang as Locale
-  const drugList = getDrugNames(locale).join(', ')
+  const drugNames = getDrugNames(locale)
 
   const title = locale === 'en'
-    ? `SGK Drug Reimbursement Lawsuit — ${drugList}`
-    : `SGK İlaç Davası — ${drugList}`
+    ? 'Cancer Drugs Not Covered by SGK | VGS Law'
+    : "SGK'nın Karşılamadığı Kanser İlaçları | VGS Hukuk"
 
   const description = locale === 'en'
-    ? `Legal guides for SGK reimbursement disputes over each of these targeted cancer drugs: ${drugList}.`
-    : `SGK'nın karşılanmasına ilişkin dava süreçleri bakımından ele alınan akıllı kanser ilaçları: ${drugList}. Her ilaç için ayrı hukuki rehber.`
+    ? fitList('Drug-by-drug legal guides and court decisions for SGK reimbursement lawsuits: ', drugNames, '.')
+    : fitList('SGK ilaç davalarında ilaç bazında hukuki rehberler ve mahkeme kararları: ', drugNames, '.')
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: {
       canonical: `${SITE_URL}/${lang}/ilaclar`,
       languages: {
         tr: `${SITE_URL}/tr/ilaclar`,
         en: `${SITE_URL}/en/ilaclar`,
+        'x-default': `${SITE_URL}/tr/ilaclar`,
       },
     },
   }
@@ -67,7 +69,7 @@ export default async function IlaclarPage({
       : `Takip ettiğimiz ${kararSayisi} SGK ilaç davasına ait anonimleştirilmiş resmi mahkeme kararları.`
   const kararlarimizCta = locale === 'en' ? 'View the Decisions' : 'Kararları İncele'
 
-  const heading = locale === 'en' ? 'SGK Drug Reimbursement Lawsuits' : 'SGK İlaç Davası'
+  const heading = locale === 'en' ? 'Cancer Drugs Not Covered by SGK' : "SGK'nın Karşılamadığı Kanser İlaçları"
   const sub = locale === 'en'
     ? `Legal guides on SGK reimbursement disputes for each of the following targeted cancer drugs: ${drugNames.join(', ')}.`
     : `SGK'nın karşılanmasına ilişkin dava süreçleri bakımından ele alınan akıllı kanser ilaçları: ${drugNames.join(', ')}.`

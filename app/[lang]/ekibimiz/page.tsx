@@ -24,6 +24,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/ekibimiz',
         en: 'https://www.vgshukuk.com/en/ekibimiz',
+        'x-default': 'https://www.vgshukuk.com/tr/ekibimiz',
       },
     },
   }

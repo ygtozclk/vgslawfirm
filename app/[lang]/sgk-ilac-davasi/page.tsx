@@ -12,16 +12,18 @@ import DrugLinkList from '@/components/DrugLinkList'
 import KararCard from '@/components/KararCard'
 import IctihatCard from '@/components/IctihatCard'
 import CTASection from '@/components/CTASection'
+import ContactBox from '@/components/ContactBox'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
 function getCopy(locale: Locale) {
   return locale === 'en'
     ? {
-        seoTitle: 'SGK Drug Lawsuit — Recovering Cancer Drug Costs From SGK | VGS Hukuk',
+        seoTitle: 'SGK Drug Lawsuit — Recovering Cancer Drug Costs | VGS Law',
         seoDescription:
-          'SGK drug lawsuits for targeted cancer drugs not covered by SGK: litigation and interim injunction before administrative and labour courts, required documents, time limits and decisions from our cases.',
-        heading: 'SGK Drug Lawsuit',
+          'SGK drug lawsuits for cancer drugs not covered by SGK: litigation and interim injunctions, required documents, time limits and decisions from our cases.',
+        heading: 'SGK Drug Lawsuit: Recovering Cancer Drug Costs From SGK',
+        breadcrumb: 'SGK Drug Lawsuit',
         sub: 'We handle lawsuits and interim injunction proceedings before administrative and labour courts to have targeted cancer drugs covered by SGK.',
         drugsHeading: 'Drugs We Litigate For',
         kararlarHeading: 'Decisions From Cases We Handle',
@@ -31,10 +33,11 @@ function getCopy(locale: Locale) {
         faqHeading: 'Frequently Asked Questions',
       }
     : {
-        seoTitle: "SGK İlaç Davası — Kanser İlacı Bedelinin SGK'dan Alınması | VGS Hukuk",
+        seoTitle: 'SGK İlaç Davası — Kanser İlacı Bedeli Nasıl Alınır? | VGS Hukuk',
         seoDescription:
-          "SGK'nın karşılamadığı akıllı kanser ilaçları için SGK ilaç davası: idare ve iş mahkemelerinde dava ve ihtiyati tedbir süreci, gerekli belgeler, süreler ve takip ettiğimiz davalardan kararlar.",
-        heading: 'SGK İlaç Davası',
+          "SGK'nın karşılamadığı kanser ilaçları için SGK ilaç davası: idare ve iş mahkemesinde dava, ihtiyati tedbir, gerekli belgeler, süreler ve kararlar.",
+        heading: "SGK İlaç Davası: Kanser İlacı Bedelinin SGK'dan Alınması",
+        breadcrumb: 'SGK İlaç Davası',
         sub: 'Akıllı kanser ilaçlarının SGK tarafından karşılanması için idare ve iş mahkemelerinde dava ve ihtiyati tedbir süreçlerini takip ediyoruz.',
         drugsHeading: 'Dava Takip Ettiğimiz İlaçlar',
         kararlarHeading: 'Takip Ettiğimiz Davalardan Kararlar',
@@ -62,6 +65,7 @@ export async function generateMetadata({
       languages: {
         tr: `${SITE_URL}/tr/sgk-ilac-davasi`,
         en: `${SITE_URL}/en/sgk-ilac-davasi`,
+        'x-default': `${SITE_URL}/tr/sgk-ilac-davasi`,
       },
     },
     openGraph: {
@@ -178,7 +182,7 @@ export default async function SgkIlacDavasiPage({
           <Breadcrumbs
             crumbs={[
               { label: dict.breadcrumbs.home, href: `/${locale}` },
-              { label: c.heading },
+              { label: c.breadcrumb },
             ]}
             light
           />
@@ -189,7 +193,8 @@ export default async function SgkIlacDavasiPage({
           >
             {c.heading}
           </h1>
-          <p className="mt-4 max-w-3xl text-body text-mist-2 leading-relaxed">{pillarIntro[locale] || c.sub}</p>
+          <ContactBox locale={locale} dark className="mt-6 max-w-3xl" />
+          <p className="mt-6 max-w-3xl text-body text-mist-2 leading-relaxed">{pillarIntro[locale] || c.sub}</p>
         </div>
       </section>
 

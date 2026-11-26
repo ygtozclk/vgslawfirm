@@ -24,6 +24,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/calisma-alanlari',
         en: 'https://www.vgshukuk.com/en/calisma-alanlari',
+        'x-default': 'https://www.vgshukuk.com/tr/calisma-alanlari',
       },
     },
   }

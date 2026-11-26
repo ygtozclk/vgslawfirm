@@ -5,6 +5,8 @@ import type { ReactNode } from 'react'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { articles, getArticleBySlug } from '@/content/articles'
+import ContactBox from '@/components/ContactBox'
+import { titleWithBrand } from '@/lib/seo'
 import { getIctihatBySlug } from '@/content/ictihat'
 import { getKararBySlug } from '@/content/kararlar'
 import Breadcrumbs from '@/components/Breadcrumbs'
@@ -29,20 +31,26 @@ export async function generateMetadata({
   const article = getArticleBySlug(slug)
   if (!article) return {}
   const content = locale === 'en' ? article.en : article.tr
+  // seoTitle carries a "| VGS Hukuk/Law" suffix; drop it when the full
+  // string would exceed 60 characters (the title text itself is unchanged).
+  const brand = locale === 'en' ? 'VGS Law' : 'VGS Hukuk'
+  const seoTitle = titleWithBrand(content.seoTitle.replace(/\s*\|\s*VGS[^|]*$/, ''), brand)
   return {
-    title: { absolute: content.seoTitle },
+    title: { absolute: seoTitle },
     description: content.seoDescription,
+    ...(article.noindex && { robots: { index: false, follow: true } }),
     alternates: {
       canonical: `${SITE_URL}/${lang}/yayinlar/${slug}`,
       languages: {
         tr: `${SITE_URL}/tr/yayinlar/${slug}`,
         en: `${SITE_URL}/en/yayinlar/${slug}`,
+        'x-default': `${SITE_URL}/tr/yayinlar/${slug}`,
       },
     },
     openGraph: {
       type: 'article',
       url: `${SITE_URL}/${lang}/yayinlar/${slug}`,
-      title: content.seoTitle,
+      title: seoTitle,
       description: content.seoDescription,
     },
   }
@@ -289,7 +297,7 @@ export default async function ArticleDetailPage({
 
   const relatedArticles = (article.related?.articles ?? [])
     .map((s) => getArticleBySlug(s))
-    .filter((a): a is NonNullable<typeof a> => Boolean(a))
+    .filter((a): a is NonNullable<typeof a> => Boolean(a) && !a!.noindex)
   const relatedIctihat = (article.related?.ictihat ?? [])
     .map((s) => getIctihatBySlug(s))
     .filter((i): i is NonNullable<typeof i> => Boolean(i))
@@ -336,6 +344,8 @@ export default async function ArticleDetailPage({
           >
             {content.title}
           </h1>
+
+          {article.drugName && <ContactBox locale={locale} dark className="mt-6 max-w-2xl" />}
 
           <p className="mt-4 text-body text-slate leading-relaxed max-w-2xl">{content.summary}</p>
 

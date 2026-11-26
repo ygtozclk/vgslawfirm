@@ -7,6 +7,10 @@ export interface Article {
   slug: string
   categories: string[]
   featured?: boolean
+  // true → page stays reachable at its URL but is noindex, left out of the
+  // sitemap, the publications list, /ilaclar and every related-content block.
+  // Used while an article's full text is still pending.
+  noindex?: boolean
   readingTime: number
   author: string
   authorSlug: string
@@ -50,6 +54,7 @@ export interface Article {
 export const articles: Article[] = [
   {
     slug: 'trastuzumab-derukstekan-sgk-ilac-bedeli',
+    noindex: true,
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: true,
     drugName: { tr: 'Trastuzumab Derukstekan', en: 'Trastuzumab Deruxtecan' },
@@ -1417,6 +1422,7 @@ Cases based on an unjustified refusal of a right covered by SUT can conclude rel
   },
   {
     slug: 'kvkk-uyum-programi',
+    noindex: true,
     categories: ['KVKK Uyumu'],
     featured: false,
     readingTime: 6,
@@ -1462,9 +1468,14 @@ export function getArticleBySlug(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug)
 }
 
+// Articles that are indexable and may be listed / linked across the site.
+export function getPublishedArticles(): Article[] {
+  return articles.filter((a) => !a.noindex)
+}
+
 export function getAllCategories(): string[] {
   const cats = new Set<string>()
-  articles.forEach((a) => a.categories.forEach((c) => cats.add(c)))
+  getPublishedArticles().forEach((a) => a.categories.forEach((c) => cats.add(c)))
   return Array.from(cats)
 }
 
@@ -1474,7 +1485,7 @@ export function getAllCategories(): string[] {
 type DrugArticle = Article & { drugName: NonNullable<Article['drugName']> }
 
 export function getDrugArticles(): DrugArticle[] {
-  return articles.filter((a): a is DrugArticle => Boolean(a.drugName))
+  return getPublishedArticles().filter((a): a is DrugArticle => Boolean(a.drugName))
 }
 
 // Finds the drug article matching a karar's ilaçAdı/etkenMadde (e.g. karar

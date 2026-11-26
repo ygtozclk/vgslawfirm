@@ -36,7 +36,8 @@ export async function generateMetadata({
   return {
     title: {
       default: dict.meta.seoTitle,
-      template: `%s | ${dict.meta.siteTitle}`,
+      // Short brand suffix keeps titles within 60 characters
+      template: lang === 'en' ? '%s | VGS Law' : '%s | VGS Hukuk',
     },
     description: dict.meta.seoDescription,
     alternates: {
@@ -44,6 +45,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr',
         en: 'https://www.vgshukuk.com/en',
+        'x-default': 'https://www.vgshukuk.com/tr',
       },
     },
     openGraph: {

@@ -20,6 +20,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/cerez-politikasi',
         en: 'https://www.vgshukuk.com/en/cerez-politikasi',
+        'x-default': 'https://www.vgshukuk.com/tr/cerez-politikasi',
       },
     },
   }

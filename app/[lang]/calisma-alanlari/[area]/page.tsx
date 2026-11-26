@@ -30,6 +30,7 @@ export async function generateMetadata({
       languages: {
         tr: `https://www.vgshukuk.com/tr/calisma-alanlari/${areaSlug}`,
         en: `https://www.vgshukuk.com/en/calisma-alanlari/${areaSlug}`,
+        'x-default': `https://www.vgshukuk.com/tr/calisma-alanlari/${areaSlug}`,
       },
     },
   }

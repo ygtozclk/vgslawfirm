@@ -25,6 +25,7 @@ export async function generateMetadata({
       languages: {
         tr: `${SITE_URL}/tr/kararlarimiz`,
         en: `${SITE_URL}/en/kararlarimiz`,
+        'x-default': `${SITE_URL}/tr/kararlarimiz`,
       },
     },
     openGraph: {
@@ -80,6 +81,11 @@ export default async function KararlarimizListPage({
       {/* Hub */}
       <section className="bg-paper py-16 px-6">
         <div className="mx-auto max-w-7xl">
+          {locale === 'en' && (
+            <p className="mb-10 rounded-sm border-l-4 border-gold-500 bg-paper-2 px-6 py-4 text-sm text-slate leading-relaxed">
+              Court decisions are published in their original Turkish.
+            </p>
+          )}
           <KararHub
             kararlar={kararlar}
             locale={locale}

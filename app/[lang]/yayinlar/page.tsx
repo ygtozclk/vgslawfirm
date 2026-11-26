@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
-import { articles, getAllCategories } from '@/content/articles'
+import { getPublishedArticles, getAllCategories } from '@/content/articles'
 import { getAllIctihat, getAllIctihatTags } from '@/content/ictihat'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import ArticlesHub from '@/components/ArticlesHub'
@@ -23,6 +23,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/yayinlar',
         en: 'https://www.vgshukuk.com/en/yayinlar',
+        'x-default': 'https://www.vgshukuk.com/tr/yayinlar',
       },
     },
   }
@@ -39,7 +40,7 @@ export default async function YayinlarPage({
   const dict = await getDictionary(locale)
   const d = dict.publications
 
-  const sortedArticles = [...articles].sort(
+  const sortedArticles = getPublishedArticles().sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   )
   const sortedIctihat = getAllIctihat() // already sorted by kararTarihi desc

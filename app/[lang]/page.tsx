@@ -15,6 +15,8 @@ import PullQuote from '@/components/PullQuote'
 import SectionHeader from '@/components/SectionHeader'
 import CTASection from '@/components/CTASection'
 import FadeIn from '@/components/FadeIn'
+import { fitList, MAX_DESCRIPTION } from '@/lib/seo'
+import { site, sitePhoneE164 } from '@/lib/site'
 
 export async function generateMetadata({
   params,
@@ -24,21 +26,19 @@ export async function generateMetadata({
   const { lang } = await params
   if (!hasLocale(lang)) return {}
   const locale = lang as Locale
-  const dict = await getDictionary(locale)
-
   // Drug names are pulled live from content/drugs.ts (drug articles + kararlar,
-  // ordered by search volume) so the homepage title/description pick up every
-  // published drug without ever needing a manual edit here.
+  // ordered by search volume). They stay in the description (as many as fit
+  // in 160 chars) and in the on-page "Dava Takip Ettiğimiz İlaçlar" section,
+  // but not in the title.
   const drugNames = getDrugNames(locale)
-  const drugList = drugNames.join(', ')
 
   const title = locale === 'en'
-    ? `VGS Hukuk | SGK Drug Reimbursement Lawsuit — ${drugList}`
-    : `VGS Hukuk | SGK İlaç Davası — ${drugList}`
+    ? 'SGK Drug Reimbursement Lawsuits | VGS Law Ankara'
+    : 'SGK İlaç Davası ve Kanser İlacı Bedeli | VGS Hukuk Ankara'
 
   const description = locale === 'en'
-    ? `Legal counsel for SGK reimbursement disputes over targeted cancer drugs including ${drugList}.`
-    : `SGK tarafından karşılanmasına ilişkin dava süreçlerinde ele alınan akıllı kanser ilaçları: ${drugList}. ${dict.meta.siteTitle}.`
+    ? fitList('Legal counsel in lawsuits seeking SGK reimbursement for cancer drugs such as ', drugNames, '. VGS Law, Ankara.', MAX_DESCRIPTION)
+    : fitList("SGK'nın karşılamadığı ", drugNames, ' gibi kanser ilaçlarının bedeli için açılan davalarda hukuki destek. VGS Hukuk, Ankara.', MAX_DESCRIPTION)
 
   return {
     title: { absolute: title },
@@ -48,6 +48,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr',
         en: 'https://www.vgshukuk.com/en',
+        'x-default': 'https://www.vgshukuk.com/tr',
       },
     },
   }
@@ -338,6 +339,51 @@ export default async function HomePage({
         subheading={d.ctaSub}
         buttonLabel={d.ctaButton}
         buttonHref={`/${locale}/iletisim`}
+      />
+
+      {/* JSON-LD — address/phone/email come from lib/site.ts, the same source
+          as the footer. No aggregateRating / review / success-rate fields
+          (Turkish Bar advertising rules). */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': ['LegalService', 'Organization'],
+                '@id': `${site.url}/#organization`,
+                name: site.name,
+                url: site.url,
+                logo: `${site.url}${site.logo}`,
+                image: `${site.url}${site.logo}`,
+                telephone: sitePhoneE164,
+                email: site.email,
+                address: {
+                  '@type': 'PostalAddress',
+                  ...site.postalAddress,
+                },
+                areaServed: 'TR',
+                knowsAbout: [
+                  'SGK ilaç davası',
+                  'Kanser ilacı bedeli',
+                  'İdare hukuku',
+                  'Sosyal güvenlik hukuku',
+                  'KVKK',
+                ],
+                sameAs: [site.linkedin],
+              },
+              {
+                '@type': 'WebSite',
+                '@id': `${site.url}/#website`,
+                name: site.name,
+                url: `${site.url}/${locale}`,
+                inLanguage: locale === 'en' ? 'en' : 'tr',
+                publisher: { '@id': `${site.url}/#organization` },
+              },
+            ],
+          }),
+        }}
       />
     </>
   )

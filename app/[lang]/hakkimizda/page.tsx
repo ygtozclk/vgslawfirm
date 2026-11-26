@@ -23,6 +23,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/hakkimizda',
         en: 'https://www.vgshukuk.com/en/hakkimizda',
+        'x-default': 'https://www.vgshukuk.com/tr/hakkimizda',
       },
     },
   }

@@ -23,6 +23,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/iletisim',
         en: 'https://www.vgshukuk.com/en/iletisim',
+        'x-default': 'https://www.vgshukuk.com/tr/iletisim',
       },
     },
   }

@@ -20,6 +20,7 @@ export async function generateMetadata({
       languages: {
         tr: 'https://www.vgshukuk.com/tr/kvkk-aydinlatma',
         en: 'https://www.vgshukuk.com/en/kvkk-aydinlatma',
+        'x-default': 'https://www.vgshukuk.com/tr/kvkk-aydinlatma',
       },
     },
   }

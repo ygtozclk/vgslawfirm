@@ -9,10 +9,19 @@ const nextConfig: NextConfig = {
     { source: '/ozelhukuk', destination: '/tr/calisma-alanlari/ozel-hukuk', permanent: true },
     { source: '/cezahukuku', destination: '/tr/calisma-alanlari/ceza-hukuku', permanent: true },
     { source: '/kamuhukuku', destination: '/tr/calisma-alanlari/kamu-hukuku', permanent: true },
-    { source: '/social-rights', destination: '/tr/calisma-alanlari', permanent: true },
+    { source: '/social-rights', destination: '/tr/calisma-alanlari/kamu-hukuku', permanent: true },
+    // Wix about page (English version used ?lang=en) — query-matched rule must come first
+    {
+      source: '/hakkimizda',
+      has: [{ type: 'query', key: 'lang', value: 'en' }],
+      destination: '/en/hakkimizda',
+      permanent: true,
+    },
+    { source: '/hakkimizda', destination: '/tr/hakkimizda', permanent: true },
     // Wix blog/publications
     { source: '/yayinlarimiz', destination: '/tr/yayinlar', permanent: true },
     { source: '/blog', destination: '/tr/yayinlar', permanent: true },
+    { source: '/post/:slug*', destination: '/tr/yayinlar', permanent: true },
     // Wix contact
     { source: '/iletisim', destination: '/tr/iletisim', permanent: true },
     // İçtihat sayfaları: dava numarası bazlı eski slug'lardan konu bazlı yeni slug'lara 301
@@ -28,8 +37,8 @@ const nextConfig: NextConfig = {
     { source: '/en/ictihat/ygt-10hd-2025-3244', destination: '/en/ictihat/kanser-ilaci-davasinin-acilmamis-sayilmasi', permanent: true },
     { source: '/tr/ictihat/ygt-10hd-2024-10976', destination: '/tr/ictihat/ihtiyati-tedbirin-kaldirilmasi', permanent: true },
     { source: '/en/ictihat/ygt-10hd-2024-10976', destination: '/en/ictihat/ihtiyati-tedbirin-kaldirilmasi', permanent: true },
-    // Root → Turkish (locale redirect also handled by proxy.ts)
-    { source: '/', destination: '/tr', permanent: false },
+    // Root → Turkish, permanent (308)
+    { source: '/', destination: '/tr', permanent: true },
   ],
 }
 

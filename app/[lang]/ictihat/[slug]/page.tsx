@@ -7,6 +7,7 @@ import type { Locale } from '@/lib/i18n'
 import { getAllIctihat, getIctihatBySlug } from '@/content/ictihat'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import ReadingProgress from '@/components/ReadingProgress'
+import { clip, titleWithBrand, MAX_DESCRIPTION } from '@/lib/seo'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
@@ -25,11 +26,12 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {}
   const ictihat = getIctihatBySlug(slug)
   if (!ictihat) return {}
-  const dict = await getDictionary(lang as Locale)
-  const d = dict.ictihat
-  const canonicalUrl = `${SITE_URL}/${lang}/ictihat/${slug}`
-  const description = (ictihat.ozet ?? ictihat.uyusmazlik).slice(0, 160)
-  const title = `${ictihat.konu} | ${d.heading} | VGS Hukuk`
+  // Decision texts are published only in their original Turkish, so the /en
+  // route canonicalises to the Turkish page and is not offered as an `en`
+  // hreflang alternate.
+  const canonicalUrl = `${SITE_URL}/tr/ictihat/${slug}`
+  const description = clip(ictihat.ozet ?? ictihat.uyusmazlik, MAX_DESCRIPTION)
+  const title = titleWithBrand(ictihat.seoTitle ?? ictihat.konu, 'VGS Hukuk')
   return {
     title: { absolute: title },
     description,
@@ -37,7 +39,7 @@ export async function generateMetadata({
       canonical: canonicalUrl,
       languages: {
         tr: `${SITE_URL}/tr/ictihat/${slug}`,
-        en: `${SITE_URL}/en/ictihat/${slug}`,
+        'x-default': `${SITE_URL}/tr/ictihat/${slug}`,
       },
     },
     openGraph: {

@@ -9,6 +9,8 @@ export interface Ictihat {
   kararNo: string
   kararTarihi: string
   konu: string
+  // Short <title> (≤60 chars); falls back to konu when unset
+  seoTitle?: string
   ozet?: string
   etiketler: string[]
   kaynakURL: string
@@ -95,6 +97,7 @@ function readMdx(filePath: string, slug: string): Ictihat {
   }
 
   if (fm.ozet) record.ozet = String(fm.ozet)
+  if (fm.seoTitle) record.seoTitle = String(fm.seoTitle)
 
   for (const [heading, content] of Object.entries(sections)) {
     const field = SECTION_FIELD[heading]

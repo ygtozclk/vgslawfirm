@@ -11,6 +11,7 @@ import Breadcrumbs from '@/components/Breadcrumbs'
 import ReadingProgress from '@/components/ReadingProgress'
 import KararBody from '@/components/KararBody'
 import KararCard from '@/components/KararCard'
+import { clip, kararSeoTitle, MAX_DESCRIPTION } from '@/lib/seo'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
@@ -29,22 +30,25 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {}
   const karar = getKararBySlug(slug)
   if (!karar) return {}
-  const canonicalUrl = `${SITE_URL}/${lang}/kararlarimiz/${slug}`
+  // Decision texts are published only in their original Turkish, so the /en
+  // route canonicalises to the Turkish page and is not offered as an `en`
+  // hreflang alternate.
+  const canonicalUrl = `${SITE_URL}/tr/kararlarimiz/${slug}`
   return {
-    title: { absolute: `${karar.title} | VGS Hukuk` },
-    description: karar.description,
+    title: { absolute: kararSeoTitle(karar.title) },
+    description: clip(karar.description, MAX_DESCRIPTION),
     alternates: {
       canonical: canonicalUrl,
       languages: {
         tr: `${SITE_URL}/tr/kararlarimiz/${slug}`,
-        en: `${SITE_URL}/en/kararlarimiz/${slug}`,
+        'x-default': `${SITE_URL}/tr/kararlarimiz/${slug}`,
       },
     },
     openGraph: {
       type: 'article',
       url: canonicalUrl,
       title: karar.title,
-      description: karar.description,
+      description: clip(karar.description, MAX_DESCRIPTION),
     },
   }
 }
