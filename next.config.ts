@@ -22,6 +22,9 @@ const nextConfig: NextConfig = {
     { source: '/yayinlarimiz', destination: '/tr/yayinlar', permanent: true },
     { source: '/blog', destination: '/tr/yayinlar', permanent: true },
     { source: '/post/:slug*', destination: '/tr/yayinlar', permanent: true },
+    // Eski yer tutucu Enhertu makalesi → yeni Enhertu makalesi
+    { source: '/tr/yayinlar/trastuzumab-derukstekan-sgk-ilac-bedeli', destination: '/tr/yayinlar/enhertu-sgk-karsiliyor-mu', permanent: true },
+    { source: '/en/yayinlar/trastuzumab-derukstekan-sgk-ilac-bedeli', destination: '/en/yayinlar/enhertu-sgk-karsiliyor-mu', permanent: true },
     // Wix contact
     { source: '/iletisim', destination: '/tr/iletisim', permanent: true },
     // İçtihat sayfaları: dava numarası bazlı eski slug'lardan konu bazlı yeni slug'lara 301

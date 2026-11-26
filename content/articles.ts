@@ -53,134 +53,290 @@ export interface Article {
 
 export const articles: Article[] = [
   {
-    slug: 'trastuzumab-derukstekan-sgk-ilac-bedeli',
-    noindex: true,
+    slug: 'enhertu-sgk-karsiliyor-mu',
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: true,
-    drugName: { tr: 'Trastuzumab Derukstekan', en: 'Trastuzumab Deruxtecan' },
-    readingTime: 12,
+    drugName: { tr: 'Enhertu (Trastuzumab Derukstekan)', en: 'Enhertu (Trastuzumab Deruxtecan)' },
+    readingTime: 8,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
-    publishedAt: '2024-06-01',
+    publishedAt: '2026-11-26',
     related: {
+      articles: ['perjeta-sgk-karsiliyor-mu', 'trodelvy-sgk-karsiliyor-mu'],
       kararlar: [
-        'mide-kanseri-enhertu-idare-mahkemesi-karari',
         'meme-kanseri-enhertu-is-mahkemesi-karari',
+        'mide-kanseri-enhertu-idare-mahkemesi-karari',
         'adenoid-kistik-karsinom-enhertu-is-mahkemesi-karari',
         'meme-kanseri-enhertu-is-mahkemesi-karari-2',
       ],
     },
     tr: {
-      title: 'Trastuzumab Derukstekan (Enhertu) Bakımından İlaç Bedelinin SGK\'ca Karşılanmasına İlişkin Hukuki Süreçler',
+      title: "Enhertu (Trastuzumab Derukstekan) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
       summary:
-        'Trastuzumab derukstekan (ticari adı: Enhertu) başta olmak üzere endikasyon dışı akıllı kanser ilaçlarının SGK tarafından karşılanması için başvurulabilecek hukuki yollar ve mahkeme süreçleri üzerine akademik bir inceleme.',
-      abstract:
-        'Bu çalışma; trastuzumab derukstekan etken maddeli Enhertu adlı biyolojik ilacın, Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmaması durumunda başvurulabilecek idari ve yargısal yolları ele almaktadır. İhtiyati tedbir kararları, endikasyon dışı ilaç bedelinin ödenmesine ilişkin içtihat ve güncel mevzuat çerçevesinde bir değerlendirme sunulmaktadır.',
+        "Enhertu'nun SGK tarafından karşılanıp karşılanmadığı, Türkiye'deki ruhsatlı endikasyonları, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
       content: `
-Bu içerik, orijinal makalenin tam metninin buraya taşınmasını beklemektedir.
+**Enhertu (trastuzumab derukstekan)**, HER2 hedefli yeni nesil bir kanser ilacıdır ve Türkiye'de 27 Mayıs 2024 tarihinde ruhsat almıştır. Ancak ilaç, Sağlık Uygulama Tebliği'nde (SUT) bir ödeme koşuluna bağlanmadığı için **bugün itibarıyla hiçbir endikasyonda SGK tarafından doğrudan karşılanmamaktadır.** Bu nedenle Enhertu reçete edilen hastalar ilacı kendi imkanlarıyla almak ya da SGK'nın ret işlemine karşı dava açmak durumunda kalmaktadır. Bu yazıda Enhertu'nun ne için kullanıldığını, SGK'nın neden ödeme yapmadığını, güncel fiyatını ve ilaç bedelinin hukuki yoldan nasıl talep edilebileceğini ele alıyoruz.
 
-**Giriş**
+## Enhertu (Trastuzumab Derukstekan) Nedir?
 
-Trastuzumab derukstekan (INN); HER2 pozitif meme kanseri ve HER2 ekspresyonu gösteren diğer solid tümörlerin tedavisinde kullanılan, antikor-ilaç konjugatı (ADC) sınıfına ait bir biyolojik ajandır. Türkiye'de "Enhertu" ticari adıyla ruhsatlandırılan bu ilaç, 2023 yılı itibarıyla SGK Sağlık Uygulama Tebliği (SUT) kapsamındaki geri ödeme listelerine alınmamış olup bedeli SGK tarafından karşılanmamaktadır.
+Enhertu, bir **antikor-ilaç konjugatıdır (ADC)**. HER2 proteinini hedefleyen trastuzumab antikoru ile derukstekan adlı kemoterapötik ajanın birleştirilmesinden oluşur. Antikor ilacı HER2 taşıyan kanser hücresine yönlendirir, kemoterapötik bileşen ise hücrenin içinde etki gösterir. İlacın ruhsat sahibi Daiichi Sankyo'dur.
 
-**Hukuki Süreç**
+Türkiye'deki Kısa Ürün Bilgisi'ne (KÜB) göre Enhertu'nun ruhsatlı olduğu başlıca endikasyonlar şunlardır:
 
-Söz konusu ilaçların bedelinin SGK tarafından karşılanabilmesi için başvurulacak hukuki yollar şu şekilde sıralanabilir:
+- **HER2 pozitif** metastatik veya rezeke edilemeyen meme kanseri
+- **HER2 düşük** metastatik veya rezeke edilemeyen meme kanseri
+- **HER2 pozitif** ileri evre mide veya gastroözofageal bileşke kanseri
+- **HER2 mutasyonlu** ileri evre küçük hücreli dışı akciğer kanseri
 
-1. SGK'ya İdari Başvuru
-2. İdare Mahkemesinde İptal Davası Açılması
-3. İhtiyati Tedbir Talebi
+Bunların dışındaki kullanımlar (örneğin farklı bir tümör türünde, farklı bir tedavi basamağında veya ruhsatta yer almayan bir kombinasyonda) **endikasyon dışı kullanım** sayılır ve Sağlık Bakanlığı'nın hasta bazında vereceği onaya tabidir.
 
-**Sonuç**
+## SGK Enhertu'yu Karşılıyor mu?
 
-Orijinal makale içeriği buraya taşınmalıdır. Bu alan, ilacın SGK tarafından karşılanması sürecine ilişkin hukuki değerlendirmelere ayrılmıştır.
+Hayır. Enhertu Türkiye'de ruhsatlı olmasına rağmen, SUT'un "Özel Düzenleme Yapılan İlaçlar" başlıklı 4.2.14.C maddesinde trastuzumab derukstekan için tanımlanmış bir ödeme koşulu bulunmamaktadır. HER2 hedefli ilaçlardan SUT'ta ödeme koşulu tanımlı olanlar trastuzumab ve trastuzumab emtansin gibi ilaçlardır. Bu nedenle:
+
+- SGK, Enhertu bedelinin karşılanması için yapılan başvuruları **ilacın ödeme listesinde ve SUT'ta yer almadığı** gerekçesiyle reddetmektedir.
+- Ret, hastanın hangi kanser türünde ve hangi tedavi basamağında olduğundan bağımsız olarak verilmektedir.
+- İlaç ruhsatlı endikasyonunda reçete edilse bile durum değişmemektedir; ruhsat ile geri ödeme ayrı süreçlerdir.
+
+Uygulamada hastalar ilacı eczaneden kendi bütçeleriyle temin etmekte, ardından ilacın ileriye dönük olarak karşılanması ve ödedikleri bedelin iadesi için hukuki yola başvurmaktadır.
+
+## Enhertu 2026 Fiyatı
+
+Güncel ilaç fiyat listesine göre **Enhertu 100 mg** flakonun perakende satış fiyatı **44.538,10 TL**'dir (2026 yılı ilk yarısı itibarıyla). Fiyat, ilacın Türkiye'ye girdiği Ağustos 2024'te yaklaşık 27.160 TL iken döviz kuruna bağlı güncellemelerle yükselmiştir.
+
+Doz, hastanın vücut ağırlığına göre hesaplanır ve ilaç genellikle **üç haftada bir** uygulanır. Örnek olarak 70 kg bir hastada meme kanseri dozuyla bir kürde yaklaşık 4 flakon kullanıldığında, tek kürün maliyeti **175.000 TL'nin üzerine** çıkmaktadır. Tedavi aylarca sürebildiğinden toplam maliyet çoğu hasta için karşılanamaz düzeydedir. Güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
+
+## SGK Ret Verdiğinde İzlenecek Hukuki Yol
+
+Enhertu bedelinin SGK'dan talep edilebilmesi için genel olarak şu adımlar izlenir:
+
+1. **Sağlık kurulu raporu ve reçete:** Tedaviyi yürüten onkoloji uzmanlarınca ilacın hasta için gerekli olduğunu, standart tedavilerle sonuç alınamadığını ve muadilinin bulunmadığını belirten bir sağlık kurulu raporu düzenlenir.
+2. **Endikasyon dışı onay (gerekiyorsa):** İlaç ruhsat dışı bir endikasyonda kullanılacaksa, Türkiye İlaç ve Tıbbi Cihaz Kurumu'ndan (TİTCK) hasta bazında onay alınır.
+3. **SGK'ya yazılı başvuru:** Rapor, reçete ve varsa TİTCK onayı ile ilaç bedelinin karşılanması için SGK'ya başvurulur. Daha önce cepten ödenen bedeller varsa faturalar da eklenir.
+4. **Dava açılması:** SGK'nın ret cevabı veya süresinde cevap vermemesi üzerine, hastanın sigortalılık statüsüne göre **iş mahkemesinde** veya **idare mahkemesinde** dava açılır.
+5. **Geçici koruma talebi:** Dava dilekçesiyle birlikte iş mahkemesinde **ihtiyati tedbir**, idare mahkemesinde **yürütmenin durdurulması** talep edilerek dava sürerken ilacın karşılanması istenir.
+6. **Bilirkişi / sağlık kurulu incelemesi ve karar:** Mahkeme, ilacın hasta için tıbben gerekli olup olmadığını onkoloji uzmanlarından oluşan bir kurula değerlendirtir ve buna göre karar verir.
+
+### İş Mahkemesi mi, İdare Mahkemesi mi?
+
+Uygulamada 4/a (SSK) ve 4/b (Bağ-Kur) kapsamındaki sigortalılar ile bakmakla yükümlü oldukları kişiler bakımından davalar iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler bakımından ise idare mahkemesinde görülmektedir. Takip ettiğimiz Enhertu dosyalarında her iki yargı yolunda da karar verildiği görülmektedir.
+
+## Takip Ettiğimiz Enhertu Davalarından Kararlar
+
+VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyalarda Enhertu'ya ilişkin verilen kararların anonimleştirilmiş tam metinlerini yayımlıyoruz:
+
+- [Meme kanseri — Ankara 33. İş Mahkemesi gerekçeli kararı](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari): Mahkeme, sağlık kurulu raporunda ilacın hayati öneme haiz olduğu ve muadilinin bulunmadığının belirtilmesi üzerine ilaç bedelinin kesintisiz karşılanması gerektiğinin tespitine ve dava öncesi ödenen bedelin yasal faiziyle iadesine karar vermiştir.
+- [Mide kanseri — İdare mahkemesi yürütmenin durdurulması kararı](/tr/kararlarimiz/mide-kanseri-enhertu-idare-mahkemesi-karari): Ret işleminin yürütmesi teminatsız olarak durdurulmuştur.
+- [Adenoid kistik karsinom — Ankara 87. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/adenoid-kistik-karsinom-enhertu-is-mahkemesi-karari): İlacın 6 ay süreyle SGK tarafından karşılanmasına tedbiren karar verilmiştir.
+- [Meme kanseri — Ankara 27. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari-2): İlaç bedelinin ön inceleme duruşmasına kadar SGK tarafından karşılanmasına tedbiren karar verilmiştir.
+
+Tedbir ve yürütmenin durdurulması kararları geçici nitelikte ara kararlardır; davanın esasına ilişkin kesin bir sonuç anlamına gelmez. Her dosya kendi tıbbi ve hukuki koşulları içinde değerlendirilir.
+
+## Gerekli Belgeler
+
+| Belge | Açıklama |
+|---|---|
+| Sağlık kurulu raporu | İlacın gerekliliğini, muadil bulunmadığını ve kullanılmaması halindeki riskleri belirtmelidir |
+| Patoloji raporu | HER2 durumunu (pozitif, düşük veya mutasyon) gösterir |
+| Epikriz ve tedavi geçmişi | Önceki tedavi basamaklarını ve hastalığın seyrini gösterir |
+| Reçete | Tedaviyi yürüten uzman hekim tarafından düzenlenir |
+| TİTCK onayı | Endikasyon dışı kullanımlarda gereklidir |
+| SGK başvurusu ve ret yazısı | Dava şartı olan ön başvurunun ispatıdır |
+| Fatura ve ödeme belgeleri | İlaç cepten alındıysa iade talebinin dayanağıdır |
+
+Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Enhertu'nun SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
       `.trim(),
-      seoTitle: 'Enhertu (Trastuzumab Derukstekan) SGK Karşılama Süreci | VGS Hukuk',
+      seoTitle: 'Enhertu SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk',
       seoDescription:
-        'Trastuzumab derukstekan (Enhertu) ilaç bedelinin SGK\'ca karşılanması için başvurulabilecek hukuki yollar, ihtiyati tedbir ve endikasyon dışı ilaç mevzuatı.',
+        "Enhertu'nun SGK tarafından karşılanıp karşılanmadığı, Türkiye'deki ruhsatlı endikasyonları, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      faq: [
+        {
+          question: "Enhertu SGK ödeme listesinde var mı?",
+          answer:
+            "Hayır. Enhertu Türkiye'de ruhsatlıdır ancak SUT'ta trastuzumab derukstekan için tanımlanmış bir ödeme koşulu bulunmadığından SGK tarafından doğrudan karşılanmamaktadır.",
+        },
+        {
+          question: "Enhertu ile Herceptin (trastuzumab) aynı ilaç mı?",
+          answer:
+            "Hayır. İkisi de HER2'yi hedefler, ancak Enhertu trastuzumab antikoruna bağlanmış bir kemoterapötik ajan içeren farklı bir ilaçtır. Trastuzumab'ın SUT'ta ödeme koşulu bulunması, Enhertu'nun da ödeneceği anlamına gelmez.",
+        },
+        {
+          question: "HER2 düşük meme kanserinde Enhertu için dava açılabilir mi?",
+          answer:
+            "HER2 düşük metastatik meme kanseri Türkiye'de ruhsatlı endikasyonlar arasındadır. SGK ödeme yapmadığı için bu hastalar da ret işlemine karşı dava yoluna başvurabilir.",
+        },
+        {
+          question: "Enhertu için ödediğim parayı geri alabilir miyim?",
+          answer:
+            "Dava öncesinde ödenen ilaç bedellerinin iadesi de davada talep edilebilir. Takip ettiğimiz bir dosyada mahkeme, dava öncesi ödenen bedelin yasal faiziyle iadesine karar vermiştir. Bunun için fatura ve ödeme belgelerinin saklanması gerekir.",
+        },
+        {
+          question: "Dava sürerken Enhertu'ya nasıl ulaşırım?",
+          answer:
+            "Dava dilekçesiyle birlikte ihtiyati tedbir veya yürütmenin durdurulması talep edilebilir. Talebin kabulü halinde ilaç bedeli kararda belirtilen süre boyunca SGK tarafından karşılanır.",
+        },
+      ],
       merakEdilenler: [
         {
-          question: 'Enhertu (Trastuzumab Derukstekan) SGK Başvurusu Dilekçesi Nasıl Hazırlanır?',
+          question: "Enhertu SGK başvurusu dilekçesi nasıl hazırlanır?",
           answer:
-            "Dilekçede hastanın HER2 durumunu ve önceki tedavi geçmişini gösteren sağlık kurulu raporu, varsa TİTCK endikasyon dışı kullanım onayı, SGK'ya yapılan ön başvuru ile alınan ret veya zımni ret yazısı yer almalıdır. Tedavinin aciliyeti nedeniyle dilekçeye ayrıca ihtiyati tedbir talebi de eklenmelidir.",
+            "Başvuruda hastanın kimlik ve sigortalılık bilgileri, tanı, ilacın adı ve dozu açıkça yazılır. Dilekçeye sağlık kurulu raporu, HER2 durumunu gösteren patoloji raporu, reçete, varsa TİTCK onayı ve daha önce ödenen bedellere ait faturalar eklenir. Başvurunun yazılı yapılması ve evrak kayıt numarasının saklanması, ileride dava şartının ispatı için önemlidir.",
         },
         {
-          question: 'Enhertu Bedeli Nereden Temin Edilir?',
+          question: "Enhertu Türkiye'de nereden temin edilir?",
           answer:
-            'Enhertu, SUT\'un EK-4/A listesinde yer almadığından hastane eczaneleri üzerinden standart reçeteyle temin edilememektedir; ilaç genellikle TİTCK\'nın yurt dışı ilaç temin mekanizması veya özel eczaneler aracılığıyla ithal edilerek hastaya ulaştırılmaktadır.',
+            "Enhertu Türkiye'de ruhsatlı olduğundan eczaneler aracılığıyla temin edilebilir. SGK ödeme yapmadığı için bedel hasta tarafından karşılanır; tedbir kararı alınması halinde ise ödeme kararda belirtilen şekilde SGK tarafından yapılır.",
         },
         {
-          question: 'Enhertu İçin Ödenen Bedel Geri Alınabilir mi?',
+          question: "SGK Enhertu talebini neden reddeder?",
           answer:
-            "Evet. İlaç bedeli önce hasta tarafından karşılanmışsa, faturalar ve tıbbi belgelerle SGK'ya başvurup ret cevabı alındıktan sonra bedelin iadesi için dava açılabilir; 5510 sayılı Kanun'un 97. maddesi uyarınca bu talep 5 yıllık zamanaşımına tabidir.",
+            "Ret gerekçesi neredeyse her dosyada aynıdır: ilacın Bedeli Ödenecek İlaçlar Listesi'nde ve SUT'ta tanımlı bir ödeme koşulunun bulunmaması. Endikasyon dışı kullanımlarda TİTCK onayının eksikliği de ret gerekçesi olarak gösterilebilir.",
         },
         {
-          question: 'SGK Enhertu Talebini Neden Reddeder?',
+          question: "Enhertu davası ne kadar sürer?",
           answer:
-            "En sık ret gerekçesi, ilacın SUT'un Bedeli Ödenecek İlaçlar Listesi'nde (EK-4/A) hiç yer almamasıdır. Bunun yanında TİTCK onayının bulunmaması ve sağlık kurulu raporunun HER2 pozitifliğini veya önceki tedavi başarısızlığını yeterince belgelememesi de ret sebepleri arasındadır.",
+            "Geçici koruma talepleri genellikle dava açıldıktan kısa süre sonra değerlendirilir. Davanın esasına ilişkin karar ise mahkemenin iş yüküne ve sağlık kurulu incelemesine göre aylar sürebilir.",
         },
         {
-          question: 'Enhertu Davası Hangi Mahkemede Görülür?',
+          question: "Enhertu davası hangi mahkemede görülür?",
           answer:
-            'SSK veya Bağ-Kur kapsamındaki sigortalılar iş mahkemesinde, 5510 sayılı Kanun\'un 4/c maddesi kapsamındaki memur ve memur emeklileri ise idare mahkemesinde dava açar.',
+            "4/a ve 4/b kapsamındaki sigortalılar için iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler için idare mahkemesinde görülür.",
         },
       ],
     },
     en: {
-      title: 'Legal Processes for SGK Coverage of Trastuzumab Deruxtecan (Enhertu)',
+      title: 'Does SGK Cover Enhertu (Trastuzumab Deruxtecan)? 2026 Price and Litigation',
       summary:
-        'An academic review of the legal avenues available to obtain SGK coverage for trastuzumab deruxtecan (Enhertu) and other off-label targeted cancer therapies in Turkey.',
-      abstract:
-        'This article examines the administrative and judicial avenues available when the Social Security Institution (SGK) declines to cover the biologic drug Enhertu (trastuzumab deruxtecan). It provides an evaluation of interim injunctions, case law on off-label drug reimbursement, and the current regulatory framework.',
+        "Whether Enhertu is covered by SGK, its authorised indications in Turkey, its 2026 price, and claiming the drug cost through litigation.",
       content: `
-This content awaits migration of the full article text.
+**Enhertu (trastuzumab deruxtecan)** is a next-generation HER2-targeted cancer drug that received marketing authorisation in Turkey on 27 May 2024. However, because no reimbursement condition has been defined for it in the Health Implementation Communiqué (SUT), **as of today it is not directly covered by SGK in any indication.** Patients prescribed Enhertu are therefore left either to obtain the drug at their own expense or to file a lawsuit against SGK's refusal. In this article we explain what Enhertu is used for, why SGK does not pay for it, its current price, and how the cost of the drug can be claimed through legal action.
 
-**Introduction**
+## What Is Enhertu (Trastuzumab Deruxtecan)?
 
-Trastuzumab deruxtecan (INN) is a biologic agent of the antibody-drug conjugate (ADC) class used in the treatment of HER2-positive breast cancer and other solid tumours with HER2 expression. Registered in Turkey under the trade name "Enhertu", the drug had not been included in the SGK Health Implementation Communiqué (SUT) reimbursement lists as of 2023 and its cost is not covered by SGK.
+Enhertu is an **antibody-drug conjugate (ADC)**. It combines trastuzumab, an antibody that targets the HER2 protein, with a chemotherapeutic agent called deruxtecan. The antibody guides the drug to cancer cells carrying HER2, and the chemotherapeutic component acts inside the cell. The marketing authorisation holder is Daiichi Sankyo.
 
-**Legal Process**
+According to the Turkish Summary of Product Characteristics (KÜB), the main indications for which Enhertu is authorised are:
 
-The legal avenues for seeking SGK coverage of such drugs include:
+- **HER2-positive** metastatic or unresectable breast cancer
+- **HER2-low** metastatic or unresectable breast cancer
+- **HER2-positive** advanced gastric or gastro-oesophageal junction cancer
+- **HER2-mutant** advanced non-small cell lung cancer
 
-1. Administrative Application to SGK
-2. Action for Annulment before the Administrative Court
-3. Application for Interim Injunction
+Any other use (for example in a different tumour type, a different line of treatment, or a combination not included in the authorisation) counts as **off-label use** and is subject to patient-specific approval by the Ministry of Health.
 
-**Conclusion**
+## Does SGK Cover Enhertu?
 
-Original article content to be migrated here. This section is reserved for legal analysis of the reimbursement process.
+No. Although Enhertu is authorised in Turkey, Article 4.2.14.C of the SUT, titled "Drugs Subject to Special Arrangements", does not define any reimbursement condition for trastuzumab deruxtecan. Among HER2-targeted drugs, those with defined reimbursement conditions in the SUT include trastuzumab and trastuzumab emtansine. As a result:
+
+- SGK rejects applications for coverage of Enhertu on the grounds that **the drug is not on the reimbursement list or in the SUT**.
+- The refusal is issued regardless of the patient's cancer type or line of treatment.
+- The situation does not change even if the drug is prescribed within its authorised indication; marketing authorisation and reimbursement are separate processes.
+
+In practice, patients buy the drug from the pharmacy with their own funds and then take legal action to have the drug covered going forward and to recover the amounts they have paid.
+
+## Enhertu 2026 Price
+
+According to the current drug price list, the retail price of an **Enhertu 100 mg** vial is **44,538.10 TL** (as of the first half of 2026). The price was approximately 27,160 TL when the drug entered Turkey in August 2024 and has risen with exchange-rate-linked updates.
+
+The dose is calculated according to the patient's body weight, and the drug is generally administered **every three weeks**. For example, if about 4 vials are used per cycle at the breast cancer dose for a 70 kg patient, the cost of a single cycle exceeds **175,000 TL**. Since treatment can last for months, the total cost is unaffordable for most patients. We recommend confirming the current price with the pharmacy from which you will obtain the drug.
+
+## Legal Route When SGK Refuses
+
+To claim the cost of Enhertu from SGK, the following steps are generally followed:
+
+1. **Health board report and prescription:** The treating oncology specialists issue a health board report stating that the drug is necessary for the patient, that standard treatments have not been effective, and that no equivalent exists.
+2. **Off-label approval (if required):** If the drug will be used in an off-label indication, patient-specific approval is obtained from the Turkish Medicines and Medical Devices Agency (TİTCK).
+3. **Written application to SGK:** An application is made to SGK for coverage of the drug, together with the report, the prescription and any TİTCK approval. Invoices are also attached if costs have already been paid out of pocket.
+4. **Filing the lawsuit:** Upon SGK's refusal or its failure to respond in time, a case is filed before the **labour court** or the **administrative court**, depending on the patient's insurance status.
+5. **Request for interim protection:** Together with the statement of claim, an **interim injunction** is requested before the labour court, or a **stay of execution** before the administrative court, so that the drug is covered while the case is pending.
+6. **Expert / health board examination and decision:** The court has a panel of oncology specialists assess whether the drug is medically necessary for the patient and decides accordingly.
+
+### Labour Court or Administrative Court?
+
+In practice, cases concerning insured persons under 4/a (SSK) and 4/b (Bağ-Kur) and their dependants are heard by the labour courts, while cases concerning civil servants and persons covered by the Emekli Sandığı (Retirement Fund) are heard by the administrative courts. In the Enhertu cases we handle, decisions have been issued in both jurisdictions.
+
+## Decisions From the Enhertu Cases We Handle
+
+At VGS Hukuk & Danışmanlık, we publish the anonymised full texts of decisions concerning Enhertu issued in the cases we handle (the decision texts are in Turkish):
+
+- [Breast cancer — reasoned judgment of the Ankara 33rd Labour Court](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari): Upon the health board report stating that the drug was of vital importance and had no equivalent, the court ruled that the drug cost must be covered without interruption and that the amount paid before the lawsuit be refunded with statutory interest.
+- [Gastric cancer — stay of execution decision of the administrative court](/tr/kararlarimiz/mide-kanseri-enhertu-idare-mahkemesi-karari): The execution of the refusal was stayed without security.
+- [Adenoid cystic carcinoma — interim injunction of the Ankara 87th Labour Court](/tr/kararlarimiz/adenoid-kistik-karsinom-enhertu-is-mahkemesi-karari): The court ordered, as an interim measure, that the drug be covered by SGK for 6 months.
+- [Breast cancer — interim injunction of the Ankara 27th Labour Court](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari-2): The court ordered, as an interim measure, that the drug cost be covered by SGK until the preliminary hearing.
+
+Interim injunctions and stay of execution decisions are temporary interlocutory decisions; they do not constitute a final outcome on the merits of the case. Each file is assessed within its own medical and legal circumstances.
+
+## Required Documents
+
+| Document | Description |
+|---|---|
+| Health board report | Should state the necessity of the drug, the absence of an equivalent and the risks of not using it |
+| Pathology report | Shows the HER2 status (positive, low or mutant) |
+| Discharge summary and treatment history | Shows previous lines of treatment and the course of the disease |
+| Prescription | Issued by the treating specialist physician |
+| TİTCK approval | Required for off-label use |
+| SGK application and refusal letter | Proof of the prior application, which is a precondition for the lawsuit |
+| Invoices and payment records | Basis for the refund claim if the drug was paid for out of pocket |
+
+This content is for general informational purposes only and does not constitute legal advice. Price information is valid as of the publication date and may change. You can contact VGS Hukuk & Danışmanlık to have your specific situation regarding SGK coverage of Enhertu assessed.
       `.trim(),
-      seoTitle: 'SGK Coverage of Enhertu (Trastuzumab Deruxtecan) — Legal Process | VGS Law',
+      seoTitle: 'Does SGK Cover Enhertu? 2026 Price and Litigation | VGS Law',
       seoDescription:
-        'Legal avenues for obtaining SGK reimbursement of trastuzumab deruxtecan (Enhertu), including interim injunctions and off-label drug law in Turkey.',
+        "Whether Enhertu is covered by SGK, its authorised indications in Turkey, its 2026 price, and claiming the drug cost through litigation.",
+      faq: [
+        {
+          question: "Is Enhertu on the SGK reimbursement list?",
+          answer:
+            "No. Enhertu is authorised in Turkey, but since no reimbursement condition has been defined for trastuzumab deruxtecan in the SUT, it is not directly covered by SGK.",
+        },
+        {
+          question: "Are Enhertu and Herceptin (trastuzumab) the same drug?",
+          answer:
+            "No. Both target HER2, but Enhertu is a different drug containing a chemotherapeutic agent attached to the trastuzumab antibody. The fact that trastuzumab has a reimbursement condition in the SUT does not mean that Enhertu will also be covered.",
+        },
+        {
+          question: "Can a lawsuit be filed for Enhertu in HER2-low breast cancer?",
+          answer:
+            "HER2-low metastatic breast cancer is among the authorised indications in Turkey. Since SGK does not pay, these patients can also take legal action against the refusal.",
+        },
+        {
+          question: "Can I recover the money I paid for Enhertu?",
+          answer:
+            "The refund of drug costs paid before the lawsuit can also be claimed in the case. In one of the cases we handle, the court ordered the amount paid before the lawsuit to be refunded with statutory interest. Invoices and payment records must be kept for this purpose.",
+        },
+        {
+          question: "How can I access Enhertu while the case is ongoing?",
+          answer:
+            "An interim injunction or a stay of execution can be requested together with the statement of claim. If the request is granted, the drug cost is covered by SGK for the period specified in the decision.",
+        },
+      ],
       merakEdilenler: [
         {
-          question: 'How Should a Petition for an Enhertu (Trastuzumab Deruxtecan) SGK Application Be Prepared?',
+          question: "How Should an Enhertu SGK Application Petition Be Prepared?",
           answer:
-            "The petition should include a health board report documenting the patient's HER2 status and prior treatment history, any TİTCK off-label use approval, and the written pre-litigation application to SGK together with its refusal or implied refusal. Given the urgency of treatment, a request for an interim injunction should also be included.",
+            "The application should clearly state the patient's identity and insurance details, the diagnosis, and the name and dose of the drug. The health board report, the pathology report showing HER2 status, the prescription, any TİTCK approval and invoices for amounts already paid are attached. Making the application in writing and keeping the registry number is important for later proving that the precondition for the lawsuit has been met.",
         },
         {
-          question: 'Where Is the Cost of Enhertu Obtained From?',
+          question: "Where Can Enhertu Be Obtained in Turkey?",
           answer:
-            "Since Enhertu is not on SUT's Annex 4/A list, it cannot be obtained through a standard hospital-pharmacy prescription; the drug is generally imported and supplied to the patient through TİTCK's foreign drug procurement mechanism or through specialised pharmacies.",
+            "Since Enhertu is authorised in Turkey, it can be obtained through pharmacies. Because SGK does not pay for it, the cost is borne by the patient; if an interim injunction is obtained, payment is made by SGK as specified in the decision.",
         },
         {
-          question: 'Can the Amount Paid for Enhertu Be Reclaimed?',
+          question: "Why Does SGK Refuse Enhertu Requests?",
           answer:
-            'Yes. If the drug cost was initially paid by the patient, a case can be filed to reclaim it after applying to SGK with invoices and medical documents and receiving a refusal; under Article 97 of Law No. 5510, this claim is subject to a 5-year limitation period.',
+            "The ground for refusal is almost the same in every file: the drug is not on the Reimbursable Drugs List and no reimbursement condition is defined in the SUT. In off-label use, the absence of TİTCK approval may also be cited as a ground for refusal.",
         },
         {
-          question: 'Why Does SGK Refuse Enhertu Requests?',
+          question: "How Long Does an Enhertu Case Take?",
           answer:
-            "The most common ground is that the drug is not listed at all on SUT's Reimbursable Drugs List (Annex 4/A). The absence of TİTCK approval and a health board report that does not adequately document HER2 positivity or prior treatment failure are also common grounds for refusal.",
+            "Requests for interim protection are generally assessed shortly after the case is filed. A decision on the merits, however, may take months depending on the court's workload and the health board examination.",
         },
         {
-          question: 'Which Court Hears an Enhertu Case?',
+          question: "Which Court Hears an Enhertu Case?",
           answer:
-            'Insured persons under SSK or Bağ-Kur file their case before the labour court, while civil servants and retired civil servants within the scope of Article 4/c of Law No. 5510 file before the administrative court.',
+            "It is heard by the labour court for insured persons under 4/a and 4/b, and by the administrative court for civil servants and persons covered by the Emekli Sandığı.",
         },
       ],
     },
@@ -197,7 +353,7 @@ Original article content to be migrated here. This section is reserved for legal
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-20',
     related: {
-      articles: ['erbitux-sgk-karsiliyor-mu', 'bevax-sgk-karsiliyor-mu', 'trastuzumab-derukstekan-sgk-ilac-bedeli'],
+      articles: ['erbitux-sgk-karsiliyor-mu', 'bevax-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['kanser-ilaci-yetkili-mahkeme', 'odeme-listesi-disi-ilacta-ihtiyati-tedbir'],
     },
     tr: {
@@ -437,7 +593,7 @@ Cases based on an unjustified refusal within the approved indication tend to pro
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-22',
     related: {
-      articles: ['perjeta-sgk-karsiliyor-mu', 'bevax-sgk-karsiliyor-mu', 'trastuzumab-derukstekan-sgk-ilac-bedeli'],
+      articles: ['perjeta-sgk-karsiliyor-mu', 'bevax-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['endikasyon-disi-ilac-belgeler', 'kanser-ilaci-yetkili-mahkeme'],
     },
     tr: {
@@ -922,7 +1078,7 @@ SGK cases concerning Bevax can conclude in different timeframes depending on whe
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-27',
     related: {
-      articles: ['bevax-sgk-karsiliyor-mu', 'trastuzumab-derukstekan-sgk-ilac-bedeli'],
+      articles: ['bevax-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['odeme-listesi-disi-ilacta-ihtiyati-tedbir', 'endikasyon-disi-ilac-belgeler'],
     },
     tr: {
@@ -1192,7 +1348,7 @@ Drug cases filed against SGK generally conclude within an average of **6 to 18 m
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-29',
     related: {
-      articles: ['perjeta-sgk-karsiliyor-mu', 'trastuzumab-derukstekan-sgk-ilac-bedeli'],
+      articles: ['perjeta-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['kanser-ilaci-odeme-olcutleri', 'kanser-ilaci-yetkili-mahkeme'],
     },
     tr: {
