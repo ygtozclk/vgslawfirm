@@ -11,7 +11,6 @@ export interface Article {
   // sitemap, the publications list, /ilaclar and every related-content block.
   // Used while an article's full text is still pending.
   noindex?: boolean
-  readingTime: number
   author: string
   authorSlug: string
   authorTitle: string
@@ -65,7 +64,6 @@ export const articles: Article[] = [
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: true,
     drugName: { tr: 'Enhertu (Trastuzumab Derukstekan)', en: 'Enhertu (Trastuzumab Deruxtecan)' },
-    readingTime: 8,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -359,7 +357,6 @@ This content is for general informational purposes only and does not constitute 
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Keytruda (Pembrolizumab)', en: 'Keytruda (Pembrolizumab)' },
-    readingTime: 8,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -673,7 +670,6 @@ This content is for general informational purposes only and does not constitute 
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Imfinzi (Durvalumab)', en: 'Imfinzi (Durvalumab)' },
-    readingTime: 5,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -982,11 +978,526 @@ This content is for general informational purposes only and does not constitute 
     },
   },
   {
+    slug: 'lumakras-sgk-karsiliyor-mu',
+    categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
+    featured: false,
+    drugName: { tr: "Lumakras (Sotorasib)", en: "Lumakras (Sotorasib)" },
+    author: 'Av. Barış Ürün',
+    authorSlug: 'baris-urun',
+    authorTitle: 'Avukat',
+    authorBar: 'Ankara Barosu',
+    publishedAt: '2026-12-02',
+    related: {
+      articles: [
+        'keytruda-sgk-karsiliyor-mu',
+        'imfinzi-sgk-karsiliyor-mu',
+      ],
+      kararlar: [
+        'kanser-lumakras-idare-mahkemesi-karari',
+      ],
+    },
+    tr: {
+      shortAnswer:
+        "Hayır. Lumakras 2022'den beri Türkiye'de ruhsatlıdır ancak SUT'ta ödeme koşulu bulunmadığından SGK tarafından karşılanmaz. KRAS G12C mutasyonu olan hastalar ilaç bedeli için SGK'ya başvurup ret üzerine dava açabilir ve dava sürerken ihtiyati tedbir veya yürütmenin durdurulması isteyebilir.",
+      title: "Lumakras (Sotorasib) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
+      summary:
+        "Lumakras'ın SGK tarafından karşılanıp karşılanmadığı, KRAS G12C mutasyonlu akciğer kanserinde ruhsat koşulları, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      content: `
+**Lumakras (sotorasib)**, KRAS G12C mutasyonu taşıyan küçük hücreli dışı akciğer kanserinde kullanılan, ağızdan alınan hedefe yönelik bir ilaçtır. Türkiye'de 28 Ekim 2022'den beri ruhsatlıdır. Ancak Lumakras SGK'nın Bedeli Ödenecek İlaçlar Listesi'nde ve Sağlık Uygulama Tebliği'nde (SUT) yer almadığı için **SGK tarafından karşılanmamaktadır.** Aylık maliyeti yüz binlerce lirayı bulan ilacın bedeli için hastalar çoğunlukla dava yoluna başvurmak zorunda kalmaktadır.
+
+## Lumakras (Sotorasib) Nedir?
+
+Lumakras, kanser hücrelerinin büyümesinde rol oynayan **KRAS proteinindeki G12C mutasyonunu** hedef alan bir ilaçtır. Bu mutasyon, küçük hücreli dışı akciğer kanseri hastalarının yaklaşık %13'ünde görülür ve uzun yıllar boyunca hedefe yönelik bir tedavisi bulunmayan bir mutasyon olarak bilinmiştir. İlacın üreticisi Amgen'dir.
+
+Türkiye ruhsatına göre Lumakras şu hastalarda kullanılır:
+
+- Ameliyat edilemeyen, lokal ileri veya metastatik **küçük hücreli dışı akciğer kanseri** olan,
+- Tümöründe **KRAS G12C mutasyonu** bulunan,
+- Daha önce **en az bir basamak kemoterapi** (tek başına veya immünoterapi ile birlikte) almış,
+- Genel durumu tedaviye elverişli (ECOG 0-1) ve aktif beyin metastazı bulunmayan yetişkin hastalar.
+
+Standart dozu günde bir kez 960 mg'dır (8 adet 120 mg tablet). Tedavi, hastalık ilerleyene veya kabul edilemez yan etki gelişene kadar sürdürülür.
+
+## SGK Lumakras'ı Karşılıyor mu?
+
+Hayır. Lumakras Türkiye'de ruhsatlı olmasına rağmen SUT'ta sotorasib için tanımlanmış bir ödeme koşulu yoktur. Bu nedenle:
+
+- SGK, Lumakras için yapılan başvuruları **ilacın ödeme listesinde yer almadığı** gerekçesiyle reddetmektedir.
+- Ret, hastanın ruhsattaki tüm koşulları taşıyıp taşımadığından bağımsızdır; KRAS G12C mutasyonu kanıtlanmış ve önceki tedavileri tamamlamış bir hastanın başvurusu da reddedilebilmektedir.
+- Ruhsat ile geri ödeme ayrı süreçlerdir; ilacın ruhsatlı olması SGK'nın ödeme yapacağı anlamına gelmez.
+
+## Lumakras 2026 Fiyatı
+
+Lumakras 120 mg tablet formunda satılır. Bir aylık tedaviye karşılık gelen kutunun fiyatı **yaklaşık 258.000 TL**'dir (2026 yılı itibarıyla). İlaç her gün kullanıldığından tedavinin yıllık maliyeti **3 milyon TL'yi aşabilmektedir.** Fiyat döviz kuruna bağlı olarak güncellendiğinden, güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
+
+## SGK Ret Verdiğinde İzlenecek Hukuki Yol
+
+1. **Sağlık kurulu raporu ve reçete:** Tedaviyi yürüten onkoloji uzmanlarınca KRAS G12C mutasyonunun varlığını, önceki tedavi basamaklarını, ilacın gerekliliğini ve muadilinin bulunmadığını belirten rapor düzenlenir.
+2. **SGK'ya yazılı başvuru:** Rapor, mutasyon testi sonucu, reçete ve varsa ödeme belgeleriyle ilaç bedelinin karşılanması için SGK'ya başvurulur.
+3. **Dava açılması:** Ret veya süresinde cevap verilmemesi üzerine, sigortalılık statüsüne göre **iş mahkemesinde** veya **idare mahkemesinde** dava açılır.
+4. **Geçici koruma talebi:** İlaç her gün kullanıldığından tedavinin kesintiye uğramaması kritik önemdedir. Dava dilekçesiyle birlikte ihtiyati tedbir (iş mahkemesi) veya yürütmenin durdurulması (idare mahkemesi) talep edilir.
+5. **Sağlık kurulu / bilirkişi incelemesi ve karar:** Mahkeme, ilacın hasta için tıbben gerekli olup olmadığını onkoloji uzmanlarına değerlendirtir ve buna göre karar verir.
+
+## Takip Ettiğimiz Lumakras Davasından Karar
+
+VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyada verilen kararın anonimleştirilmiş tam metnini yayımlıyoruz:
+
+- [Ankara 2. İdare Mahkemesi yürütmenin durdurulması kararı](/tr/kararlarimiz/kanser-lumakras-idare-mahkemesi-karari): SGK'nın Lumakras bedelini kesintisiz karşılama talebini reddetmesi üzerine açılan davada mahkeme, işlemin kanser tedavisine ilişkin olduğunu ve uygulanması halinde etkisinin tükeneceğini değerlendirerek ret işleminin yürütmesini teminatsız olarak durdurmuştur.
+
+Yürütmenin durdurulması kararı geçici nitelikte bir ara karardır; davanın esasına ilişkin kesin bir sonuç anlamına gelmez. Her dosya kendi tıbbi ve hukuki koşulları içinde değerlendirilir.
+
+## Gerekli Belgeler
+
+| Belge | Açıklama |
+|---|---|
+| Sağlık kurulu raporu | İlacın gerekliliğini, tedavi basamağını ve muadil bulunmadığını belirtmelidir |
+| KRAS G12C mutasyon testi | Mutasyonun varlığını gösteren moleküler patoloji sonucu |
+| Patoloji ve epikriz | Tanıyı, evreyi ve önceki tedavileri gösterir |
+| Reçete | Tıbbi onkoloji uzmanınca düzenlenir |
+| SGK başvurusu ve ret yazısı | Dava şartı olan ön başvurunun ispatıdır |
+| Fatura ve ödeme belgeleri | İlaç cepten alındıysa iade talebinin dayanağıdır |
+
+Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Lumakras'ın SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
+      `.trim(),
+      seoTitle: "Lumakras SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk",
+      seoDescription:
+        "Lumakras'ın SGK tarafından karşılanıp karşılanmadığı, KRAS G12C mutasyonlu akciğer kanserinde ruhsat koşulları, 2026 fiyatı ve ilaç bedeli için dava.",
+      faq: [
+        {
+          question: "Lumakras SGK ödeme listesinde var mı?",
+          answer:
+            "Hayır. Lumakras 2022'den beri Türkiye'de ruhsatlıdır ancak SUT'ta ödeme koşulu bulunmadığından SGK tarafından karşılanmamaktadır.",
+        },
+        {
+          question: "KRAS G12C mutasyonum var, SGK yine de öder mi?",
+          answer:
+            "Mutasyonun varlığı ilacın ruhsata uygun kullanıldığını gösterir, ancak SGK ödeme listesinde olmayan bir ilacı mutasyon olsa da ödememektedir. Bu durumda ret işlemine karşı dava açılabilir.",
+        },
+        {
+          question: "Lumakras için ödediğim parayı geri alabilir miyim?",
+          answer:
+            "Dava öncesinde ödenen ilaç bedellerinin iadesi davada talep edilebilir. Bunun için fatura ve ödeme belgelerinin saklanması gerekir.",
+        },
+        {
+          question: "Dava sürerken Lumakras'a nasıl ulaşırım?",
+          answer:
+            "Dava dilekçesiyle birlikte ihtiyati tedbir veya yürütmenin durdurulması talep edilebilir. Talebin kabulü halinde ilaç bedeli kararda belirtilen süre boyunca SGK tarafından karşılanır.",
+        },
+        {
+          question: "Lumakras davası hangi mahkemede görülür?",
+          answer:
+            "4/a ve 4/b kapsamındaki sigortalılar için iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler için idare mahkemesinde görülür.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "Lumakras SGK başvurusu dilekçesi nasıl hazırlanır?",
+          answer:
+            "Başvuruda tanı, KRAS G12C mutasyon sonucu, önceki tedavi basamakları, ilacın adı ve dozu açıkça yazılır. Dilekçeye sağlık kurulu raporu, moleküler patoloji sonucu, epikriz, reçete ve daha önce ödenen bedellere ait faturalar eklenir. Başvurunun yazılı yapılması ve evrak kayıt numarasının saklanması önemlidir.",
+        },
+        {
+          question: "SGK Lumakras talebini neden reddeder?",
+          answer:
+            "Ret gerekçesi neredeyse her dosyada aynıdır: ilacın Bedeli Ödenecek İlaçlar Listesi'nde ve SUT'ta yer almaması. Ret, hastanın tıbbi durumundan bağımsız olarak verilmektedir.",
+        },
+        {
+          question: "Lumakras neden bu kadar pahalı?",
+          answer:
+            "Lumakras her gün 8 tablet kullanılan ve tedavisi aylarca süren bir ilaçtır. Döviz kuruna bağlı fiyatlandırma ve yüksek günlük doz nedeniyle aylık maliyeti çok yüksektir.",
+        },
+        {
+          question: "Lumakras davası ne kadar sürer?",
+          answer:
+            "Geçici koruma talepleri genellikle dava açıldıktan kısa süre sonra değerlendirilir. Davanın esasına ilişkin karar ise mahkemenin iş yüküne ve sağlık kurulu incelemesine göre aylar sürebilir.",
+        },
+        {
+          question: "Lumakras kolorektal kanserde kullanılabilir mi?",
+          answer:
+            "Bazı ülkelerde Lumakras, KRAS G12C mutasyonlu kolorektal kanserde panitumumab ile birlikte kullanılmaktadır. Türkiye'de ruhsatı akciğer kanseri içindir; farklı bir kullanım endikasyon dışı sayılır ve Sağlık Bakanlığı'nın hasta bazında onayını gerektirir.",
+        },
+      ],
+    },
+    en: {
+      shortAnswer:
+        "No. Lumakras has been licensed in Turkey since 2022, but because the SUT sets no reimbursement conditions for it, SGK does not cover it. Patients with the KRAS G12C mutation can apply to SGK for the cost of the drug and, if refused, file a lawsuit and request an interim injunction or a stay of execution while the case is pending.",
+      title: "Does SGK Cover Lumakras (Sotorasib)? 2026 Price and Litigation",
+      summary:
+        "Whether SGK covers Lumakras, its licensing conditions in KRAS G12C-mutated lung cancer, its 2026 price, and claiming the drug cost through litigation.",
+      content: `
+**Lumakras (sotorasib)** is an orally taken targeted drug used in non-small cell lung cancer carrying the KRAS G12C mutation. It has been licensed in Turkey since 28 October 2022. However, because Lumakras is not included in SGK's List of Reimbursable Drugs or in the Health Implementation Communiqué (SUT), **it is not covered by SGK.** For a drug whose monthly cost runs into hundreds of thousands of lira, patients are mostly forced to go to court for its cost.
+
+## What Is Lumakras (Sotorasib)?
+
+Lumakras is a drug that targets the **G12C mutation in the KRAS protein**, which plays a role in the growth of cancer cells. This mutation is seen in about 13% of non-small cell lung cancer patients and for many years was known as a mutation with no targeted treatment. The drug is manufactured by Amgen.
+
+Under its Turkish licence, Lumakras is used in adult patients who:
+
+- have inoperable, locally advanced or metastatic **non-small cell lung cancer**,
+- have the **KRAS G12C mutation** in their tumour,
+- have previously received **at least one line of chemotherapy** (alone or together with immunotherapy),
+- are in a general condition suitable for treatment (ECOG 0-1) and have no active brain metastases.
+
+The standard dose is 960 mg once a day (8 tablets of 120 mg). Treatment continues until the disease progresses or unacceptable side effects develop.
+
+## Does SGK Cover Lumakras?
+
+No. Although Lumakras is licensed in Turkey, the SUT defines no reimbursement condition for sotorasib. Therefore:
+
+- SGK refuses applications for Lumakras on the ground that **the drug is not on the reimbursement list**.
+- The refusal is independent of whether the patient meets all the conditions in the licence; the application of a patient with a proven KRAS G12C mutation who has completed previous treatments can also be refused.
+- Licensing and reimbursement are separate processes; a drug being licensed does not mean SGK will pay for it.
+
+## Lumakras 2026 Price
+
+Lumakras is sold as 120 mg tablets. The price of a box corresponding to one month of treatment is **approximately TRY 258,000** (as of 2026). Since the drug is used every day, the annual cost of treatment **can exceed TRY 3 million.** As the price is updated in line with the exchange rate, we recommend confirming the current price with the pharmacy from which you will obtain the drug.
+
+## Legal Route When SGK Refuses
+
+1. **Health board report and prescription:** The treating oncologists issue a report stating the presence of the KRAS G12C mutation, the previous lines of treatment, the necessity of the drug and the absence of an equivalent.
+2. **Written application to SGK:** An application is made to SGK for the cost of the drug, with the report, the mutation test result, the prescription and any payment records.
+3. **Filing the lawsuit:** Upon refusal, or if no reply is given in time, a lawsuit is filed before the **labour court** or the **administrative court**, depending on the insurance status.
+4. **Request for interim protection:** Since the drug is used every day, it is critical that treatment is not interrupted. Together with the statement of claim, an interim injunction (labour court) or a stay of execution (administrative court) is requested.
+5. **Health board / expert review and decision:** The court has oncology specialists assess whether the drug is medically necessary for the patient and decides accordingly.
+
+## Decision From the Lumakras Case We Handle
+
+At VGS Hukuk & Danışmanlık, we publish the anonymised full text of the decision issued in the case we handle (the decision text is in Turkish):
+
+- [Ankara 2nd Administrative Court stay of execution](/tr/kararlarimiz/kanser-lumakras-idare-mahkemesi-karari): In the lawsuit filed after SGK refused the request for Lumakras to be covered without interruption, the court held that the act concerned cancer treatment and that its effect would be exhausted if it were implemented, and stayed the execution of the refusal without security.
+
+A stay of execution is a temporary interlocutory decision; it does not mean a final outcome on the merits of the case. Each file is assessed within its own medical and legal circumstances.
+
+## Required Documents
+
+| Document | Description |
+|---|---|
+| Health board report | Should state the necessity of the drug, the line of treatment and the absence of an equivalent |
+| KRAS G12C mutation test | Molecular pathology result showing the presence of the mutation |
+| Pathology and discharge summary | Shows the diagnosis, the stage and previous treatments |
+| Prescription | Issued by a medical oncologist |
+| SGK application and refusal letter | Proof of the prior application, which is a precondition for the lawsuit |
+| Invoices and payment records | Basis for the refund claim if the drug was paid for out of pocket |
+
+This content is for general informational purposes only and does not constitute legal advice. Price information is valid as of the publication date and may change. To have your specific situation regarding SGK coverage of Lumakras assessed, you can contact VGS Hukuk & Danışmanlık.
+      `.trim(),
+      seoTitle: "Does SGK Cover Lumakras? 2026 Price and Litigation | VGS Law",
+      seoDescription:
+        "Whether SGK covers Lumakras, its licensing conditions in KRAS G12C-mutated lung cancer, its 2026 price, and claiming the drug cost through litigation.",
+      faq: [
+        {
+          question: "Is Lumakras on SGK's reimbursement list?",
+          answer:
+            "No. Lumakras has been licensed in Turkey since 2022, but because the SUT sets no reimbursement condition for it, it is not covered by SGK.",
+        },
+        {
+          question: "I have the KRAS G12C mutation; will SGK pay anyway?",
+          answer:
+            "The presence of the mutation shows that the drug is used in line with its licence, but SGK does not pay for a drug that is not on the reimbursement list, even if the mutation is present. In that case a lawsuit can be filed against the refusal.",
+        },
+        {
+          question: "Can I get back the money I paid for Lumakras?",
+          answer:
+            "The refund of drug costs paid before the lawsuit can be claimed in the lawsuit. For this, invoices and payment records must be kept.",
+        },
+        {
+          question: "How do I get access to Lumakras while the case is pending?",
+          answer:
+            "An interim injunction or a stay of execution can be requested together with the statement of claim. If the request is granted, the drug cost is covered by SGK for the period specified in the decision.",
+        },
+        {
+          question: "Which court hears a Lumakras lawsuit?",
+          answer:
+            "For insured persons under Article 4/a and 4/b, the labour court; for public servants and persons covered by the Retirement Fund (Emekli Sandığı), the administrative court.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "How is an SGK application for Lumakras prepared?",
+          answer:
+            "The application clearly states the diagnosis, the KRAS G12C mutation result, the previous lines of treatment, and the drug name and dose. The health board report, the molecular pathology result, the discharge summary, the prescription and invoices for costs already paid are attached. It is important to make the application in writing and keep the document registration number.",
+        },
+        {
+          question: "Why does SGK refuse a Lumakras request?",
+          answer:
+            "The ground for refusal is the same in almost every file: the drug is not included in the List of Reimbursable Drugs or in the SUT. The refusal is given regardless of the patient's medical condition.",
+        },
+        {
+          question: "Why is Lumakras so expensive?",
+          answer:
+            "Lumakras is taken as 8 tablets every day and treatment lasts for months. Because of exchange-rate-based pricing and the high daily dose, the monthly cost is very high.",
+        },
+        {
+          question: "How long does a Lumakras lawsuit take?",
+          answer:
+            "Requests for interim protection are usually assessed shortly after the lawsuit is filed. A decision on the merits may take months, depending on the court's workload and the health board review.",
+        },
+        {
+          question: "Can Lumakras be used in colorectal cancer?",
+          answer:
+            "In some countries Lumakras is used together with panitumumab in KRAS G12C-mutated colorectal cancer. In Turkey its licence is for lung cancer; any other use counts as off-label and requires patient-specific approval from the Ministry of Health.",
+        },
+      ],
+    },
+  },
+  {
+    slug: 'yulareb-sgk-karsiliyor-mu',
+    categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
+    featured: false,
+    drugName: { tr: "Yulareb (Abemasiklib)", en: "Yulareb (Abemaciclib)" },
+    author: 'Av. Barış Ürün',
+    authorSlug: 'baris-urun',
+    authorTitle: 'Avukat',
+    authorBar: 'Ankara Barosu',
+    publishedAt: '2026-12-02',
+    related: {
+      articles: [
+        'enhertu-sgk-karsiliyor-mu',
+        'perjeta-sgk-karsiliyor-mu',
+      ],
+      kararlar: [
+        'kanser-yulareb-is-mahkemesi-karari',
+      ],
+    },
+    tr: {
+      shortAnswer:
+        "Hayır. Yulareb 2019'dan beri Türkiye'de ruhsatlıdır ancak SUT'ta ödeme koşulu bulunmadığından ne erken evre ne de metastatik meme kanserinde SGK tarafından karşılanır. İlaç bedeli için SGK'ya başvurulup ret üzerine dava açılabilir ve ihtiyati tedbir istenebilir.",
+      title: "Yulareb (Abemasiklib) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
+      summary:
+        "Yulareb'in SGK tarafından karşılanıp karşılanmadığı, erken evre ve metastatik meme kanserinde ruhsat koşulları, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      content: `
+**Yulareb (abemasiklib)**, hormon reseptörü pozitif, HER2 negatif meme kanserinde kullanılan ve ağızdan alınan bir akıllı ilaçtır. Türkiye'de 2019'dan beri ruhsatlıdır. Ancak Yulareb, SGK'nın Bedeli Ödenecek İlaçlar Listesi'nde ve Sağlık Uygulama Tebliği'nde (SUT) yer almadığı için **SGK tarafından karşılanmamaktadır.** Aynı ilaç sınıfındaki palbosiklib ve ribosiklibin metastatik hastalıkta karşılanması, Yulareb kullanan hastalar açısından farkı daha da belirgin hale getirmektedir.
+
+## Yulareb (Abemasiklib) Nedir?
+
+Yulareb, kanser hücrelerinin bölünmesinde rol oynayan **CDK4/6** enzimlerini engelleyen bir ilaçtır ve hormon (endokrin) tedavisiyle birlikte kullanılır. Ruhsat sahibi Lilly'dir; ilaç Türkiye'de önce Verzenios adıyla satılmış, aynı ruhsatla Yulareb adını almıştır. Türkiye'deki ruhsatlı kullanım alanları şunlardır:
+
+- **Erken evre meme kanseri:** Nüks riski yüksek, HR pozitif, HER2 negatif meme kanserinde ameliyat sonrası (adjuvan) tedavide, hormon tedavisiyle birlikte **2 yıl** süreyle.
+- **Metastatik meme kanseri:** Menopoz sonrası, hormon reseptörü pozitif, HER2 negatif hastalarda belirli koşullarla aromataz inhibitörü veya fulvestrant ile birlikte.
+
+Erken evre kullanımı, uluslararası monarchE çalışmasına dayanır. Abemasiklib, yüksek riskli erken evre meme kanserinde nüks riskini azalttığı ve genel sağkalıma katkısı gösterilen ilk CDK4/6 inhibitörüdür.
+
+## SGK Yulareb'i Karşılıyor mu?
+
+Hayır. Yulareb Türkiye'de ruhsatlı olmasına rağmen SUT'ta abemasiklib için tanımlanmış bir ödeme koşulu yoktur. Bu nedenle:
+
+- SGK, Yulareb için yapılan başvuruları **ilacın ödeme listesinde yer almadığı** gerekçesiyle reddetmektedir.
+- Ret hem erken evre (adjuvan) hem de metastatik kullanımda verilmektedir.
+- Aynı sınıftaki palbosiklib ve ribosiklib metastatik meme kanserinde SUT koşullarıyla karşılanmakta, ancak abemasiklib bu kapsama alınmamıştır. Erken evre (adjuvan) kullanımda ise bu sınıfın hiçbir ilacı ödeme kapsamında değildir.
+
+## Yulareb 2026 Fiyatı
+
+Güncel ilaç fiyat listesine göre **Yulareb 150 mg 42 tablet** kutunun perakende satış fiyatı **62.529,69 TL**'dir (2026 yılı ilk yarısı itibarıyla). Erken evrede ilaç günde iki kez 150 mg kullanıldığından bir kutu yaklaşık 3 hafta yeter. Bu fiyatla **2 yıllık tedavinin maliyeti 2 milyon TL'nin üzerine** çıkmaktadır. Güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
+
+## SGK Ret Verdiğinde İzlenecek Hukuki Yol
+
+1. **Sağlık kurulu raporu ve reçete:** Tedaviyi yürüten onkoloji uzmanlarınca hastalığın evresini, hormon reseptörü ve HER2 durumunu, nüks riskini, ilacın gerekliliğini ve muadilinin bulunmadığını belirten rapor düzenlenir.
+2. **SGK'ya yazılı başvuru:** Rapor, patoloji sonucu, reçete ve varsa ödeme belgeleriyle ilaç bedelinin karşılanması için SGK'ya başvurulur.
+3. **Dava açılması:** Ret veya süresinde cevap verilmemesi üzerine, sigortalılık statüsüne göre **iş mahkemesinde** veya **idare mahkemesinde** dava açılır.
+4. **Geçici koruma talebi:** Dava dilekçesiyle birlikte ihtiyati tedbir (iş mahkemesi) veya yürütmenin durdurulması (idare mahkemesi) talep edilir.
+5. **Sağlık kurulu / bilirkişi incelemesi ve karar:** Mahkeme, ilacın hasta için tıbben gerekli olup olmadığını onkoloji uzmanlarına değerlendirtir ve buna göre karar verir.
+
+## Takip Ettiğimiz Yulareb Davasından Karar
+
+VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyada verilen kararın anonimleştirilmiş tam metnini yayımlıyoruz:
+
+- [Ankara 17. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/kanser-yulareb-is-mahkemesi-karari): Dava sırasında alınan sağlık kurulu raporu üzerine mahkeme, yaklaşık ispat koşulunun sağlandığını ve tedavinin aksaması halinde telafisi güç zararlar doğabileceğini değerlendirerek YULAREB 150 mg bedelinin SGK tarafından karşılanmasına teminatsız ihtiyati tedbir kararı vermiştir.
+
+İhtiyati tedbir kararı geçici nitelikte bir ara karardır; davanın esasına ilişkin kesin bir sonuç anlamına gelmez. Her dosya kendi tıbbi ve hukuki koşulları içinde değerlendirilir.
+
+## Gerekli Belgeler
+
+| Belge | Açıklama |
+|---|---|
+| Sağlık kurulu raporu | Evreyi, nüks riskini, ilacın gerekliliğini ve muadil bulunmadığını belirtmelidir |
+| Patoloji raporu | Hormon reseptörü (ER/PR) ve HER2 durumunu gösterir |
+| Ameliyat ve epikriz raporları | Tümör boyutu, lenf nodu tutulumu ve önceki tedavileri gösterir |
+| Reçete | Tıbbi onkoloji uzmanınca düzenlenir |
+| SGK başvurusu ve ret yazısı | Dava şartı olan ön başvurunun ispatıdır |
+| Fatura ve ödeme belgeleri | İlaç cepten alındıysa iade talebinin dayanağıdır |
+
+Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Yulareb'in SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
+      `.trim(),
+      seoTitle: "Yulareb SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk",
+      seoDescription:
+        "Yulareb'in SGK tarafından karşılanıp karşılanmadığı, erken evre ve metastatik meme kanserinde ruhsat koşulları, 2026 fiyatı ve ilaç bedeli için dava.",
+      faq: [
+        {
+          question: "Yulareb SGK ödeme listesinde var mı?",
+          answer:
+            "Hayır. Yulareb 2019'dan beri Türkiye'de ruhsatlıdır ancak SUT'ta ödeme koşulu bulunmadığından SGK tarafından karşılanmamaktadır.",
+        },
+        {
+          question: "Erken evre meme kanserinde Yulareb için dava açılabilir mi?",
+          answer:
+            "Evet. Nüks riski yüksek erken evre meme kanserinde adjuvan kullanım Türkiye'de ruhsatlıdır. SGK ödeme yapmadığı için ret işlemine karşı dava yoluna başvurulabilir.",
+        },
+        {
+          question: "Palbosiklib ve ribosiklib ödeniyor da Yulareb neden ödenmiyor?",
+          answer:
+            "Palbosiklib ve ribosiklib metastatik meme kanserinde SUT'ta tanımlı koşullarla ödeme kapsamına alınmıştır; abemasiklib için böyle bir düzenleme yapılmamıştır. Ödeme kapsamı ilaç bazında belirlenir.",
+        },
+        {
+          question: "Yulareb için ödediğim parayı geri alabilir miyim?",
+          answer:
+            "Dava öncesinde ödenen ilaç bedellerinin iadesi davada talep edilebilir. Bunun için fatura ve ödeme belgelerinin saklanması gerekir.",
+        },
+        {
+          question: "Dava sürerken Yulareb'e nasıl ulaşırım?",
+          answer:
+            "Dava dilekçesiyle birlikte ihtiyati tedbir veya yürütmenin durdurulması talep edilebilir. Talebin kabulü halinde ilaç bedeli kararda belirtilen süre boyunca SGK tarafından karşılanır.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "Yulareb SGK başvurusu dilekçesi nasıl hazırlanır?",
+          answer:
+            "Başvuruda tanı, evre, hormon reseptörü ve HER2 durumu, ilacın adı ve dozu açıkça yazılır. Dilekçeye sağlık kurulu raporu, patoloji ve ameliyat raporları, reçete ve daha önce ödenen bedellere ait faturalar eklenir.",
+        },
+        {
+          question: "SGK Yulareb talebini neden reddeder?",
+          answer:
+            "Ret gerekçesi, ilacın Bedeli Ödenecek İlaçlar Listesi'nde ve SUT'ta yer almamasıdır. Ret, erken evre ve metastatik kullanımda aynı gerekçeyle verilmektedir.",
+        },
+        {
+          question: "Yulareb 150 mg günde kaç tablet kullanılır?",
+          answer:
+            "Erken evrede genellikle günde iki kez 150 mg kullanılır. Doz, yan etkilere göre hekim tarafından azaltılabilir. Kullanım şekli ve süresi her zaman tedaviyi yürüten hekim tarafından belirlenir.",
+        },
+        {
+          question: "Yulareb davası ne kadar sürer?",
+          answer:
+            "Geçici koruma talepleri genellikle dava açıldıktan kısa süre sonra değerlendirilir. Davanın esasına ilişkin karar ise mahkemenin iş yüküne ve sağlık kurulu incelemesine göre aylar sürebilir.",
+        },
+        {
+          question: "Yulareb davası hangi mahkemede görülür?",
+          answer:
+            "4/a ve 4/b kapsamındaki sigortalılar için iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler için idare mahkemesinde görülür.",
+        },
+      ],
+    },
+    en: {
+      shortAnswer:
+        "No. Yulareb has been licensed in Turkey since 2019, but because the SUT sets no reimbursement conditions for it, SGK covers it neither in early-stage nor in metastatic breast cancer. A claim for the cost of the drug can be made to SGK and, if it is refused, a lawsuit can be filed and an interim injunction requested.",
+      title: "Does SGK Cover Yulareb (Abemaciclib)? 2026 Price and Litigation",
+      summary:
+        "Whether SGK covers Yulareb, its licensing conditions in early-stage and metastatic breast cancer, its 2026 price, and claiming the drug cost through litigation.",
+      content: `
+**Yulareb (abemaciclib)** is an orally taken targeted drug used in hormone receptor-positive, HER2-negative breast cancer. It has been licensed in Turkey since 2019. However, because Yulareb is not included in SGK's List of Reimbursable Drugs or in the Health Implementation Communiqué (SUT), **it is not covered by SGK.** The fact that palbociclib and ribociclib, drugs in the same class, are covered in metastatic disease makes the difference even more striking for patients using Yulareb.
+
+## What Is Yulareb (Abemaciclib)?
+
+Yulareb is a drug that inhibits the **CDK4/6** enzymes, which play a role in the division of cancer cells, and it is used together with hormone (endocrine) therapy. The marketing authorisation holder is Lilly; the drug was first sold in Turkey under the name Verzenios and took the name Yulareb under the same licence. Its licensed uses in Turkey are:
+
+- **Early-stage breast cancer:** In post-surgery (adjuvant) treatment of HR-positive, HER2-negative breast cancer at high risk of recurrence, together with hormone therapy, for **2 years**.
+- **Metastatic breast cancer:** In postmenopausal, hormone receptor-positive, HER2-negative patients, under certain conditions, together with an aromatase inhibitor or fulvestrant.
+
+The early-stage use is based on the international monarchE study. Abemaciclib is the first CDK4/6 inhibitor shown to reduce the risk of recurrence and to contribute to overall survival in high-risk early-stage breast cancer.
+
+## Does SGK Cover Yulareb?
+
+No. Although Yulareb is licensed in Turkey, the SUT defines no reimbursement condition for abemaciclib. Therefore:
+
+- SGK refuses applications for Yulareb on the ground that **the drug is not on the reimbursement list**.
+- The refusal is given both in early-stage (adjuvant) and in metastatic use.
+- Palbociclib and ribociclib, in the same class, are covered under SUT conditions in metastatic breast cancer, but abemaciclib has not been brought within this scope. In early-stage (adjuvant) use, none of the drugs in this class is reimbursed.
+
+## Yulareb 2026 Price
+
+According to the current drug price list, the retail price of a box of **Yulareb 150 mg, 42 tablets** is **TRY 62,529.69** (as of the first half of 2026). In early-stage disease the drug is taken at 150 mg twice a day, so one box lasts about 3 weeks. At this price, **the cost of 2 years of treatment exceeds TRY 2 million**. We recommend confirming the current price with the pharmacy from which you will obtain the drug.
+
+## Legal Route When SGK Refuses
+
+1. **Health board report and prescription:** The treating oncologists issue a report stating the stage of the disease, the hormone receptor and HER2 status, the risk of recurrence, the necessity of the drug and the absence of an equivalent.
+2. **Written application to SGK:** An application is made to SGK for the cost of the drug, with the report, the pathology result, the prescription and any payment records.
+3. **Filing the lawsuit:** Upon refusal, or if no reply is given in time, a lawsuit is filed before the **labour court** or the **administrative court**, depending on the insurance status.
+4. **Request for interim protection:** Together with the statement of claim, an interim injunction (labour court) or a stay of execution (administrative court) is requested.
+5. **Health board / expert review and decision:** The court has oncology specialists assess whether the drug is medically necessary for the patient and decides accordingly.
+
+## Decision From the Yulareb Case We Handle
+
+At VGS Hukuk & Danışmanlık, we publish the anonymised full text of the decision issued in the case we handle (the decision text is in Turkish):
+
+- [Ankara 17th Labour Court interim injunction](/tr/kararlarimiz/kanser-yulareb-is-mahkemesi-karari): On the basis of the health board report obtained during the proceedings, the court held that the condition of prima facie proof was met and that irreparable harm could arise if treatment were disrupted, and granted an interim injunction without security for the cost of YULAREB 150 mg to be covered by SGK.
+
+An interim injunction is a temporary interlocutory decision; it does not mean a final outcome on the merits of the case. Each file is assessed within its own medical and legal circumstances.
+
+## Required Documents
+
+| Document | Description |
+|---|---|
+| Health board report | Should state the stage, the risk of recurrence, the necessity of the drug and the absence of an equivalent |
+| Pathology report | Shows the hormone receptor (ER/PR) and HER2 status |
+| Surgery and discharge reports | Show the tumour size, lymph node involvement and previous treatments |
+| Prescription | Issued by a medical oncologist |
+| SGK application and refusal letter | Proof of the prior application, which is a precondition for the lawsuit |
+| Invoices and payment records | Basis for the refund claim if the drug was paid for out of pocket |
+
+This content is for general informational purposes only and does not constitute legal advice. Price information is valid as of the publication date and may change. To have your specific situation regarding SGK coverage of Yulareb assessed, you can contact VGS Hukuk & Danışmanlık.
+      `.trim(),
+      seoTitle: "Does SGK Cover Yulareb? 2026 Price and Litigation | VGS Law",
+      seoDescription:
+        "Whether SGK covers Yulareb, its licensing conditions in early-stage and metastatic breast cancer, its 2026 price, and claiming the drug cost through litigation.",
+      faq: [
+        {
+          question: "Is Yulareb on SGK's reimbursement list?",
+          answer:
+            "No. Yulareb has been licensed in Turkey since 2019, but because the SUT sets no reimbursement condition for it, it is not covered by SGK.",
+        },
+        {
+          question: "Can a lawsuit be filed for Yulareb in early-stage breast cancer?",
+          answer:
+            "Yes. Adjuvant use in early-stage breast cancer at high risk of recurrence is licensed in Turkey. Since SGK does not pay, legal action can be taken against the refusal.",
+        },
+        {
+          question: "Palbociclib and ribociclib are reimbursed, so why is Yulareb not?",
+          answer:
+            "Palbociclib and ribociclib have been brought under reimbursement in metastatic breast cancer under conditions defined in the SUT; no such arrangement has been made for abemaciclib. Reimbursement scope is determined drug by drug.",
+        },
+        {
+          question: "Can I get back the money I paid for Yulareb?",
+          answer:
+            "The refund of drug costs paid before the lawsuit can be claimed in the lawsuit. For this, invoices and payment records must be kept.",
+        },
+        {
+          question: "How do I get access to Yulareb while the case is pending?",
+          answer:
+            "An interim injunction or a stay of execution can be requested together with the statement of claim. If the request is granted, the drug cost is covered by SGK for the period specified in the decision.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "How is an SGK application for Yulareb prepared?",
+          answer:
+            "The application clearly states the diagnosis, stage, hormone receptor and HER2 status, and the drug name and dose. The health board report, the pathology and surgery reports, the prescription and invoices for costs already paid are attached.",
+        },
+        {
+          question: "Why does SGK refuse a Yulareb request?",
+          answer:
+            "The ground for refusal is that the drug is not included in the List of Reimbursable Drugs or in the SUT. The refusal is given on the same ground in both early-stage and metastatic use.",
+        },
+        {
+          question: "How many Yulareb 150 mg tablets are taken per day?",
+          answer:
+            "In early-stage disease, 150 mg is usually taken twice a day. The physician may reduce the dose depending on side effects. The method and duration of use are always determined by the treating physician.",
+        },
+        {
+          question: "How long does a Yulareb lawsuit take?",
+          answer:
+            "Requests for interim protection are usually assessed shortly after the lawsuit is filed. A decision on the merits may take months, depending on the court's workload and the health board review.",
+        },
+        {
+          question: "Which court hears a Yulareb lawsuit?",
+          answer:
+            "For insured persons under Article 4/a and 4/b, the labour court; for public servants and persons covered by the Retirement Fund (Emekli Sandığı), the administrative court.",
+        },
+      ],
+    },
+  },
+  {
     slug: 'perjeta-sgk-karsiliyor-mu',
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Perjeta', en: 'Perjeta' },
-    readingTime: 7,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -1231,7 +1742,6 @@ Cases based on an unjustified refusal within the approved indication tend to pro
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Erbitux', en: 'Erbitux' },
-    readingTime: 7,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -1481,7 +1991,6 @@ Cases based on an unjustified refusal within SUT conditions can proceed relative
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Bevax', en: 'Bevax' },
-    readingTime: 7,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -1726,7 +2235,6 @@ SGK cases concerning Bevax can conclude in different timeframes depending on whe
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Trodelvy', en: 'Trodelvy' },
-    readingTime: 8,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -2001,7 +2509,6 @@ Drug cases filed against SGK generally conclude within an average of **6 to 18 m
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'İhtiyati Tedbir'],
     featured: false,
     drugName: { tr: 'Prexet', en: 'Prexet' },
-    readingTime: 7,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',
@@ -2246,7 +2753,6 @@ Cases based on an unjustified refusal of a right covered by SUT can conclude rel
     noindex: true,
     categories: ['KVKK Uyumu'],
     featured: false,
-    readingTime: 6,
     author: 'Av. Barış Ürün',
     authorSlug: 'baris-urun',
     authorTitle: 'Avukat',

@@ -5,6 +5,7 @@ import type { ReactNode } from 'react'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { articles, articleUpdatedAt, getArticleBySlug } from '@/content/articles'
+import { readingMinutes } from '@/lib/reading-time'
 import { drugAboutNode, getDrugForArticle } from '@/content/drugs'
 import ContactBox from '@/components/ContactBox'
 import Byline from '@/components/Byline'
@@ -271,8 +272,8 @@ export default async function ArticleDetailPage({
 
   const content = locale === 'en' ? article.en : article.tr
   const readingMin = locale === 'en'
-    ? `${article.readingTime} min read`
-    : `${article.readingTime} dk okuma`
+    ? `${readingMinutes(article, locale)} min read`
+    : `${readingMinutes(article, locale)} dk okuma`
   const canonicalUrl = `${SITE_URL}/${locale}/yayinlar/${slug}`
   const tr = locale === 'tr'
   const updatedAt = articleUpdatedAt(article)

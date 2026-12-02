@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { Article } from '@/content/articles'
+import { readingMinutes } from '@/lib/reading-time'
 
 interface ArticleCardProps {
   article: Article
@@ -27,8 +28,8 @@ export default function ArticleCard({
   const content = locale === 'en' ? article.en : article.tr
   const href = `/${locale}/yayinlar/${article.slug}`
   const readingMin = locale === 'en'
-    ? `${article.readingTime} min read`
-    : `${article.readingTime} dk okuma`
+    ? `${readingMinutes(article, locale)} min read`
+    : `${readingMinutes(article, locale)} dk okuma`
 
   if (featured) {
     return (

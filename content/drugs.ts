@@ -65,6 +65,7 @@ const DRUG_REGISTRY: {
   {
     key: 'lumakras', tr: 'Lumakras', en: 'Lumakras', terms: ['lumakras', 'sotorasib'],
     activeIngredient: { tr: 'sotorasib', en: 'sotorasib' },
+    sgkStatus: NOT_COVERED,
   },
   {
     key: 'padcev', tr: 'Padcev', en: 'Padcev', terms: ['padcev', 'enfortumab'],
@@ -85,7 +86,11 @@ const DRUG_REGISTRY: {
     activeIngredient: { tr: 'pemetreksed', en: 'pemetrexed' },
     sgkStatus: { rank: 2, tr: 'Ödeniyor (SUT koşullarıyla)', en: 'Covered (under SUT conditions)' },
   },
-  { key: 'yulareb', tr: 'Yulareb', en: 'Yulareb', terms: ['yulareb'] },
+  {
+    key: 'yulareb', tr: 'Yulareb', en: 'Yulareb', terms: ['yulareb', 'abemasiklib', 'abemaciclib'],
+    activeIngredient: { tr: 'abemasiklib', en: 'abemaciclib' },
+    sgkStatus: NOT_COVERED,
+  },
 ]
 
 export interface Drug {
