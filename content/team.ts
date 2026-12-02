@@ -76,11 +76,12 @@ export const team: Attorney[] = [
     barNumber: '',
     barAdmissionYear: '',
     tr: {
-      name: 'Dilek Özaslan',
+      name: 'Av. Dilek Özaslan Aydıncılar',
       title: 'Arabulucu Avukat',
       education: 'Ankara Üniversitesi',
       languages: ['Türkçe'],
       practiceAreas: [
+        'Sosyal Güvenlik Hukuku (SGK İlaç Davaları)',
         'İcra İflas Hukuku',
         'Aile Hukuku',
         'Miras Hukuku',
@@ -89,11 +90,12 @@ export const team: Attorney[] = [
       bar: 'Ankara Barosu',
     },
     en: {
-      name: 'Dilek Özaslan',
+      name: 'Av. Dilek Özaslan Aydıncılar',
       title: 'Mediator Attorney',
       education: 'Ankara University',
       languages: ['Turkish'],
       practiceAreas: [
+        'Social Security Law (SGK Drug Lawsuits)',
         'Enforcement and Bankruptcy Law',
         'Family Law',
         'Inheritance Law',

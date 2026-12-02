@@ -31,7 +31,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 function getCopy(locale: Locale) {
   return locale === 'en'
     ? {
-        seoTitle: 'SGK Drug Lawsuit — Recovering Cancer Drug Costs | VGS Law',
+        seoTitle: 'SGK Drug Lawsuit — How to Recover Cancer Drug Costs',
         seoDescription:
           'SGK drug lawsuits for cancer drugs not covered by SGK: litigation and interim injunctions, required documents, time limits and decisions from our cases.',
         heading: 'SGK Drug Lawsuit: Recovering Cancer Drug Costs From SGK',
@@ -45,7 +45,7 @@ function getCopy(locale: Locale) {
         faqHeading: 'Frequently Asked Questions',
       }
     : {
-        seoTitle: 'SGK İlaç Davası — Kanser İlacı Bedeli Nasıl Alınır? | VGS Hukuk',
+        seoTitle: 'SGK İlaç Davası — Kanser İlacı Bedeli Nasıl Alınır?',
         seoDescription:
           "SGK'nın karşılamadığı kanser ilaçları için SGK ilaç davası: idare ve iş mahkemesinde dava, ihtiyati tedbir, gerekli belgeler, süreler ve kararlar.",
         heading: "SGK İlaç Davası: Kanser İlacı Bedelinin SGK'dan Alınması",

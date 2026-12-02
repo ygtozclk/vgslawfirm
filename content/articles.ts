@@ -669,6 +669,319 @@ This content is for general informational purposes only and does not constitute 
     },
   },
   {
+    slug: 'imfinzi-sgk-karsiliyor-mu',
+    categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
+    featured: false,
+    drugName: { tr: 'Imfinzi (Durvalumab)', en: 'Imfinzi (Durvalumab)' },
+    readingTime: 5,
+    author: 'Av. Barış Ürün',
+    authorSlug: 'baris-urun',
+    authorTitle: 'Avukat',
+    authorBar: 'Ankara Barosu',
+    publishedAt: '2026-12-02',
+    related: {
+      articles: ['keytruda-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
+      kararlar: [
+        'akciger-kanseri-imfinzi-is-mahkemesi-karari',
+        'mesane-kanseri-imfinzi-idare-mahkemesi-karari',
+        'safra-kesesi-kanseri-imfinzi-idare-mahkemesi-karari',
+        'mide-adenokarsinomu-imfinzi-is-mahkemesi-karari',
+      ],
+    },
+    tr: {
+      shortAnswer:
+        "Kısmen. 10 Temmuz 2025 tarihli SUT değişikliğiyle Imfinzi yalnızca evre 3 küçük hücreli dışı akciğer kanseri ve safra yolu kanserinde, PD-L1 %1 ve üzeri hastalarda karşılanır. Küçük hücreli akciğer, mesane ve mide kanseri gibi kullanımlarda ödeme yapılmaz.",
+      title: "Imfinzi (Durvalumab) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
+      summary:
+        "Imfinzi'nin SGK tarafından hangi kanser türlerinde karşılandığı, kapsam dışı kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      content: `
+**Imfinzi (durvalumab)**, akciğer kanseri ve safra yolu kanseri başta olmak üzere çeşitli kanser türlerinde kullanılan bir immünoterapi ilacıdır. SGK, 10 Temmuz 2025 tarihli ve 32952 sayılı Resmî Gazete'de yayımlanan Sağlık Uygulama Tebliği (SUT) değişikliğiyle Imfinzi'yi **yalnızca iki kullanımda** ödeme kapsamına almıştır: evre 3 küçük hücreli dışı akciğer kanseri ve safra yolu kanseri. Bunların dışındaki kullanımlarda, ilaç ruhsatlı olsa bile SGK ödeme yapmamaktadır. Bu yazıda Imfinzi'nin hangi durumlarda karşılandığını, hangi durumlarda karşılanmadığını, güncel fiyatını ve ödeme yapılmadığında izlenebilecek hukuki yolu ele alıyoruz.
+
+## Imfinzi (Durvalumab) Nedir?
+
+Imfinzi, kanser hücrelerinin bağışıklık sisteminden kaçmasını sağlayan **PD-L1** proteinini bloke eden bir immünoterapi ilacıdır. Ruhsat sahibi AstraZeneca'dır. Türkiye'deki başlıca ruhsatlı kullanım alanları şunlardır:
+
+- Platin bazlı kemoradyoterapi sonrası hastalığı ilerlememiş, ameliyat edilemeyen **lokal ileri evre küçük hücreli dışı akciğer kanseri (KHDAK)**
+- **Yaygın evre küçük hücreli akciğer kanseri (KHAK)**, kemoterapi ile birlikte birinci basamak
+- Ameliyat edilemeyen veya metastatik **safra yolu kanseri**, kemoterapi ile birlikte birinci basamak
+
+Uluslararası kılavuzlarda Imfinzi'nin mesane, mide, karaciğer ve endometriyum kanseri gibi başka alanlarda da kullanıldığı görülmektedir. Bu kullanımlar Türkiye'de ruhsat dışı (endikasyon dışı) kullanım sayılabilir ve Sağlık Bakanlığı'nın hasta bazında onayına tabidir.
+
+## SGK Imfinzi'yi Hangi Durumlarda Karşılıyor?
+
+Temmuz 2025'te yürürlüğe giren SUT düzenlemesine göre Imfinzi aşağıdaki iki kullanımda karşılanmaktadır:
+
+| Kullanım | Başlıca koşullar |
+|---|---|
+| Evre 3 küçük hücreli dışı akciğer kanseri | Ameliyat edilemeyen; PD-L1 %1 ve üzeri; platin bazlı kemoradyoterapi sonrası progresyon yok; tek başına en fazla 12 ay. Yassı hücreli olmayan tipte EGFR, ALK ve ROS1 mutasyonu bulunmadığı raporda belirtilmeli. |
+| Safra yolu kanseri, birinci basamak | Ameliyat edilemeyen veya metastatik; PD-L1 %1 ve üzeri; gemsitabin ve sisplatin ile en fazla 8 kür, ardından progresyona kadar idame. |
+
+Her iki kullanımda da ilacın yatarak tedavide hastane tarafından temin edilmesi, tıbbi onkoloji uzmanınca reçete edilmesi ve tıbbi onkoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporu aranır. Durvalumab tedavisi sırasında veya sonrasında hastalık ilerlerse, sonraki basamaklarda yeniden immünoterapi ödenmez.
+
+## SGK Imfinzi'yi Hangi Durumlarda Karşılamıyor?
+
+Yukarıdaki iki kullanım dışında kalan **tüm durumlar** SGK ödeme kapsamı dışındadır. Uygulamada en sık karşılaşılan durumlar şunlardır:
+
+- **Küçük hücreli akciğer kanseri:** Yaygın evre KHAK ruhsatlı olmasına rağmen SUT'ta ödeme koşulu yoktur. Sınırlı (toraks sınırlı) evre KHAK'ta kemoradyoterapi sonrası konsolidasyon kullanımı da ödenmemektedir.
+- **Mesane, mide ve diğer kanser türleri:** SUT'ta ödeme koşulu tanımlanmamıştır.
+- **PD-L1 %1'in altında** olan hastalar veya SUT'taki tedavi basamağı ve kombinasyon koşullarının sağlanmadığı durumlar.
+- **Süre veya kür sınırının aşılması:** Örneğin akciğer kanserinde 12 ayı aşan kullanım.
+
+Bu durumlarda SGK başvuruyu reddetmekte ve hasta ilacı kendi imkanlarıyla temin etmek zorunda kalmaktadır.
+
+## Imfinzi 2026 Fiyatı
+
+Güncel ilaç fiyat listesine göre (2026 yılı ilk yarısı itibarıyla):
+
+| Ambalaj | Perakende satış fiyatı |
+|---|---|
+| Imfinzi 500 mg/10 ml | 99.990,11 TL |
+| Imfinzi 120 mg/2,4 ml | 23.989,97 TL |
+
+Doz kullanım alanına göre değişir. Sabit 1.500 mg doz uygulanan tedavilerde tek uygulamanın maliyeti **yaklaşık 300.000 TL**'dir. İlaç iki ila dört haftada bir uygulandığından aylık maliyet çoğu hasta için karşılanamaz düzeydedir. Güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
+
+## SGK Ret Verdiğinde İzlenecek Hukuki Yol
+
+1. **Sağlık kurulu raporu ve reçete:** Tedaviyi yürüten onkoloji uzmanlarınca ilacın hasta için gerekli olduğunu, standart tedavilerle yeterli sonuç alınamadığını ve muadilinin bulunmadığını belirten rapor düzenlenir.
+2. **Endikasyon dışı onay (gerekiyorsa):** Kullanım ruhsat dışıysa Türkiye İlaç ve Tıbbi Cihaz Kurumu'ndan (TİTCK) hasta bazında onay alınır.
+3. **SGK'ya yazılı başvuru:** İlaç bedelinin karşılanması için rapor, reçete, varsa TİTCK onayı ve ödeme belgeleriyle SGK'ya başvurulur.
+4. **Dava açılması:** Ret veya süresinde cevap verilmemesi üzerine, sigortalılık statüsüne göre **iş mahkemesinde** veya **idare mahkemesinde** dava açılır.
+5. **Geçici koruma talebi:** Dava dilekçesiyle birlikte ihtiyati tedbir (iş mahkemesi) veya yürütmenin durdurulması (idare mahkemesi) talep edilir.
+6. **Sağlık kurulu / bilirkişi incelemesi ve karar:** Mahkeme, ilacın hasta için tıbben gerekli olup olmadığını onkoloji uzmanlarına değerlendirtir ve buna göre karar verir.
+
+Kısmen ödeme kapsamında olan bir ilaçta SGK'nın ret gerekçesi (SUT'ta hiç tanımlanmamış kullanım mı, PD-L1 veya basamak koşulu mu, süre sınırı mı) davanın kurgulanması bakımından belirleyicidir.
+
+## Takip Ettiğimiz Imfinzi Davalarından Kararlar
+
+VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyalarda Imfinzi'ye ilişkin verilen kararların anonimleştirilmiş tam metinlerini yayımlıyoruz:
+
+- [Akciğer kanseri (toraks sınırlı küçük hücreli) — Ankara 87. İş Mahkemesi gerekçeli kararı](/tr/kararlarimiz/akciger-kanseri-imfinzi-is-mahkemesi-karari): SGK başvuruyu SUT'taki kullanım ilkesine uygun olmadığı gerekçesiyle reddetmiştir. Mahkeme, aldırdığı sağlık kurulu raporunda ilacın tıbben gerekli ve uygun olduğunun belirtilmesi üzerine ilaç bedelinin tedavi süresince kesintisiz karşılanması gerektiğinin tespitine karar vermiştir.
+- [Mesane kanseri — Ankara 7. İdare Mahkemesi kararı](/tr/kararlarimiz/mesane-kanseri-imfinzi-idare-mahkemesi-karari): Ret işlemi iptal edilmiş, ilaç bedellerinin tedavi süresince ödenmesine ve davacının ödediği bedelin yasal faiziyle iadesine karar verilmiştir.
+- [Safra kesesi kanseri — Ankara 24. İdare Mahkemesi kararı](/tr/kararlarimiz/safra-kesesi-kanseri-imfinzi-idare-mahkemesi-karari): Imfinzi'nin safra yolu kanserinde ödeme kapsamına alınmasından önceki bir başvuruya ilişkindir. Hastanın vefatı sonrasında dava mirasçılar tarafından sürdürülmüş, ödenen ilaç bedelinin yasal faiziyle mirasçılara iadesine karar verilmiştir.
+- [Mide adenokarsinomu — Ankara 27. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/mide-adenokarsinomu-imfinzi-is-mahkemesi-karari): İlaç bedelinin talep tarihinden itibaren 6 ay süreyle SGK tarafından karşılanmasına tedbiren karar verilmiştir.
+
+Esas kararlar ilk derece kararlarıdır ve kanun yolu açıktır. Tedbir kararları geçici nitelikte ara kararlardır. Her dosya kendi tıbbi ve hukuki koşulları içinde değerlendirilir.
+
+## Gerekli Belgeler
+
+| Belge | Açıklama |
+|---|---|
+| Sağlık kurulu raporu | İlacın gerekliliğini, tedavi basamağını ve muadil bulunmadığını belirtmelidir |
+| Patoloji ve PD-L1 sonucu | Tanıyı ve PD-L1 değerini gösterir |
+| Epikriz ve tedavi geçmişi | Kemoterapi / kemoradyoterapi geçmişini ve hastalığın seyrini gösterir |
+| Reçete | Tıbbi onkoloji uzmanınca düzenlenir |
+| TİTCK onayı | Endikasyon dışı kullanımlarda gereklidir |
+| SGK başvurusu ve ret yazısı | Dava şartı olan ön başvurunun ispatıdır |
+| Fatura ve ödeme belgeleri | İlaç cepten alındıysa iade talebinin dayanağıdır |
+
+Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. SUT koşulları ve fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Imfinzi'nin SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
+      `.trim(),
+      seoTitle: 'Imfinzi SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk',
+      seoDescription:
+        "Imfinzi'nin SGK tarafından hangi kanser türlerinde karşılandığı, kapsam dışı kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+      faq: [
+        {
+          question: "Imfinzi SGK ödeme listesinde var mı?",
+          answer:
+            "Evet, Temmuz 2025'ten itibaren yalnızca evre 3 küçük hücreli dışı akciğer kanseri ve safra yolu kanserinde, SUT'taki koşullarla ödenmektedir. Diğer kullanımlarda SGK ödeme yapmamaktadır.",
+        },
+        {
+          question: "Küçük hücreli akciğer kanserinde Imfinzi'yi SGK karşılıyor mu?",
+          answer:
+            "Hayır. Yaygın evre küçük hücreli akciğer kanseri Türkiye'de ruhsatlı bir kullanım olmasına rağmen SUT'ta ödeme koşulu tanımlanmamıştır. Bu durumda SGK'nın ret işlemine karşı dava açılabilir.",
+        },
+        {
+          question: "Mesane veya mide kanserinde Imfinzi için dava açılabilir mi?",
+          answer:
+            "Evet. Bu kullanımlar SUT'ta tanımlı değildir; hekim ilacı tıbben gerekli görüyorsa SGK'nın reddine karşı dava yoluna başvurulabilir. Takip ettiğimiz dosyalarda bu türde kararlar bulunmaktadır.",
+        },
+        {
+          question: "Imfinzi için ödediğim parayı geri alabilir miyim?",
+          answer:
+            "Dava öncesinde ödenen ilaç bedellerinin iadesi davada talep edilebilir. Hastanın vefatı halinde bu hak mirasçılar tarafından da takip edilebilir.",
+        },
+        {
+          question: "Dava sürerken Imfinzi'ye nasıl ulaşırım?",
+          answer:
+            "Dava dilekçesiyle birlikte ihtiyati tedbir veya yürütmenin durdurulması talep edilebilir. Talebin kabulü halinde ilaç bedeli kararda belirtilen süre boyunca SGK tarafından karşılanır.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "Imfinzi SGK başvurusu dilekçesi nasıl hazırlanır?",
+          answer:
+            "Başvuruda tanı, evre, ilacın adı, dozu ve tedavi basamağı açıkça yazılır. Dilekçeye sağlık kurulu raporu, patoloji ve PD-L1 sonucu, kemoterapi veya kemoradyoterapi geçmişini gösteren epikriz, reçete, varsa TİTCK onayı ve daha önce ödenen bedellere ait faturalar eklenir.",
+        },
+        {
+          question: "SGK Imfinzi talebini neden reddeder?",
+          answer:
+            "En sık ret gerekçeleri; kanser türünün SUT'ta tanımlı iki kullanım arasında olmaması, PD-L1 değerinin %1'in altında olması, tedavi basamağı veya kombinasyonun uyuşmaması ve 12 aylık süre sınırının aşılmasıdır.",
+        },
+        {
+          question: "Imfinzi ayakta tedavide eczaneden alınabilir mi?",
+          answer:
+            "SUT'a göre ödeme kapsamındaki kullanımlarda ilaç yatarak tedavide hastane tarafından temin edilir. Ödeme kapsamı dışındaki kullanımlarda hasta ilacı kendi imkanlarıyla temin etmekte, tedbir kararı alınması halinde ise ödeme kararda belirtilen şekilde yapılmaktadır.",
+        },
+        {
+          question: "Imfinzi davası ne kadar sürer?",
+          answer:
+            "Geçici koruma talepleri genellikle dava açıldıktan kısa süre sonra değerlendirilir. Davanın esasına ilişkin karar ise mahkemenin iş yüküne ve sağlık kurulu incelemesine göre aylar sürebilir.",
+        },
+        {
+          question: "Imfinzi davası hangi mahkemede görülür?",
+          answer:
+            "4/a ve 4/b kapsamındaki sigortalılar için iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler için idare mahkemesinde görülür.",
+        },
+      ],
+    },
+    en: {
+      shortAnswer:
+        "Partially. With the SUT amendment of 10 July 2025, Imfinzi is covered only in stage 3 non-small cell lung cancer and biliary tract cancer, for patients with PD-L1 of 1% or higher. Uses such as small cell lung, bladder and gastric cancer are not covered.",
+      title: 'Does SGK Cover Imfinzi (Durvalumab)? 2026 Price and Litigation',
+      summary:
+        "In which cancer types SGK covers Imfinzi, uses outside reimbursement, its 2026 price, and claiming the drug cost through litigation.",
+      content: `
+**Imfinzi (durvalumab)** is an immunotherapy drug used in several cancer types, above all lung cancer and biliary tract cancer. With the amendment to the Health Implementation Communiqué (SUT) published in Official Gazette No. 32952 of 10 July 2025, SGK brought Imfinzi under reimbursement for **only two uses**: stage 3 non-small cell lung cancer and biliary tract cancer. In all other uses SGK does not pay, even where the drug is licensed. In this article we explain in which situations Imfinzi is covered and in which it is not, its current price, and the legal route available when payment is refused.
+
+## What Is Imfinzi (Durvalumab)?
+
+Imfinzi is an immunotherapy drug that blocks the **PD-L1** protein, which allows cancer cells to evade the immune system. The marketing authorisation holder is AstraZeneca. Its main licensed uses in Turkey are:
+
+- **Locally advanced, inoperable non-small cell lung cancer (NSCLC)** that has not progressed after platinum-based chemoradiotherapy
+- **Extensive-stage small cell lung cancer (SCLC)**, first line together with chemotherapy
+- Inoperable or metastatic **biliary tract cancer**, first line together with chemotherapy
+
+International guidelines also show Imfinzi being used in other areas such as bladder, gastric, liver and endometrial cancer. In Turkey these uses may count as off-label use and are subject to patient-specific approval by the Ministry of Health.
+
+## In Which Situations Does SGK Cover Imfinzi?
+
+Under the SUT rules that entered into force in July 2025, Imfinzi is covered in the following two uses:
+
+| Use | Main conditions |
+|---|---|
+| Stage 3 non-small cell lung cancer | Inoperable; PD-L1 1% or higher; no progression after platinum-based chemoradiotherapy; monotherapy for at most 12 months. For the non-squamous type, the report must state that there is no EGFR, ALK or ROS1 mutation. |
+| Biliary tract cancer, first line | Inoperable or metastatic; PD-L1 1% or higher; at most 8 cycles with gemcitabine and cisplatin, followed by maintenance until progression. |
+
+In both uses the drug must be supplied by the hospital in inpatient treatment, prescribed by a medical oncologist, and supported by a health board report valid for at most 3 months that includes a medical oncologist. If the disease progresses during or after durvalumab treatment, immunotherapy is not reimbursed again in later lines.
+
+## In Which Situations Does SGK Not Cover Imfinzi?
+
+**All situations** outside the two uses above fall outside SGK reimbursement. The situations most often encountered in practice are:
+
+- **Small cell lung cancer:** Although extensive-stage SCLC is a licensed use, the SUT sets no reimbursement condition for it. Consolidation use after chemoradiotherapy in limited-stage (thorax-limited) SCLC is not reimbursed either.
+- **Bladder, gastric and other cancer types:** No reimbursement condition is defined in the SUT.
+- Patients with **PD-L1 below 1%**, or cases where the line-of-treatment and combination conditions in the SUT are not met.
+- **Exceeding the duration or cycle limit:** for example, use beyond 12 months in lung cancer.
+
+In these situations SGK refuses the application and the patient has to obtain the drug at their own expense.
+
+## Imfinzi 2026 Price
+
+According to the current drug price list (as of the first half of 2026):
+
+| Pack | Retail price |
+|---|---|
+| Imfinzi 500 mg/10 ml | TRY 99,990.11 |
+| Imfinzi 120 mg/2.4 ml | TRY 23,989.97 |
+
+The dose depends on the use. In treatments with a fixed 1,500 mg dose, a single administration costs **approximately TRY 300,000**. Since the drug is given every two to four weeks, the monthly cost is unaffordable for most patients. We recommend confirming the current price with the pharmacy from which you will obtain the drug.
+
+## Legal Route When SGK Refuses
+
+1. **Health board report and prescription:** The treating oncologists issue a report stating that the drug is necessary for the patient, that adequate results could not be obtained with standard treatments, and that there is no equivalent.
+2. **Off-label approval (if required):** If the use is off-label, patient-specific approval is obtained from the Turkish Medicines and Medical Devices Agency (TİTCK).
+3. **Written application to SGK:** An application is made to SGK for the cost of the drug, with the report, the prescription, the TİTCK approval if any, and payment records.
+4. **Filing the lawsuit:** Upon refusal, or if no reply is given in time, a lawsuit is filed before the **labour court** or the **administrative court**, depending on the insurance status.
+5. **Request for interim protection:** Together with the statement of claim, an interim injunction (labour court) or a stay of execution (administrative court) is requested.
+6. **Health board / expert review and decision:** The court has oncology specialists assess whether the drug is medically necessary for the patient and decides accordingly.
+
+For a drug that is partially reimbursed, SGK's ground for refusal (a use not defined in the SUT at all, a PD-L1 or line-of-treatment condition, or a duration limit) is decisive in how the lawsuit is built.
+
+## Decisions From the Imfinzi Cases We Handle
+
+At VGS Hukuk & Danışmanlık, we publish the anonymised full texts of decisions concerning Imfinzi issued in the cases we handle (the decision texts are in Turkish):
+
+- [Lung cancer (thorax-limited small cell) — Ankara 87th Labour Court reasoned decision](/tr/kararlarimiz/akciger-kanseri-imfinzi-is-mahkemesi-karari): SGK refused the application on the ground that it did not comply with the SUT usage principle. After the health board report it obtained stated that the drug was medically necessary and appropriate, the court ruled that the drug cost must be covered without interruption throughout the treatment.
+- [Bladder cancer — Ankara 7th Administrative Court decision](/tr/kararlarimiz/mesane-kanseri-imfinzi-idare-mahkemesi-karari): The refusal was annulled, and the court ordered the drug costs to be paid throughout the treatment and the amount paid by the claimant to be refunded with statutory interest.
+- [Gallbladder cancer — Ankara 24th Administrative Court decision](/tr/kararlarimiz/safra-kesesi-kanseri-imfinzi-idare-mahkemesi-karari): This concerns an application made before Imfinzi was brought under reimbursement for biliary tract cancer. After the patient's death the case was continued by the heirs, and the court ordered the drug cost paid to be refunded to the heirs with statutory interest.
+- [Gastric adenocarcinoma — Ankara 27th Labour Court interim injunction](/tr/kararlarimiz/mide-adenokarsinomu-imfinzi-is-mahkemesi-karari): As an interim measure, the court ordered SGK to cover the drug cost for 6 months from the date of the request.
+
+The decisions on the merits are first-instance decisions and are open to appeal. Interim injunctions are temporary interlocutory decisions. Each file is assessed within its own medical and legal circumstances.
+
+## Required Documents
+
+| Document | Description |
+|---|---|
+| Health board report | Should state the necessity of the drug, the line of treatment and the absence of an equivalent |
+| Pathology and PD-L1 result | Shows the diagnosis and the PD-L1 value |
+| Discharge summary and treatment history | Shows the chemotherapy / chemoradiotherapy history and the course of the disease |
+| Prescription | Issued by a medical oncologist |
+| TİTCK approval | Required for off-label use |
+| SGK application and refusal letter | Proof of the prior application, which is a precondition for the lawsuit |
+| Invoices and payment records | Basis for the refund claim if the drug was paid for out of pocket |
+
+This content is for general informational purposes only and does not constitute legal advice. The SUT conditions and price information are valid as of the publication date and may change. To have your specific situation regarding SGK coverage of Imfinzi assessed, you can contact VGS Hukuk & Danışmanlık.
+      `.trim(),
+      seoTitle: 'Does SGK Cover Imfinzi? 2026 Price and Litigation | VGS Law',
+      seoDescription:
+        "In which cancer types SGK covers Imfinzi, uses outside reimbursement, its 2026 price, and claiming the drug cost through litigation.",
+      faq: [
+        {
+          question: "Is Imfinzi on SGK's reimbursement list?",
+          answer:
+            "Yes. Since July 2025 it has been reimbursed, under the SUT conditions, only in stage 3 non-small cell lung cancer and biliary tract cancer. SGK does not pay in other uses.",
+        },
+        {
+          question: "Does SGK cover Imfinzi in small cell lung cancer?",
+          answer:
+            "No. Although extensive-stage small cell lung cancer is a licensed use in Turkey, no reimbursement condition is defined for it in the SUT. In that case a lawsuit can be filed against SGK's refusal.",
+        },
+        {
+          question: "Can a lawsuit be filed for Imfinzi in bladder or gastric cancer?",
+          answer:
+            "Yes. These uses are not defined in the SUT; if the physician considers the drug medically necessary, legal action can be taken against SGK's refusal. There are decisions of this kind in the cases we handle.",
+        },
+        {
+          question: "Can I get back the money I paid for Imfinzi?",
+          answer:
+            "The refund of drug costs paid before the lawsuit can be claimed in the lawsuit. If the patient dies, this right can also be pursued by the heirs.",
+        },
+        {
+          question: "How do I get access to Imfinzi while the case is pending?",
+          answer:
+            "An interim injunction or a stay of execution can be requested together with the statement of claim. If the request is granted, the drug cost is covered by SGK for the period specified in the decision.",
+        },
+      ],
+      merakEdilenler: [
+        {
+          question: "How is an SGK application for Imfinzi prepared?",
+          answer:
+            "The application clearly states the diagnosis, stage, drug name, dose and line of treatment. The health board report, the pathology and PD-L1 result, a discharge summary showing the chemotherapy or chemoradiotherapy history, the prescription, any TİTCK approval and invoices for costs already paid are attached.",
+        },
+        {
+          question: "Why does SGK refuse an Imfinzi request?",
+          answer:
+            "The most common grounds for refusal are that the cancer type is not one of the two uses defined in the SUT, that the PD-L1 value is below 1%, that the line of treatment or combination does not match, and that the 12-month duration limit has been exceeded.",
+        },
+        {
+          question: "Can Imfinzi be obtained from a pharmacy in outpatient treatment?",
+          answer:
+            "Under the SUT, in reimbursed uses the drug is supplied by the hospital in inpatient treatment. In uses outside reimbursement the patient obtains the drug at their own expense; if an interim injunction is granted, payment is made as specified in the decision.",
+        },
+        {
+          question: "How long does an Imfinzi lawsuit take?",
+          answer:
+            "Requests for interim protection are usually assessed shortly after the lawsuit is filed. A decision on the merits may take months, depending on the court's workload and the health board review.",
+        },
+        {
+          question: "Which court hears an Imfinzi lawsuit?",
+          answer:
+            "For insured persons under Article 4/a and 4/b, the labour court; for public servants and persons covered by the Retirement Fund (Emekli Sandığı), the administrative court.",
+        },
+      ],
+    },
+  },
+  {
     slug: 'perjeta-sgk-karsiliyor-mu',
     categories: ['SGK İlaç Davası', 'Akıllı Kanser İlaçları', 'Endikasyon Dışı İlaç', 'İhtiyati Tedbir'],
     featured: false,
@@ -1971,12 +2284,6 @@ Law No. 6698 on the Protection of Personal Data ("KVKK"), published in the Offic
     },
   },
 ]
-
-// Imfinzi makalesi (Paket 13) eklendiğinde tr.shortAnswer olarak kullanılacak metin:
-// "Kısmen. 10 Temmuz 2025 tarihli SUT değişikliğiyle Imfinzi yalnızca evre 3 küçük
-// hücreli dışı akciğer kanseri ve safra yolu kanserinde, PD-L1 %1 ve üzeri hastalarda
-// karşılanır. Küçük hücreli akciğer, mesane ve mide kanseri gibi kullanımlarda ödeme
-// yapılmaz."
 
 export function articleUpdatedAt(article: Article): string {
   return article.updatedAt ?? article.publishedAt
