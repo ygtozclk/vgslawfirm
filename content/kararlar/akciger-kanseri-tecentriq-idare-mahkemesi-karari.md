@@ -4,6 +4,8 @@ description: "Akciğer malign neoplazmı tanılı davacının Atezolizumab/TECEN
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "akciger-kanseri-tecentriq-idare-mahkemesi-karari"
 summary: "Akciğer kanseri tanılı davacının doktoru tarafından reçete edilen Atezolizumab etken maddeli TECENTRİQ isimli ilacın bedelinin ödenmesi talebi SGK tarafından reddedilmiştir. Ankara 6. İdare Mahkemesi, işlemin iptaline ve davacının ödediği 65.712,83 TL ilaç bedelinin yasal faiziyle iadesine karar vermiştir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Akciğer Kanseri - TECENTRİQ (Atezolizumab) İçin Kazandığımız Davanın Sonucu

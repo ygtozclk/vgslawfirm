@@ -14,6 +14,10 @@ export interface Karar {
   ilacAdi: string
   etkenMadde?: string
   kararTarihi?: string
+  // Date the karar page was published on the site / last changed (frontmatter
+  // yayinTarihi / guncellemeTarihi) — not the court's decision date.
+  publishedAt?: string
+  updatedAt?: string
   body: string
   anonimNotu: string
 }
@@ -108,6 +112,8 @@ function readKarar(filePath: string, slugFromFile: string): Karar {
     ilacAdi,
     etkenMadde,
     kararTarihi: extractKararTarihi(body),
+    publishedAt: fm.yayinTarihi || undefined,
+    updatedAt: fm.guncellemeTarihi || fm.yayinTarihi || undefined,
     body,
     anonimNotu: note,
   }

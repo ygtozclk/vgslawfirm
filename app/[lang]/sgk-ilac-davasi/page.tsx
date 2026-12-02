@@ -6,7 +6,19 @@ import type { Locale } from '@/lib/i18n'
 import { getAllKararlar } from '@/content/kararlar'
 import { getAllIctihat } from '@/content/ictihat'
 import { getDrugLinks } from '@/content/drugs'
-import { pillarFaq, pillarIntro, pillarNote, pillarSections } from '@/content/sgk-ilac-davasi'
+import {
+  pillarFaq,
+  pillarIntro,
+  pillarNote,
+  pillarPublishedAt,
+  pillarSections,
+  pillarShortAnswer,
+  pillarUpdatedAt,
+} from '@/content/sgk-ilac-davasi'
+import { team } from '@/content/team'
+import { orgRef, personNode, personRef } from '@/lib/seo'
+import Byline from '@/components/Byline'
+import ShortAnswer from '@/components/ShortAnswer'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import DrugLinkList from '@/components/DrugLinkList'
 import KararCard from '@/components/KararCard'
@@ -75,7 +87,7 @@ export async function generateMetadata({
       description: c.seoDescription,
     },
     twitter: {
-      card: 'summary',
+      card: 'summary_large_image',
       title: c.seoTitle,
       description: c.seoDescription,
     },
@@ -173,6 +185,9 @@ export default async function SgkIlacDavasiPage({
   const drugLinks = getDrugLinks(locale)
   const recentKararlar = getAllKararlar().slice(0, 6)
   const ictihat = getAllIctihat().slice(0, 6)
+  // Pillar text is prepared by Av. Barış Ürün
+  const author = team.find((a) => a.slug === 'baris-urun')!
+  const authorName = locale === 'en' ? author.en.name : author.tr.name
 
   return (
     <>
@@ -193,6 +208,13 @@ export default async function SgkIlacDavasiPage({
           >
             {c.heading}
           </h1>
+          <Byline
+            locale={locale}
+            author={{ name: authorName, href: `/${locale}/ekibimiz/${author.slug}` }}
+            updatedAt={pillarUpdatedAt}
+            className="mt-4"
+          />
+          <ShortAnswer locale={locale} text={pillarShortAnswer[locale]} className="mt-6 max-w-3xl" />
           <ContactBox locale={locale} dark className="mt-6 max-w-3xl" />
           <p className="mt-6 max-w-3xl text-body text-mist-2 leading-relaxed">{pillarIntro[locale] || c.sub}</p>
         </div>
@@ -327,16 +349,25 @@ export default async function SgkIlacDavasiPage({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'WebPage',
-            name: c.seoTitle,
-            description: c.seoDescription,
-            url,
-            inLanguage: locale,
-            publisher: {
-              '@type': 'LegalService',
-              name: 'VGS Hukuk & Danışmanlık',
-              url: SITE_URL,
-            },
+            '@graph': [
+              {
+                '@type': 'WebPage',
+                '@id': url,
+                name: c.seoTitle,
+                headline: c.heading,
+                description: c.seoDescription,
+                abstract: pillarShortAnswer[locale],
+                url,
+                inLanguage: locale,
+                image: `${url}/opengraph-image`,
+                datePublished: pillarPublishedAt,
+                dateModified: pillarUpdatedAt,
+                author: personRef(author.slug),
+                publisher: orgRef,
+                isPartOf: { '@id': `${SITE_URL}/#website` },
+              },
+              personNode(author, locale),
+            ],
           }),
         }}
       />

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { practiceAreas } from '@/content/practice-areas'
-import { getPublishedArticles } from '@/content/articles'
+import { articleUpdatedAt, getPublishedArticles } from '@/content/articles'
+import { team } from '@/content/team'
 import { getAllIctihat } from '@/content/ictihat'
 import { getAllKararlar } from '@/content/kararlar'
 
@@ -63,10 +64,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       })
     }
 
+    for (const attorney of team) {
+      entries.push({
+        url: `${BASE_URL}/${locale}/ekibimiz/${attorney.slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        alternates: { languages: bilingual(`/ekibimiz/${attorney.slug}`) },
+      })
+    }
+
     for (const article of getPublishedArticles()) {
       entries.push({
         url: `${BASE_URL}/${locale}/yayinlar/${article.slug}`,
-        lastModified: new Date(article.publishedAt),
+        lastModified: new Date(articleUpdatedAt(article)),
         changeFrequency: 'yearly',
         priority: 0.6,
         alternates: { languages: bilingual(`/yayinlar/${article.slug}`) },
@@ -80,7 +91,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const ictihat of getAllIctihat()) {
       entries.push({
         url: `${BASE_URL}/${locale}/ictihat/${ictihat.slug}`,
-        lastModified: new Date(ictihat.sonKontrol || ictihat.kararTarihi),
+        lastModified: new Date(ictihat.updatedAt || ictihat.kararTarihi),
         changeFrequency: 'monthly',
         priority: 0.6,
         alternates: { languages: turkishOnly(`/ictihat/${ictihat.slug}`) },
@@ -90,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const karar of getAllKararlar()) {
       entries.push({
         url: `${BASE_URL}/${locale}/kararlarimiz/${karar.slug}`,
-        lastModified: karar.kararTarihi ? new Date(karar.kararTarihi) : new Date(),
+        lastModified: new Date(karar.updatedAt || karar.kararTarihi || Date.now()),
         changeFrequency: 'yearly',
         priority: 0.6,
         alternates: { languages: turkishOnly(`/kararlarimiz/${karar.slug}`) },

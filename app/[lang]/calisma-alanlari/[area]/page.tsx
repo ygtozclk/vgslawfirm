@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
+import { orgRef } from '@/lib/seo'
 import { practiceAreas } from '@/content/practice-areas'
 import CTASection from '@/components/CTASection'
 import Breadcrumbs from '@/components/Breadcrumbs'
@@ -97,25 +98,12 @@ export default async function PracticeAreaDetailPage({
               dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                   '@context': 'https://schema.org',
-                  '@type': 'LegalService',
-                  name: 'VGS Hukuk & Danışmanlık',
+                  '@type': 'Service',
+                  name: content.title,
                   serviceType: content.title,
                   description: content.fullDesc,
-                  provider: {
-                    '@type': 'LegalService',
-                    name: 'VGS Hukuk & Danışmanlık',
-                    address: {
-                      '@type': 'PostalAddress',
-                      streetAddress: 'Strazburg Cad. No: 16/17',
-                      addressLocality: 'Sıhhiye, Çankaya',
-                      addressRegion: 'Ankara',
-                      postalCode: '06430',
-                      addressCountry: 'TR',
-                    },
-                    telephone: '+905396595584',
-                    url: 'https://www.vgshukuk.com',
-                    sameAs: ['https://linkedin.com/company/vgshukuk'],
-                  },
+                  provider: orgRef,
+                  areaServed: 'TR',
                 }),
               }}
             />

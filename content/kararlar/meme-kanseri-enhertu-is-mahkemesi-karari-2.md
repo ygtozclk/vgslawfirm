@@ -4,6 +4,8 @@ description: "Meme kanseri tanılı davacının Trastuzumab Deruxtecan/ENHERTU 1
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "meme-kanseri-enhertu-is-mahkemesi-karari-2"
 summary: "Meme kanseri tanılı davacının tedavisinde kullanılan ENHERTU 100 mg isimli ilacın bedelinin karşılanması talebi reddedilmiştir. Ankara 27. İş Mahkemesi, hastanenin durum bildirir raporunda ilacın kullanılmamasının ciddi ve geri dönüşümsüz sonuçlar doğurabileceğinin belirtilmesi üzerine, ilaç bedelinin ön inceleme duruşmasına kadar SGK tarafından karşılanmasına teminatsız ihtiyati tedbir kararı vermiştir. Bu bir ara karardır; davanın esası bu karar tarihi itibarıyla sonuçlanmamıştır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Meme Kanseri - ENHERTU (Trastuzumab Deruxtecan) Hakkında Verilen İhtiyati Tedbir Kararı

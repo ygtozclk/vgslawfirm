@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
+import { orgRef } from '@/lib/seo'
 import { getAllIctihat, getAllIctihatTags } from '@/content/ictihat'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import IctihatHub from '@/components/IctihatHub'
@@ -108,11 +109,7 @@ export default async function IctihatListPage({
             name: d.heading,
             description: d.seoDescription,
             url: `https://www.vgshukuk.com/${locale}/ictihat`,
-            publisher: {
-              '@type': 'LegalService',
-              name: 'VGS Hukuk & Danışmanlık',
-              url: 'https://www.vgshukuk.com',
-            },
+            publisher: orgRef,
           }),
         }}
       />

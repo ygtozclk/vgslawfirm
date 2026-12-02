@@ -4,6 +4,8 @@ description: "Safra kesesi malign neoplazmı tanılı, vefatı sonrası mirasç�
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "safra-kesesi-kanseri-imfinzi-idare-mahkemesi-karari"
 summary: "Safra kesesi kanseri tanılı hastanın IMFINZI (Durvalumab) ilaç bedelinin karşılanması talebinin reddi üzerine açılan dava, hastanın vefatı sonrasında mirasçıları tarafından sürdürülmüştür. Ankara 24. İdare Mahkemesi, işlemi iptal ederek hasta tarafından ödenen 360.000,04 TL ilaç bedelinin başvuru tarihinden itibaren yasal faiziyle mirasçılara iadesine karar vermiştir. Karar, ilaç bedeline ilişkin hakkın hastanın vefatından sonra da mirasçılar tarafından takip edilebileceğini göstermesi bakımından önemlidir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Safra Kesesi Kanseri - IMFINZI (Durvalumab) İçin Kazandığımız Davanın Sonucu

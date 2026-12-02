@@ -1,6 +1,12 @@
 export interface Attorney {
   id: string
+  // Profile URL: /[lang]/ekibimiz/[slug]; also the JSON-LD Person @id fragment
+  // (https://www.vgshukuk.com/#<slug>).
   slug: string
+  // Left empty until the values are supplied — rendered (page + JSON-LD) only
+  // when filled. Do not invent values.
+  barNumber?: string
+  barAdmissionYear?: string
   tr: {
     name: string
     title: string
@@ -28,12 +34,15 @@ export const team: Attorney[] = [
   {
     id: 'baris-urun',
     slug: 'baris-urun',
+    barNumber: '',
+    barAdmissionYear: '',
     tr: {
       name: 'Av. Barış Ürün',
       title: 'Avukat',
       education: 'Atılım Üniversitesi',
       languages: ['Türkçe', 'İngilizce'],
       practiceAreas: [
+        'Sosyal Güvenlik Hukuku (SGK İlaç Davaları)',
         'Sözleşmeler Hukuku',
         'İş Hukuku',
         'Kişisel Verilerin Korunması Hukuku',
@@ -47,6 +56,7 @@ export const team: Attorney[] = [
       education: 'Atılım University',
       languages: ['Turkish', 'English'],
       practiceAreas: [
+        'Social Security Law (SGK Drug Lawsuits)',
         'Contract Law',
         'Labour Law',
         'Personal Data Protection Law',
@@ -62,7 +72,9 @@ export const team: Attorney[] = [
   },
   {
     id: 'dilek-ozaslan',
-    slug: 'dilek-ozaslan',
+    slug: 'dilek-ozaslan-aydincilar',
+    barNumber: '',
+    barAdmissionYear: '',
     tr: {
       name: 'Dilek Özaslan',
       title: 'Arabulucu Avukat',
@@ -94,3 +106,12 @@ export const team: Attorney[] = [
     },
   },
 ]
+
+export function getAttorneyBySlug(slug: string): Attorney | undefined {
+  return team.find((a) => a.slug === slug)
+}
+
+// "Av. Barış Ürün" -> "Barış Ürün" (schema.org name; "Av." goes to honorificPrefix)
+export function plainName(name: string): string {
+  return name.replace(/^Av\.\s*/, '')
+}

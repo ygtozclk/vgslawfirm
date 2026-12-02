@@ -5,13 +5,14 @@ import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { getAllKararlar, getKararBySlug } from '@/content/kararlar'
 import { getArticleForDrug } from '@/content/articles'
-import { getRelatedKararlar } from '@/content/drugs'
+import { drugAboutNode, getDrugForKarar, getRelatedKararlar } from '@/content/drugs'
 import { site } from '@/lib/site'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import ReadingProgress from '@/components/ReadingProgress'
 import KararBody from '@/components/KararBody'
 import KararCard from '@/components/KararCard'
-import { clip, kararSeoTitle, MAX_DESCRIPTION } from '@/lib/seo'
+import Byline from '@/components/Byline'
+import { clip, kararSeoTitle, orgRef, MAX_DESCRIPTION } from '@/lib/seo'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
@@ -86,6 +87,7 @@ export default async function KararDetailPage({
     : undefined
 
   const relatedKararlar = getRelatedKararlar(karar)
+  const about = drugAboutNode(getDrugForKarar(karar), 'tr')
 
   const labels = {
     summaryHeading: tr ? 'Bu Karar Ne Anlama Geliyor?' : 'What Does This Decision Mean?',
@@ -140,11 +142,23 @@ export default async function KararDetailPage({
             {karar.title}
           </h1>
 
+          {karar.updatedAt && (
+            <Byline
+              locale={locale}
+              author={{ name: site.name }}
+              updatedAt={karar.updatedAt}
+              className="mt-4"
+            />
+          )}
+
           <p className="mt-4 max-w-2xl text-body text-slate leading-relaxed">{karar.description}</p>
 
           {karar.kararTarihi && (
             <div className="mt-6 flex flex-wrap items-center gap-3 text-xs text-slate">
-              <time dateTime={karar.kararTarihi}>{formatDate(karar.kararTarihi, locale)}</time>
+              <span>
+                {tr ? 'Karar tarihi' : 'Decision date'}:{' '}
+                <time dateTime={karar.kararTarihi}>{formatDate(karar.kararTarihi, locale)}</time>
+              </span>
             </div>
           )}
         </div>
@@ -289,22 +303,16 @@ export default async function KararDetailPage({
             '@type': 'Article',
             headline: karar.title,
             description: karar.description,
-            about: karar.ilacAdi || undefined,
+            ...(about && { about }),
+            ...(karar.summary && { abstract: karar.summary }),
             inLanguage: 'tr',
-            datePublished: karar.kararTarihi,
-            dateModified: karar.kararTarihi,
-            author: {
-              '@type': 'Organization',
-              name: 'VGS Hukuk & Danışmanlık',
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: 'VGS Hukuk & Danışmanlık',
-              logo: {
-                '@type': 'ImageObject',
-                url: `${SITE_URL}/vgs-logo.png`,
-              },
-            },
+            // Site publication / last-change dates; the court's decision date
+            // is in the text itself.
+            datePublished: karar.publishedAt,
+            dateModified: karar.updatedAt,
+            image: `${SITE_URL}/tr/kararlarimiz/${slug}/opengraph-image`,
+            author: orgRef,
+            publisher: orgRef,
             mainEntityOfPage: {
               '@type': 'WebPage',
               '@id': canonicalUrl,

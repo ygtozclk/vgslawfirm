@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
+import { orgRef } from '@/lib/seo'
 import { getPublishedArticles, getAllCategories } from '@/content/articles'
 import { getAllIctihat, getAllIctihatTags } from '@/content/ictihat'
 import Breadcrumbs from '@/components/Breadcrumbs'
@@ -103,11 +104,7 @@ export default async function YayinlarPage({
             name: d.heading,
             description: d.seoDescription,
             url: `https://www.vgshukuk.com/${locale}/yayinlar`,
-            publisher: {
-              '@type': 'LegalService',
-              name: 'VGS Hukuk & Danışmanlık',
-              url: 'https://www.vgshukuk.com',
-            },
+            publisher: orgRef,
           }),
         }}
       />

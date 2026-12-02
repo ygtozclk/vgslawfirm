@@ -17,6 +17,10 @@ export interface Article {
   authorTitle: string
   authorBar: string
   publishedAt: string
+  // Last real content change (YYYY-MM-DD). Drives the visible "Son
+  // güncelleme" line, JSON-LD dateModified and the sitemap. Falls back to
+  // publishedAt when unset.
+  updatedAt?: string
   // Set only for articles about a specific named drug — drives the dynamic
   // homepage title/description and the /ilaclar hub page. Leave unset for
   // non-drug publications (e.g. KVKK) so they're excluded automatically.
@@ -32,6 +36,8 @@ export interface Article {
   tr: {
     title: string
     summary: string
+    // "Kısa Cevap" / "Short Answer" box under the H1 — also used in llms.txt.
+    shortAnswer?: string
     abstract?: string
     content: string
     seoTitle: string
@@ -42,6 +48,8 @@ export interface Article {
   en: {
     title: string
     summary: string
+    // "Kısa Cevap" / "Short Answer" box under the H1 — also used in llms.txt.
+    shortAnswer?: string
     abstract?: string
     content: string
     seoTitle: string
@@ -63,6 +71,7 @@ export const articles: Article[] = [
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-11-26',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['perjeta-sgk-karsiliyor-mu', 'trodelvy-sgk-karsiliyor-mu'],
       kararlar: [
@@ -73,6 +82,8 @@ export const articles: Article[] = [
       ],
     },
     tr: {
+      shortAnswer:
+        "Hayır. Enhertu 27 Mayıs 2024'ten beri Türkiye'de ruhsatlıdır ancak SUT'ta ödeme koşulu bulunmadığından hiçbir endikasyonda SGK tarafından karşılanmaz. Bedel için SGK'ya başvurup ret üzerine iş veya idare mahkemesinde dava açılabilir ve ihtiyati tedbir istenebilir.",
       title: "Enhertu (Trastuzumab Derukstekan) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
       summary:
         "Enhertu'nun SGK tarafından karşılanıp karşılanmadığı, Türkiye'deki ruhsatlı endikasyonları, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
@@ -207,6 +218,8 @@ Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşım
       ],
     },
     en: {
+      shortAnswer:
+        "No. Enhertu has been licensed in Turkey since 27 May 2024, but because the SUT sets no reimbursement conditions for it, SGK does not cover it for any indication. A claim for the cost can be made to SGK and, if it is refused, a lawsuit can be filed before the labour or administrative court and an interim injunction requested.",
       title: 'Does SGK Cover Enhertu (Trastuzumab Deruxtecan)? 2026 Price and Litigation',
       summary:
         "Whether Enhertu is covered by SGK, its authorised indications in Turkey, its 2026 price, and claiming the drug cost through litigation.",
@@ -352,6 +365,7 @@ This content is for general informational purposes only and does not constitute 
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-11-26',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['enhertu-sgk-karsiliyor-mu', 'prexet-sgk-karsiliyor-mu'],
       kararlar: [
@@ -360,6 +374,8 @@ This content is for general informational purposes only and does not constitute 
       ],
     },
     tr: {
+      shortAnswer:
+        "Kısmen. Keytruda Temmuz 2025'ten beri yalnızca altı kullanımda (belirli akciğer, üçlü negatif meme ve baş-boyun kanseri durumları) SGK tarafından karşılanır. Mide, mesane, böbrek ve melanom gibi diğer ruhsatlı kullanımlarda ödeme yapılmaz; bu durumda dava yoluna başvurulabilir.",
       title: "Keytruda (Pembrolizumab) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
       summary:
         "Keytruda'nın SGK tarafından hangi kanser türlerinde karşılandığı, ödeme kapsamı dışında kalan kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
@@ -505,6 +521,8 @@ Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşım
       ],
     },
     en: {
+      shortAnswer:
+        "Partially. Since July 2025 SGK has covered Keytruda for only six uses (certain lung, triple-negative breast and head and neck cancer settings). Other licensed uses such as gastric, bladder and kidney cancer and melanoma are not covered; in that case a lawsuit can be filed.",
       title: 'Does SGK Cover Keytruda (Pembrolizumab)? 2026 Price and Litigation',
       summary:
         "In which cancer types SGK covers Keytruda, uses outside reimbursement, its 2026 price, and claiming the drug cost through litigation.",
@@ -661,11 +679,14 @@ This content is for general informational purposes only and does not constitute 
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-20',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['erbitux-sgk-karsiliyor-mu', 'bevax-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['kanser-ilaci-yetkili-mahkeme', 'odeme-listesi-disi-ilacta-ihtiyati-tedbir'],
     },
     tr: {
+      shortAnswer:
+        "Evet. Perjeta 2016'dan beri SGK ödeme listesindedir ve HER2 pozitif meme kanserinde SUT'taki metastatik, neoadjuvan veya adjuvan protokole uygun kullanıldığında karşılanır. Protokol dışı bir kullanım için SGK ödemeyi reddederse ret işlemine karşı dava açılabilir.",
       title: "Perjeta (Pertuzumab) SGK Karşılıyor mu? Onaylı Endikasyon Dışı Kullanımda Dava Süreci",
       summary:
         "Perjeta'nın (pertuzumab) hangi HER2 pozitif meme kanseri vakalarında SGK tarafından karşılandığı, onay dışı kullanımlarda izlenecek hukuki yol ve 2026 fiyatı.",
@@ -778,6 +799,8 @@ Onaylı endikasyondaki haksız retlere ilişkin davalar SUT hükümlerinin açı
       ],
     },
     en: {
+      shortAnswer:
+        "Yes. Perjeta has been on SGK's reimbursement list since 2016 and is covered in HER2-positive breast cancer when used in line with the metastatic, neoadjuvant or adjuvant protocol set out in the SUT. If SGK refuses payment for a use outside the protocol, the refusal can be challenged in court.",
       title: 'Does SGK Cover Perjeta (Pertuzumab)? Litigation for Off-Label Use',
       summary:
         'Which HER2-positive breast cancer cases SGK covers for Perjeta (pertuzumab), the legal route for off-label use, and the 2026 price.',
@@ -901,11 +924,14 @@ Cases based on an unjustified refusal within the approved indication tend to pro
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-22',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['perjeta-sgk-karsiliyor-mu', 'bevax-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['endikasyon-disi-ilac-belgeler', 'kanser-ilaci-yetkili-mahkeme'],
     },
     tr: {
+      shortAnswer:
+        "Kısmen. Erbitux, SUT'taki şartları (RAS doğal tip, ECOG 0-1, daha önce anti-EGFR tedavi almamış olmak) taşıyan metastatik kolorektal kanser ve baş-boyun kanseri hastalarında karşılanır. Hastalık ilerledikten sonraki kullanım ve şart dışı kullanımlar karşılanmaz; bu durumda dava yoluna başvurulabilir.",
       title: 'Erbitux (Setuksimab) SGK Karşılıyor mu? Şartları, Fiyatı ve Dava Süreci',
       summary:
         "Erbitux'un (setuksimab/cetuximab) SGK tarafından karşılandığı şartlar, karşılanmadığı durumlarda izlenecek hukuki yol, 2026 fiyatı ve gerekli belgeler.",
@@ -1020,6 +1046,8 @@ SUT kapsamındaki bir hakkın haksız reddine dayanan davalar görece daha hızl
       ],
     },
     en: {
+      shortAnswer:
+        "Partially. Erbitux is covered for metastatic colorectal cancer and head and neck cancer patients who meet the SUT conditions (RAS wild-type, ECOG 0-1, no prior anti-EGFR therapy). Use after disease progression and other uses outside these conditions are not covered; in that case a lawsuit can be filed.",
       title: 'Does SGK Cover Erbitux (Cetuximab)? Conditions, Price & Litigation',
       summary:
         'The conditions under which SGK covers Erbitux (cetuximab), the legal route when payment is refused, the 2026 price, and required documents.',
@@ -1146,11 +1174,14 @@ Cases based on an unjustified refusal within SUT conditions can proceed relative
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-25',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['trodelvy-sgk-karsiliyor-mu', 'erbitux-sgk-karsiliyor-mu', 'perjeta-sgk-karsiliyor-mu'],
       ictihat: ['kanser-ilaci-davasinda-derdestlik', 'kanser-ilaci-yetkili-mahkeme'],
     },
     tr: {
+      shortAnswer:
+        "Kısmen. Bevasizumab, SUT'ta sayılan endikasyonlarda (metastatik kolorektal kanserin belirli tedavi basamakları ve bazı glioblastoma vakaları) karşılanır. Diğer kanser türlerinde ve tedavi basamaklarında SGK ödeme yapmaz; ret halinde dava açılabilir.",
       title: 'Bevax (Bevasizumab) SGK Karşılıyor mu? Endikasyona Göre Ödeme Farkları ve Dava Yolu',
       summary:
         "Bevax'ın (bevasizumab) hangi endikasyonlarda SGK tarafından karşılandığı, karşılanmadığı durumlarda izlenecek hukuki süreç ve güncel fiyat bilgisi.",
@@ -1263,6 +1294,8 @@ Bevax'a ilişkin SGK davaları, dosyanın SUT kapsamındaki bir endikasyona mı 
       ],
     },
     en: {
+      shortAnswer:
+        "Partially. Bevacizumab is covered for the indications listed in the SUT (certain treatment lines of metastatic colorectal cancer and some glioblastoma cases). SGK does not pay for other cancer types or treatment lines; if payment is refused, a lawsuit can be filed.",
       title: 'Does SGK Cover Bevax (Bevacizumab)? Coverage by Indication & Litigation',
       summary:
         'Which indications SGK covers for Bevax (bevacizumab), the legal process when coverage is refused, and current pricing.',
@@ -1386,11 +1419,14 @@ SGK cases concerning Bevax can conclude in different timeframes depending on whe
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-27',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['bevax-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['odeme-listesi-disi-ilacta-ihtiyati-tedbir', 'endikasyon-disi-ilac-belgeler'],
     },
     tr: {
+      shortAnswer:
+        "Hayır. Trodelvy SGK'nın ödeme listesinde yer almadığı için hiçbir endikasyonda karşılanmaz. İlaç bedeli için SGK'ya başvurulup ret üzerine dava açılabilir ve dava sürerken ihtiyati tedbir istenebilir.",
       title: "Trodelvy (Sacituzumab Govitecan) SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci",
       summary:
         "Trodelvy'nin SGK tarafından karşılanıp karşılanmadığı, 2026 güncel fiyatı, TİTCK onay süreci ve ilaç bedelinin dava yoluyla geri alınması hakkında kapsamlı rehber.",
@@ -1518,6 +1554,8 @@ SGK'ya karşı açılan ilaç davaları uygulamada ortalama **6 ay ile 18 ay** a
       ],
     },
     en: {
+      shortAnswer:
+        "No. Trodelvy is not on SGK's reimbursement list, so it is not covered for any indication. A claim for the cost of the drug can be made to SGK and, if it is refused, a lawsuit can be filed and an interim injunction requested while the case is pending.",
       title: 'Does SGK Cover Trodelvy (Sacituzumab Govitecan)? 2026 Price & Litigation',
       summary:
         'Whether SGK covers Trodelvy, its current 2026 price, the TİTCK approval process, and reclaiming the drug cost through litigation.',
@@ -1656,11 +1694,14 @@ Drug cases filed against SGK generally conclude within an average of **6 to 18 m
     authorTitle: 'Avukat',
     authorBar: 'Ankara Barosu',
     publishedAt: '2026-08-29',
+    updatedAt: '2026-12-02',
     related: {
       articles: ['perjeta-sgk-karsiliyor-mu', 'enhertu-sgk-karsiliyor-mu'],
       ictihat: ['kanser-ilaci-odeme-olcutleri', 'kanser-ilaci-yetkili-mahkeme'],
     },
     tr: {
+      shortAnswer:
+        "Evet, genel olarak. Pemetreksed etken maddeli Prexet, mezotelyoma ve yassı hücreli olmayan küçük hücreli dışı akciğer kanserinde SUT koşullarıyla karşılanır. Uyuşmazlıklar çoğunlukla eksik sağlık kurulu raporundan veya SUT dışı kombinasyon ve basamak kullanımından çıkar.",
       title: 'Prexet (Pemetreksed Disodyum) SGK Karşılıyor mu? Ret ve Gecikme Durumunda Yapılacaklar',
       summary:
         "Prexet'in (pemetreksed disodyum) SGK tarafından genel karşılanma durumu, ret veya gecikme yaşandığında izlenecek hukuki yol, gerekli belgeler ve 2026 fiyatı.",
@@ -1773,6 +1814,8 @@ SUT kapsamındaki bir hakkın haksız reddine dayanan davalar, konunun teknik ol
       ],
     },
     en: {
+      shortAnswer:
+        "Yes, in general. Prexet, whose active ingredient is pemetrexed, is covered under the SUT conditions for mesothelioma and non-squamous non-small cell lung cancer. Disputes mostly arise from an incomplete medical board report or from combinations and treatment lines outside the SUT.",
       title: 'Does SGK Cover Prexet (Pemetrexed Disodium)? Refusal & Delay Remedies',
       summary:
         "Prexet's (pemetrexed disodium) general SGK coverage status, the legal route in case of refusal or delay, required documents, and the 2026 price.",
@@ -1928,6 +1971,22 @@ Law No. 6698 on the Protection of Personal Data ("KVKK"), published in the Offic
     },
   },
 ]
+
+// Imfinzi makalesi (Paket 13) eklendiğinde tr.shortAnswer olarak kullanılacak metin:
+// "Kısmen. 10 Temmuz 2025 tarihli SUT değişikliğiyle Imfinzi yalnızca evre 3 küçük
+// hücreli dışı akciğer kanseri ve safra yolu kanserinde, PD-L1 %1 ve üzeri hastalarda
+// karşılanır. Küçük hücreli akciğer, mesane ve mide kanseri gibi kullanımlarda ödeme
+// yapılmaz."
+
+export function articleUpdatedAt(article: Article): string {
+  return article.updatedAt ?? article.publishedAt
+}
+
+export function getArticlesByAuthor(authorSlug: string): Article[] {
+  return getPublishedArticles()
+    .filter((a) => a.authorSlug === authorSlug)
+    .sort((a, b) => articleUpdatedAt(b).localeCompare(articleUpdatedAt(a)))
+}
 
 export function getArticleBySlug(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug)

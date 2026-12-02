@@ -4,6 +4,8 @@ description: "Mesane malign neoplazmı tanılı davacının PADCEV isimli ilaç 
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "mesane-kanseri-padcev-idare-mahkemesi-karari"
 summary: "Mesane kanseri tanılı davacının PADCEV isimli ilacın bedelinin ücretsiz ve kesintisiz karşılanması talebi SGK tarafından reddedilmiştir. Ankara 2. İdare Mahkemesi, işlemin davacının yaşam hakkına ilişkin olduğunu ve uygulanması halinde telafisi güç zarar doğurabileceğini değerlendirerek, idarenin savunması alınana kadar teminatsız olarak yürütmesinin durdurulmasına karar vermiştir. Bu bir ara karardır; davanın esası bu karar tarihi itibarıyla sonuçlanmamıştır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Mesane Kanseri - PADCEV Hakkında Verilen Yürütmenin Durdurulması Kararı

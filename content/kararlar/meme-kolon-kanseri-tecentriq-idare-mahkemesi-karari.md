@@ -4,6 +4,8 @@ description: "Meme ve kolon malign neoplazmı tanılı davacının Atezolizumab/
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "meme-kolon-kanseri-tecentriq-idare-mahkemesi-karari"
 summary: "Meme ve kolon kanseri tanılı davacının tedavisinde kullanılan Atezolizumab etken maddeli TECENTRİQ isimli ilacın bedelinin karşılanması talebi SGK tarafından reddedilmiştir. Ankara 4. İdare Mahkemesi, işlemin iptaline ve davacı tarafından ödenen 103.000,00 TL ilaç bedelinin ödeme tarihinden itibaren yasal faiziyle iadesine karar vermiştir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Meme ve Kolon Kanseri - TECENTRİQ (Atezolizumab) İçin Kazandığımız Davanın Sonucu

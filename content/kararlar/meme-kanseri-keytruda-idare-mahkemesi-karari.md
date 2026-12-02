@@ -4,6 +4,8 @@ description: "Meme kanseri tedavisi gören davacının Pembrolizumab etken madde
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "meme-kanseri-keytruda-idare-mahkemesi-karari"
 summary: "Meme kanseri tedavisi gören davacının Pembrolizumab etken maddeli KEYTRUDA isimli ilacın bedelinin karşılanması talebi SGK tarafından reddedilmiştir. Ankara 18. İdare Mahkemesi, ret işlemini iptal ederek ilaç bedellerinin ödenmesi istemini kabul etmiş ve davacının ilaç için harcadığı 200.002,00 TL'nin yasal faiziyle iadesine karar vermiştir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Meme Kanseri - KEYTRUDA (Pembrolizumab) İçin Kazandığımız Davanın Sonucu

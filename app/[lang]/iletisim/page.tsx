@@ -6,6 +6,7 @@ import ContactForm from '@/components/ContactForm'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import FadeIn from '@/components/FadeIn'
 import { site } from '@/lib/site'
+import { orgRef } from '@/lib/seo'
 
 export async function generateMetadata({
   params,
@@ -155,21 +156,13 @@ export default async function IletisimPage({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'LegalService',
-            name: 'VGS Hukuk & Danışmanlık',
-            url: 'https://www.vgshukuk.com',
-            telephone: '+905396595584',
-            email: site.email,
-            address: {
-              '@type': 'PostalAddress',
-              streetAddress: 'Strazburg Cad. No: 16/17',
-              addressLocality: 'Sıhhiye, Çankaya',
-              addressRegion: 'Ankara',
-              postalCode: '06430',
-              addressCountry: 'TR',
-            },
-            areaServed: ['TR', 'Dünya geneli'],
-            sameAs: ['https://linkedin.com/company/vgshukuk'],
+            '@type': 'ContactPage',
+            url: `${site.url}/${locale}/iletisim`,
+            inLanguage: locale,
+            // Full LegalService/Organization node (address, phone, e-mail) is
+            // the site-wide #org node from lib/seo.ts (emitted by the layout).
+            about: orgRef,
+            mainEntity: orgRef,
           }),
         }}
       />

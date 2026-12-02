@@ -4,9 +4,12 @@ import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
-import { articles, getArticleBySlug } from '@/content/articles'
+import { articles, articleUpdatedAt, getArticleBySlug } from '@/content/articles'
+import { drugAboutNode, getDrugForArticle } from '@/content/drugs'
 import ContactBox from '@/components/ContactBox'
-import { titleWithBrand } from '@/lib/seo'
+import Byline from '@/components/Byline'
+import ShortAnswer from '@/components/ShortAnswer'
+import { orgRef, personNodeBySlug, personRef, titleWithBrand } from '@/lib/seo'
 import { getIctihatBySlug } from '@/content/ictihat'
 import { getKararBySlug } from '@/content/kararlar'
 import Breadcrumbs from '@/components/Breadcrumbs'
@@ -272,6 +275,10 @@ export default async function ArticleDetailPage({
     : `${article.readingTime} dk okuma`
   const canonicalUrl = `${SITE_URL}/${locale}/yayinlar/${slug}`
   const tr = locale === 'tr'
+  const updatedAt = articleUpdatedAt(article)
+  const authorHref = `/${locale}/ekibimiz/${article.authorSlug}`
+  const authorNode = personNodeBySlug(article.authorSlug, locale)
+  const about = drugAboutNode(getDrugForArticle(article.slug), locale)
 
   const disclaimer =
     locale === 'en'
@@ -345,14 +352,26 @@ export default async function ArticleDetailPage({
             {content.title}
           </h1>
 
+          <Byline
+            locale={locale}
+            author={{ name: article.author, href: authorHref }}
+            updatedAt={updatedAt}
+            className="mt-4"
+          />
+
+          {content.shortAnswer && (
+            <ShortAnswer locale={locale} text={content.shortAnswer} className="mt-6 max-w-2xl" />
+          )}
+
           {article.drugName && <ContactBox locale={locale} dark className="mt-6 max-w-2xl" />}
 
           <p className="mt-4 text-body text-slate leading-relaxed max-w-2xl">{content.summary}</p>
 
           <div className="mt-6 flex flex-wrap items-center gap-3 text-xs text-slate">
-            <span>{article.author}</span>
-            <span aria-hidden="true">·</span>
-            <time dateTime={article.publishedAt}>{formatDate(article.publishedAt, locale)}</time>
+            <span>
+              {tr ? 'Yayın tarihi' : 'Published'}:{' '}
+              <time dateTime={article.publishedAt}>{formatDate(article.publishedAt, locale)}</time>
+            </span>
             <span aria-hidden="true">·</span>
             <span>{readingMin}</span>
           </div>
@@ -544,7 +563,11 @@ export default async function ArticleDetailPage({
               {article.author.split(' ').filter((p) => !p.startsWith('Av.')).map((p) => p[0]).slice(0, 2).join('')}
             </div>
             <div>
-              <p className="text-sm font-semibold text-ink">{article.author}</p>
+              <p className="text-sm font-semibold text-ink">
+                <Link href={authorHref} rel="author" className="transition-colors hover:text-gold-500">
+                  {article.author}
+                </Link>
+              </p>
               <p className="text-xs text-slate">{article.authorTitle} — {article.authorBar}</p>
             </div>
           </div>
@@ -570,32 +593,28 @@ export default async function ArticleDetailPage({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'Article',
-            headline: content.title,
-            description: content.summary,
-            keywords: article.categories.join(', '),
-            author: {
-              '@type': 'Person',
-              name: article.author,
-              jobTitle: article.authorTitle,
-              memberOf: {
-                '@type': 'Organization',
-                name: article.authorBar,
+            '@graph': [
+              {
+                '@type': 'Article',
+                headline: content.title,
+                description: content.summary,
+                ...(content.shortAnswer && { abstract: content.shortAnswer }),
+                keywords: article.categories.join(', '),
+                ...(about && { about }),
+                image: `${canonicalUrl}/opengraph-image`,
+                author: personRef(article.authorSlug),
+                datePublished: article.publishedAt,
+                dateModified: updatedAt,
+                publisher: orgRef,
+                mainEntityOfPage: {
+                  '@type': 'WebPage',
+                  '@id': canonicalUrl,
+                },
+                url: canonicalUrl,
+                inLanguage: locale,
               },
-            },
-            datePublished: article.publishedAt,
-            dateModified: article.publishedAt,
-            publisher: {
-              '@type': 'LegalService',
-              name: 'VGS Hukuk & Danışmanlık',
-              url: SITE_URL,
-            },
-            mainEntityOfPage: {
-              '@type': 'WebPage',
-              '@id': canonicalUrl,
-            },
-            url: canonicalUrl,
-            inLanguage: locale,
+              ...(authorNode ? [authorNode] : []),
+            ],
           }),
         }}
       />

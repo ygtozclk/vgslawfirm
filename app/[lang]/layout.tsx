@@ -6,6 +6,7 @@ import Footer from '@/components/Footer'
 import CookieBanner from '@/components/CookieBanner'
 import { hasLocale, getDictionary } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
+import { siteGraph } from '@/lib/seo'
 
 const cormorant = Cormorant_Garamond({
   variable: '--font-cormorant',
@@ -53,6 +54,9 @@ export async function generateMetadata({
       locale: lang === 'tr' ? 'tr_TR' : 'en_US',
       type: 'website',
     },
+    twitter: {
+      card: 'summary_large_image',
+    },
   }
 }
 
@@ -81,6 +85,12 @@ export default async function LocaleLayout({
         </main>
         <Footer locale={locale} dict={dict} />
         <CookieBanner locale={locale} dict={dict.cookieBanner} />
+        {/* JSON-LD: site-wide Organization + WebSite nodes (lib/seo.ts) —
+            every page's JSON-LD references them by @id. */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph(locale)) }}
+        />
       </body>
     </html>
   )

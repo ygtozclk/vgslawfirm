@@ -15,6 +15,10 @@ export interface Ictihat {
   etiketler: string[]
   kaynakURL: string
   sonKontrol: string
+  // Date the page was published on the site / last changed (frontmatter
+  // yayinTarihi / guncellemeTarihi); fall back to sonKontrol.
+  publishedAt: string
+  updatedAt: string
   uyusmazlik: string
   kararTamMetni?: string
   hukukiDegerlendirme: string
@@ -91,6 +95,8 @@ function readMdx(filePath: string, slug: string): Ictihat {
     etiketler:           Array.isArray(fm.etiketler) ? (fm.etiketler as string[]) : [],
     kaynakURL:           String(fm.kaynakURL   ?? ''),
     sonKontrol:          String(fm.sonKontrol  ?? ''),
+    publishedAt:         String(fm.yayinTarihi ?? fm.sonKontrol ?? ''),
+    updatedAt:           String(fm.guncellemeTarihi ?? fm.yayinTarihi ?? fm.sonKontrol ?? ''),
     uyusmazlik:          '',
     hukukiDegerlendirme: '',
     kararOzu:            '',

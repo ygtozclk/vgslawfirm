@@ -4,6 +4,8 @@ description: "Meme malign neoplazmı tanılı davacının Trastuzumab Deruxtecan
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "meme-kanseri-enhertu-is-mahkemesi-karari"
 summary: "Meme kanseri tanılı davacının Trastuzumab Deruxtecan etken maddeli ENHERTU isimli ilacın bedelinin karşılanması talebi, ilacın Bedeli Ödenecek İlaçlar Listesi'nde yer almadığı gerekçesiyle reddedilmiştir. Ankara 33. İş Mahkemesi, aldırdığı sağlık kurulu raporunda ilacın hayati öneme haiz olduğu ve muadilinin bulunmadığının belirtilmesi üzerine ilaç bedelinin kesintisiz karşılanması gerektiğinin tespitine ve dava öncesi ödenen 134.000,02 TL'nin yasal faiziyle iadesine karar vermiştir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Meme Kanseri - ENHERTU (Trastuzumab Deruxtecan) İçin Kazandığımız Davanın Sonucu (İş Mahkemesi)

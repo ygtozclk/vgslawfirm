@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { team } from '@/content/team'
+import { attorneyProfileUrl, personNode } from '@/lib/seo'
 import AttorneyCard from '@/components/AttorneyCard'
 import CTASection from '@/components/CTASection'
 import Breadcrumbs from '@/components/Breadcrumbs'
@@ -89,18 +90,8 @@ export default async function EkibimizPage({
             itemListElement: team.map((attorney, index) => ({
               '@type': 'ListItem',
               position: index + 1,
-              item: {
-                '@type': 'Person',
-                name: attorney.tr.name,
-                jobTitle: attorney.tr.title,
-                worksFor: {
-                  '@type': 'LegalService',
-                  name: 'VGS Hukuk & Danışmanlık',
-                },
-                email: attorney.contact.email,
-                telephone: attorney.contact.phone,
-                sameAs: attorney.contact.linkedin ? [attorney.contact.linkedin] : undefined,
-              },
+              url: attorneyProfileUrl(attorney.slug, locale),
+              item: personNode(attorney, locale),
             })),
           }),
         }}

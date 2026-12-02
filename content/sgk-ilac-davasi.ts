@@ -133,3 +133,13 @@ export const pillarNote: { tr: string; en: string } = {
   tr: 'Bu sayfadaki bilgiler genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.',
   en: '',
 }
+
+// "Kısa Cevap" kutusu (H1 + yazar satırının altında) — llms.txt'de de kullanılır.
+export const pillarShortAnswer: { tr: string; en: string } = {
+  tr: "SGK ilaç davası, hekimin tedavi için gerekli gördüğü bir ilacın bedelini SGK'nın karşılamayı reddetmesi üzerine açılan davadır. Hastanın sigortalılık statüsüne göre iş mahkemesinde veya idare mahkemesinde görülür. Dava sürerken ihtiyati tedbir veya yürütmenin durdurulması istenebilir; dava öncesinde ödenen ilaç bedellerinin yasal faiziyle iadesi de talep edilebilir.",
+  en: "An SGK drug lawsuit is a case brought after SGK refuses to pay for a drug that the physician considers necessary for treatment. Depending on the patient's insurance status, it is heard by the labour court or the administrative court. An interim injunction or a stay of execution can be requested while the case is pending, and the drug costs paid before the lawsuit can also be claimed back with statutory interest.",
+}
+
+// Sayfanın ilk yayın ve son gerçek içerik değişikliği tarihleri (YYYY-MM-DD).
+export const pillarPublishedAt = '2026-10-06'
+export const pillarUpdatedAt = '2026-12-02'

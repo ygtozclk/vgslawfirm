@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import type { Attorney } from '@/content/team'
 import type { Dictionary } from '@/lib/i18n'
 
@@ -13,6 +14,7 @@ interface AttorneyCardProps {
 export default function AttorneyCard({ attorney, locale, dict }: AttorneyCardProps) {
   const [expanded, setExpanded] = useState(false)
   const profile = locale === 'en' ? attorney.en : attorney.tr
+  const profileHref = `/${locale}/ekibimiz/${attorney.slug}`
 
   return (
     <article className="rounded-sm border border-paper-2 bg-paper overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200">
@@ -31,10 +33,21 @@ export default function AttorneyCard({ attorney, locale, dict }: AttorneyCardPro
             className="text-xl font-semibold text-paper leading-tight"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
-            {profile.name}
+            <Link href={profileHref} className="transition-colors hover:text-gold-300">
+              {profile.name}
+            </Link>
           </h3>
           <p className="mt-1 text-sm text-gold-500">{profile.title}</p>
           <p className="mt-1 text-xs text-slate">{profile.bar}</p>
+          <Link
+            href={profileHref}
+            className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-gold-500 transition-colors hover:text-gold-300"
+          >
+            {locale === 'en' ? 'View Profile' : 'Profili Görüntüle'}
+            <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </Link>
         </div>
       </div>
 

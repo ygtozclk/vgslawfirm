@@ -4,12 +4,12 @@ import Link from 'next/link'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { getDrugArticles } from '@/content/articles'
-import { getAllDrugs, getDrugHref, getDrugLinks, getDrugNames } from '@/content/drugs'
+import { getAllDrugs, getDrugComparisonRows, getDrugHref, getDrugLinks, getDrugNames } from '@/content/drugs'
 import { getAllKararlar } from '@/content/kararlar'
 import ArticleCard from '@/components/ArticleCard'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import DrugLinkList from '@/components/DrugLinkList'
-import { fitList } from '@/lib/seo'
+import { fitList, orgRef } from '@/lib/seo'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
@@ -61,6 +61,20 @@ export default async function IlaclarPage({
   // Drugs with a karar but no article yet — linked straight to their decisions
   const kararOnlyDrugs = allDrugs.filter((drug) => !drug.articleSlug)
   const kararSayisi = getAllKararlar().length
+  const comparisonRows = getDrugComparisonRows(locale)
+  const en = locale === 'en'
+  const table = {
+    heading: en ? 'SGK Coverage at a Glance' : 'SGK Ödeme Durumu Karşılaştırması',
+    drug: en ? 'Drug' : 'İlaç',
+    ingredient: en ? 'Active ingredient' : 'Etken madde',
+    status: en ? 'SGK coverage (December 2026)' : 'SGK ödeme durumu (Aralık 2026)',
+    guide: en ? 'Guide' : 'Rehber',
+    guideLink: en ? 'Read guide' : 'Rehberi oku',
+    note: en
+      ? 'Coverage status may change with amendments to the SUT. Last checked: December 2026.'
+      : 'Ödeme durumu SUT değişikliklerine göre değişebilir. Son kontrol: Aralık 2026.',
+  }
+  const statusClass = ['bg-night-900 text-paper', 'bg-gold-300/40 text-ink', 'bg-paper-2 text-ink']
 
   const kararlarimizHeading = locale === 'en' ? 'Precedent Decisions' : 'Kararlarımız'
   const kararlarimizSub =
@@ -98,6 +112,58 @@ export default async function IlaclarPage({
           <p className="mt-4 max-w-2xl text-body text-mist-2 leading-relaxed">{sub}</p>
         </div>
       </section>
+
+      {/* SGK coverage comparison table — rows from content/drugs.ts sgkStatus
+          (only drugs that have an article). No karar count column (Bar
+          advertising rules). */}
+      {comparisonRows.length > 0 && (
+        <section className="bg-paper pt-[clamp(3rem,6vw,5rem)] px-6" aria-labelledby="sgk-table-heading">
+          <div className="mx-auto max-w-6xl">
+            <h2
+              id="sgk-table-heading"
+              className="mb-6 text-h3 font-semibold text-ink"
+              style={{ fontFamily: 'var(--font-heading)' }}
+            >
+              {table.heading}
+            </h2>
+            <div className="overflow-x-auto rounded-sm border border-paper-2">
+              <table className="w-full border-collapse text-sm">
+                <thead>
+                  <tr className="border-b border-paper-2 bg-paper-2 text-left">
+                    <th scope="col" className="py-3 px-4 font-semibold text-ink">{table.drug}</th>
+                    <th scope="col" className="py-3 px-4 font-semibold text-ink">{table.ingredient}</th>
+                    <th scope="col" className="py-3 px-4 font-semibold text-ink">{table.status}</th>
+                    <th scope="col" className="py-3 px-4 font-semibold text-ink">{table.guide}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {comparisonRows.map((row) => (
+                    <tr key={row.key} className="border-b border-paper-2/60 last:border-0">
+                      <th scope="row" className="py-3 px-4 text-left font-semibold text-ink">{row.name}</th>
+                      <td className="py-3 px-4 text-slate">{row.activeIngredient}</td>
+                      <td className="py-3 px-4">
+                        <span className={`inline-block rounded-full px-3 py-1 text-xs font-medium ${statusClass[row.rank]}`}>
+                          {row.status}
+                        </span>
+                      </td>
+                      <td className="py-3 px-4">
+                        <Link
+                          href={row.href}
+                          className="font-medium text-ink underline decoration-gold-500 underline-offset-2 transition-colors hover:text-gold-500"
+                        >
+                          {table.guideLink}
+                          <span className="sr-only">: {row.name}</span>
+                        </Link>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs text-slate">{table.note}</p>
+          </div>
+        </section>
+      )}
 
       {/* All drugs — articles and kararlar combined */}
       <section className="bg-paper pt-[clamp(3rem,6vw,5rem)] px-6">
@@ -210,11 +276,7 @@ export default async function IlaclarPage({
             name: heading,
             description: sub,
             url: `${SITE_URL}/${locale}/ilaclar`,
-            publisher: {
-              '@type': 'LegalService',
-              name: 'VGS Hukuk & Danışmanlık',
-              url: SITE_URL,
-            },
+            publisher: orgRef,
             mainEntity: {
               '@type': 'ItemList',
               itemListElement: allDrugs.map((drug, i) => ({

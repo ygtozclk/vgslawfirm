@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
+import { orgRef } from '@/lib/seo'
 import { getAllKararlar } from '@/content/kararlar'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import KararHub from '@/components/KararHub'
@@ -113,11 +114,7 @@ export default async function KararlarimizListPage({
             name: d.heading,
             description: d.seoDescription,
             url: `${SITE_URL}/${locale}/kararlarimiz`,
-            publisher: {
-              '@type': 'LegalService',
-              name: 'VGS Hukuk & Danışmanlık',
-              url: SITE_URL,
-            },
+            publisher: orgRef,
             mainEntity: {
               '@type': 'ItemList',
               itemListElement: kararlar.map((k, i) => ({

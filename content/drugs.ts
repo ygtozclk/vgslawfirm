@@ -11,19 +11,80 @@ import { getAllKararlar, type Karar } from '@/content/kararlar'
 // drugName/title or a karar's frontmatter title to it, so e.g. "Trastuzumab
 // Derukstekan" (article) and "ENHERTU (Trastuzumab Deruxtecan)" (karar)
 // collapse into a single "Enhertu" entry.
-const DRUG_REGISTRY: { key: string; tr: string; en: string; terms: string[] }[] = [
-  { key: 'keytruda', tr: 'Keytruda', en: 'Keytruda', terms: ['keytruda', 'pembrolizumab'] },
-  { key: 'enhertu', tr: 'Enhertu', en: 'Enhertu', terms: ['enhertu', 'trastuzumab derukstekan', 'trastuzumab deruxtecan'] },
-  { key: 'imfinzi', tr: 'Imfinzi', en: 'Imfinzi', terms: ['imfinzi', 'durvalumab'] },
-  { key: 'tecentriq', tr: 'Tecentriq', en: 'Tecentriq', terms: ['tecentriq', 'atezolizumab'] },
-  { key: 'opdivo', tr: 'Opdivo (Nivolumab)', en: 'Opdivo (Nivolumab)', terms: ['opdivo', 'nivolumab'] },
-  { key: 'perjeta', tr: 'Perjeta', en: 'Perjeta', terms: ['perjeta', 'pertuzumab'] },
-  { key: 'trodelvy', tr: 'Trodelvy', en: 'Trodelvy', terms: ['trodelvy', 'sacituzumab'] },
-  { key: 'lumakras', tr: 'Lumakras', en: 'Lumakras', terms: ['lumakras', 'sotorasib'] },
-  { key: 'padcev', tr: 'Padcev', en: 'Padcev', terms: ['padcev', 'enfortumab'] },
-  { key: 'erbitux', tr: 'Erbitux', en: 'Erbitux', terms: ['erbitux', 'cetuksimab', 'cetuximab'] },
-  { key: 'bevax', tr: 'Bevax', en: 'Bevax', terms: ['bevax'] },
-  { key: 'prexet', tr: 'Prexet', en: 'Prexet', terms: ['prexet'] },
+// sgkStatus: "SGK ödeme durumu" cell of the /ilaclar comparison table. A row
+// is shown only when the drug also has a published article, so filling it in
+// for a drug whose article is still pending (e.g. Imfinzi) makes the row
+// appear automatically once the article is added. rank orders the table:
+// 0 = not covered, 1 = partially covered, 2 = covered.
+type SgkStatus = { rank: 0 | 1 | 2; tr: string; en: string }
+
+const NOT_COVERED: SgkStatus = { rank: 0, tr: 'Ödenmiyor', en: 'Not covered' }
+
+const DRUG_REGISTRY: {
+  key: string
+  tr: string
+  en: string
+  terms: string[]
+  // Etken madde (lowercase) — schema.org Drug.activeIngredient + table column
+  activeIngredient?: { tr: string; en: string }
+  sgkStatus?: SgkStatus
+}[] = [
+  {
+    key: 'keytruda', tr: 'Keytruda', en: 'Keytruda', terms: ['keytruda', 'pembrolizumab'],
+    activeIngredient: { tr: 'pembrolizumab', en: 'pembrolizumab' },
+    sgkStatus: { rank: 1, tr: "Kısmen (6 kullanım, Temmuz 2025'ten beri)", en: 'Partially (6 uses, since July 2025)' },
+  },
+  {
+    key: 'enhertu', tr: 'Enhertu', en: 'Enhertu', terms: ['enhertu', 'trastuzumab derukstekan', 'trastuzumab deruxtecan'],
+    activeIngredient: { tr: 'trastuzumab derukstekan', en: 'trastuzumab deruxtecan' },
+    sgkStatus: NOT_COVERED,
+  },
+  {
+    key: 'imfinzi', tr: 'Imfinzi', en: 'Imfinzi', terms: ['imfinzi', 'durvalumab'],
+    activeIngredient: { tr: 'durvalumab', en: 'durvalumab' },
+    sgkStatus: { rank: 1, tr: "Kısmen (2 kullanım, Temmuz 2025'ten beri)", en: 'Partially (2 uses, since July 2025)' },
+  },
+  {
+    key: 'tecentriq', tr: 'Tecentriq', en: 'Tecentriq', terms: ['tecentriq', 'atezolizumab'],
+    activeIngredient: { tr: 'atezolizumab', en: 'atezolizumab' },
+  },
+  {
+    key: 'opdivo', tr: 'Opdivo (Nivolumab)', en: 'Opdivo (Nivolumab)', terms: ['opdivo', 'nivolumab'],
+    activeIngredient: { tr: 'nivolumab', en: 'nivolumab' },
+  },
+  {
+    key: 'perjeta', tr: 'Perjeta', en: 'Perjeta', terms: ['perjeta', 'pertuzumab'],
+    activeIngredient: { tr: 'pertuzumab', en: 'pertuzumab' },
+    sgkStatus: { rank: 2, tr: 'Ödeniyor (onaylı protokolde)', en: 'Covered (approved protocol)' },
+  },
+  {
+    key: 'trodelvy', tr: 'Trodelvy', en: 'Trodelvy', terms: ['trodelvy', 'sacituzumab'],
+    activeIngredient: { tr: 'sacituzumab govitekan', en: 'sacituzumab govitecan' },
+    sgkStatus: NOT_COVERED,
+  },
+  {
+    key: 'lumakras', tr: 'Lumakras', en: 'Lumakras', terms: ['lumakras', 'sotorasib'],
+    activeIngredient: { tr: 'sotorasib', en: 'sotorasib' },
+  },
+  {
+    key: 'padcev', tr: 'Padcev', en: 'Padcev', terms: ['padcev', 'enfortumab'],
+    activeIngredient: { tr: 'enfortumab vedotin', en: 'enfortumab vedotin' },
+  },
+  {
+    key: 'erbitux', tr: 'Erbitux', en: 'Erbitux', terms: ['erbitux', 'cetuksimab', 'cetuximab'],
+    activeIngredient: { tr: 'setuksimab', en: 'cetuximab' },
+    sgkStatus: { rank: 1, tr: 'Kısmen (SUT şartlarıyla)', en: 'Partially (under SUT conditions)' },
+  },
+  {
+    key: 'bevax', tr: 'Bevax', en: 'Bevax', terms: ['bevax'],
+    activeIngredient: { tr: 'bevasizumab', en: 'bevacizumab' },
+    sgkStatus: { rank: 1, tr: "Kısmen (SUT endikasyonlarında)", en: 'Partially (SUT indications only)' },
+  },
+  {
+    key: 'prexet', tr: 'Prexet', en: 'Prexet', terms: ['prexet'],
+    activeIngredient: { tr: 'pemetreksed', en: 'pemetrexed' },
+    sgkStatus: { rank: 2, tr: 'Ödeniyor (SUT koşullarıyla)', en: 'Covered (under SUT conditions)' },
+  },
   { key: 'yulareb', tr: 'Yulareb', en: 'Yulareb', terms: ['yulareb'] },
 ]
 
@@ -31,6 +92,8 @@ export interface Drug {
   key: string
   name: { tr: string; en: string }
   articleSlug?: string
+  activeIngredient?: { tr: string; en: string }
+  sgkStatus?: SgkStatus
   // Newest first (inherits getAllKararlar() ordering)
   kararlar: Karar[]
 }
@@ -66,6 +129,8 @@ export function getAllDrugs(): Drug[] {
       key: entry.key,
       name: { tr: entry.tr, en: entry.en },
       articleSlug: article?.slug,
+      activeIngredient: entry.activeIngredient,
+      sgkStatus: entry.sgkStatus,
       kararlar: matched,
     })
   }
@@ -114,4 +179,41 @@ export function getRelatedKararlar(karar: Karar): Karar[] {
   const drug = getDrugForKarar(karar)
   if (!drug) return []
   return drug.kararlar.filter((k) => k.slug !== karar.slug)
+}
+
+export function getDrugForArticle(articleSlug: string): Drug | undefined {
+  return getAllDrugs().find((d) => d.articleSlug === articleSlug)
+}
+
+// schema.org "about" node for an article / karar page about a drug.
+export function drugAboutNode(drug: Drug | undefined, locale: 'tr' | 'en') {
+  if (!drug) return undefined
+  const name = drug.name[locale].replace(/\s*\(.*\)$/, '')
+  return {
+    '@type': 'Drug',
+    name,
+    ...(drug.activeIngredient && { activeIngredient: drug.activeIngredient[locale] }),
+  }
+}
+
+function capitalize(s: string): string {
+  return s.charAt(0).toLocaleUpperCase('tr-TR') + s.slice(1)
+}
+
+// Rows of the /ilaclar "SGK ödeme durumu" comparison table: only drugs that
+// have both a published article and an sgkStatus, ordered not covered ->
+// partially -> covered (registry order within each group).
+export function getDrugComparisonRows(locale: 'tr' | 'en') {
+  return getAllDrugs()
+    .filter((d): d is Drug & { articleSlug: string; sgkStatus: SgkStatus } => Boolean(d.articleSlug && d.sgkStatus))
+    .map((d, i) => ({ d, i }))
+    .sort((a, b) => a.d.sgkStatus.rank - b.d.sgkStatus.rank || a.i - b.i)
+    .map(({ d }) => ({
+      key: d.key,
+      name: d.name[locale].replace(/\s*\(.*\)$/, ''),
+      activeIngredient: d.activeIngredient ? capitalize(d.activeIngredient[locale]) : '',
+      status: d.sgkStatus[locale],
+      rank: d.sgkStatus.rank,
+      href: `/${locale}/yayinlar/${d.articleSlug}`,
+    }))
 }

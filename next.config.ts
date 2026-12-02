@@ -1,6 +1,11 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
+  // Fonts read from disk by the og:image routes (lib/og.tsx)
+  outputFileTracingIncludes: {
+    '/**/opengraph-image*': ['./assets/fonts/**/*'],
+    '/**/opengraph-image*/**': ['./assets/fonts/**/*'],
+  },
   /* 301 redirects from old Wix URL paths to preserve any existing rankings */
   redirects: async () => [
     // Wix team page

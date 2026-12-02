@@ -4,6 +4,8 @@ description: "Kanser tedavisi gören davacı lehine sağlık kurulu raporuna day
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "kanser-yulareb-is-mahkemesi-karari"
 summary: "Davacının tedavisinde kullanılan YULAREB 150 mg isimli ilacın bedelinin karşılanması talebi reddedilmiştir. Ankara 17. İş Mahkemesi, dava sırasında alınan sağlık kurulu raporu ile yaklaşık ispat koşulunun sağlandığını ve tedavinin aksaması halinde telafisi güç zararlar doğabileceğini değerlendirerek, ilaç bedelinin SGK tarafından karşılanmasına teminatsız ihtiyati tedbir kararı vermiştir. Bu bir ara karardır; davanın esası bu karar tarihi itibarıyla sonuçlanmamıştır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Kanser Tedavisi - YULAREB Hakkında Verilen İhtiyati Tedbir Kararı

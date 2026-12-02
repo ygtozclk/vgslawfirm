@@ -4,6 +4,8 @@ description: "Mide adenokarsinomu tanılı davacının Durvalumab/IMFINZI 500 mg
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "mide-adenokarsinomu-imfinzi-is-mahkemesi-karari"
 summary: "Mide adenokarsinomu tanılı davacının tedavisinde kullanılan Durvalumab etken maddeli IMFINZI 500 mg/10 ml isimli ilacın bedelinin karşılanması talebi reddedilmiştir. Ankara 27. İş Mahkemesi, sunulan tedavi evrakları ile yaklaşık ispat koşulunun sağlandığını değerlendirerek ilaç bedelinin talep tarihinden itibaren 6 ay süreyle SGK tarafından karşılanmasına teminatsız ihtiyati tedbir kararı vermiştir. Bu bir ara karardır; davanın esası bu karar tarihi itibarıyla sonuçlanmamıştır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Mide Adenokarsinomu - IMFINZI (Durvalumab) Hakkında Verilen İhtiyati Tedbir Kararı

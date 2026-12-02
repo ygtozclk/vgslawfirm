@@ -16,7 +16,6 @@ import SectionHeader from '@/components/SectionHeader'
 import CTASection from '@/components/CTASection'
 import FadeIn from '@/components/FadeIn'
 import { fitList, MAX_DESCRIPTION } from '@/lib/seo'
-import { site, sitePhoneE164 } from '@/lib/site'
 
 export async function generateMetadata({
   params,
@@ -341,50 +340,8 @@ export default async function HomePage({
         buttonHref={`/${locale}/iletisim`}
       />
 
-      {/* JSON-LD — address/phone/email come from lib/site.ts, the same source
-          as the footer. No aggregateRating / review / success-rate fields
-          (Turkish Bar advertising rules). */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@graph': [
-              {
-                '@type': ['LegalService', 'Organization'],
-                '@id': `${site.url}/#organization`,
-                name: site.name,
-                url: site.url,
-                logo: `${site.url}${site.logo}`,
-                image: `${site.url}${site.logo}`,
-                telephone: sitePhoneE164,
-                email: site.email,
-                address: {
-                  '@type': 'PostalAddress',
-                  ...site.postalAddress,
-                },
-                areaServed: 'TR',
-                knowsAbout: [
-                  'SGK ilaç davası',
-                  'Kanser ilacı bedeli',
-                  'İdare hukuku',
-                  'Sosyal güvenlik hukuku',
-                  'KVKK',
-                ],
-                sameAs: [site.linkedin],
-              },
-              {
-                '@type': 'WebSite',
-                '@id': `${site.url}/#website`,
-                name: site.name,
-                url: `${site.url}/${locale}`,
-                inLanguage: locale === 'en' ? 'en' : 'tr',
-                publisher: { '@id': `${site.url}/#organization` },
-              },
-            ],
-          }),
-        }}
-      />
+      {/* JSON-LD: the Organization (#org) and WebSite (#website) nodes are
+          emitted site-wide by app/[lang]/layout.tsx from lib/seo.ts. */}
     </>
   )
 }

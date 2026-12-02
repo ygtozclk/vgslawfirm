@@ -7,7 +7,9 @@ import type { Locale } from '@/lib/i18n'
 import { getAllIctihat, getIctihatBySlug } from '@/content/ictihat'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import ReadingProgress from '@/components/ReadingProgress'
-import { clip, titleWithBrand, MAX_DESCRIPTION } from '@/lib/seo'
+import Byline from '@/components/Byline'
+import { clip, orgRef, titleWithBrand, MAX_DESCRIPTION } from '@/lib/seo'
+import { site } from '@/lib/site'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
 
@@ -190,6 +192,13 @@ export default async function IctihatDetailPage({
             {ictihat.konu}
           </h1>
 
+          <Byline
+            locale={locale}
+            author={{ name: site.name }}
+            updatedAt={ictihat.updatedAt}
+            className="mt-4"
+          />
+
           {/* Künye */}
           <div className="mt-6 flex flex-wrap items-center gap-3 text-xs text-slate">
             <span>E. {ictihat.esasNo}</span>
@@ -204,6 +213,22 @@ export default async function IctihatDetailPage({
       {/* ── Body ── */}
       <article className="bg-paper py-16 px-6">
         <div className="mx-auto max-w-4xl space-y-12">
+
+          {/* Kararın Özü / Sonuç — summary first, above the decision text */}
+          {ictihat.kararOzu && (
+            <section
+              aria-labelledby="karar-ozu-heading"
+              className="rounded-sm bg-night-900 px-7 py-7"
+            >
+              <h2
+                id="karar-ozu-heading"
+                className="mb-4 text-xs font-semibold uppercase tracking-widest text-gold-500"
+              >
+                {labels.summary}
+              </h2>
+              <p className="text-body text-paper/90 leading-relaxed">{ictihat.kararOzu}</p>
+            </section>
+          )}
 
           {/* 1. Uyuşmazlık */}
           <section aria-labelledby="uyusmazlik-heading">
@@ -272,22 +297,6 @@ export default async function IctihatDetailPage({
             </section>
           )}
 
-          {/* 4. Kararın Özü / Sonuç — bottom summary box */}
-          {ictihat.kararOzu && (
-            <section
-              aria-labelledby="karar-ozu-heading"
-              className="rounded-sm bg-night-900 px-7 py-7"
-            >
-              <h2
-                id="karar-ozu-heading"
-                className="mb-4 text-xs font-semibold uppercase tracking-widest text-gold-500"
-              >
-                {labels.summary}
-              </h2>
-              <p className="text-body text-paper/90 leading-relaxed">{ictihat.kararOzu}</p>
-            </section>
-          )}
-
           {/* Source link */}
           <div className="flex flex-wrap items-center gap-2 text-sm">
             <span className="font-medium text-ink">{labels.source}:</span>
@@ -351,20 +360,12 @@ export default async function IctihatDetailPage({
             headline: ictihat.konu,
             description: ictihat.ozet ?? ictihat.uyusmazlik,
             inLanguage: locale,
-            datePublished: ictihat.sonKontrol,
-            dateModified: ictihat.sonKontrol,
-            author: {
-              '@type': 'Organization',
-              name: 'VGS Hukuk & Danışmanlık',
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: 'VGS Hukuk & Danışmanlık',
-              logo: {
-                '@type': 'ImageObject',
-                url: `${SITE_URL}/vgs-logo.png`,
-              },
-            },
+            datePublished: ictihat.publishedAt,
+            dateModified: ictihat.updatedAt,
+            ...(ictihat.kararOzu && { abstract: ictihat.kararOzu }),
+            image: `${SITE_URL}/tr/ictihat/${slug}/opengraph-image`,
+            author: orgRef,
+            publisher: orgRef,
             keywords: ictihat.etiketler.join(', '),
             mainEntityOfPage: {
               '@type': 'WebPage',

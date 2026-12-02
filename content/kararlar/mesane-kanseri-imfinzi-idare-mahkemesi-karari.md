@@ -4,6 +4,8 @@ description: "Mesane malign neoplazmı (ürotelyal karsinom) tanılı davacını
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "mesane-kanseri-imfinzi-idare-mahkemesi-karari"
 summary: "Mesane kanseri (ürotelyal karsinom) tanılı davacının tedavisinde kullanılan Durvalumab etken maddeli IMFINZI isimli ilacın bedelinin karşılanması talebi SGK tarafından reddedilmiştir. Ankara 7. İdare Mahkemesi, ret işlemini iptal ederek ilaç bedellerinin tedavi süresince kesintisiz ödenmesine ve davacının ilaç için ödediği 261.008,55 TL'nin başvuru tarihinden itibaren yasal faiziyle iadesine karar vermiştir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Mesane Kanseri - IMFINZI (Durvalumab) İçin Kazandığımız Davanın Sonucu

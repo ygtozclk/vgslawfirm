@@ -4,6 +4,8 @@ description: "Toraks sınırlı küçük hücreli akciğer kanseri tanılı dava
 category: "SGK İlaç Davası — Kazanılan Dava"
 slug: "akciger-kanseri-imfinzi-is-mahkemesi-karari"
 summary: "Toraks sınırlı küçük hücreli akciğer kanseri tanılı davacının kemoradyoterapi sonrası kullanması gereken Durvalumab etken maddeli IMFINZI isimli ilacın bedelinin karşılanması talebi, SUT'ta düzenlenen kullanım ilkesine uygun olmadığı gerekçesiyle reddedilmiştir. Ankara 87. İş Mahkemesi, aldırdığı sağlık kurulu raporunda ilacın güncel bilimsel veriler ışığında tıbben gerekli ve uygun olduğunun belirtilmesi üzerine, idari geri ödeme kriterlerinin etkinliği ortaya konulmuş tedavilere erişimi engelleyemeyeceğini değerlendirmiş ve ilaç bedelinin tedavi süresince kesintisiz karşılanması gerektiğinin tespitine karar vermiştir. Karar ilk derece kararı olup istinaf yolu açıktır."
+yayinTarihi: "2026-09-12"
+guncellemeTarihi: "2026-10-06"
 ---
 
 # Akciğer Kanseri - IMFINZI (Durvalumab) İçin Kazandığımız Davanın Sonucu (İş Mahkemesi)
