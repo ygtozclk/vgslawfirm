@@ -314,6 +314,12 @@ export default async function ArticleDetailPage({
     .filter((k): k is NonNullable<typeof k> => Boolean(k))
 
   const blocks = parseBlocks(content.content)
+  // Intro = everything before the first H2; the pillar context link goes
+  // right after it on drug articles.
+  const firstH2 = blocks.findIndex((b) => b.type === 'h2')
+  const introEnd = firstH2 === -1 ? 0 : firstH2
+  const introBlocks = blocks.slice(0, introEnd)
+  const bodyBlocks = blocks.slice(introEnd)
 
   return (
     <>
@@ -402,7 +408,19 @@ export default async function ArticleDetailPage({
 
           {/* Content */}
           <div className="prose prose-lg max-w-none" style={{ fontFamily: 'var(--font-sans)' }}>
-            {renderBlocks(blocks)}
+            {renderBlocks(introBlocks)}
+            {article.drugName && (
+              <p className="not-prose my-8 rounded-sm border-l-4 border-gold-500 bg-paper-2 px-5 py-4 text-sm text-slate leading-relaxed">
+                {tr ? 'SGK ilaç davasının genel işleyişi için' : 'For how an SGK drug lawsuit works in general'} →{' '}
+                <Link
+                  href={`/${locale}/sgk-ilac-davasi`}
+                  className="font-semibold text-ink underline underline-offset-4 transition-colors hover:text-gold-500"
+                >
+                  {tr ? 'SGK İlaç Davası rehberi' : 'SGK Drug Lawsuit guide'}
+                </Link>
+              </p>
+            )}
+            {renderBlocks(bodyBlocks)}
           </div>
 
           {/* FAQ */}

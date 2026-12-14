@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import CookieBanner from '@/components/CookieBanner'
+import CallBar from '@/components/CallBar'
 import { hasLocale, getDictionary } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { siteGraph } from '@/lib/seo'
@@ -78,12 +79,13 @@ export default async function LocaleLayout({
       lang={locale}
       className={`${cormorant.variable} ${inter.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col antialiased" style={{ fontFamily: 'var(--font-sans)' }}>
+      <body className="min-h-full flex flex-col antialiased pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0 print:pb-0" style={{ fontFamily: 'var(--font-sans)' }}>
         <Header locale={locale} dict={dict.nav} />
         <main id="main-content" className="flex-1">
           {children}
         </main>
         <Footer locale={locale} dict={dict} />
+        <CallBar locale={locale} />
         <CookieBanner locale={locale} dict={dict.cookieBanner} />
         {/* JSON-LD: site-wide Organization + WebSite nodes (lib/seo.ts) —
             every page's JSON-LD references them by @id. */}

@@ -43,7 +43,7 @@ export default function CookieBanner({ locale, dict }: CookieBannerProps) {
       role="dialog"
       aria-live="polite"
       aria-label={locale === 'en' ? 'Cookie consent' : 'Çerez izni'}
-      className="fixed bottom-0 left-0 right-0 z-50 border-t border-night-700 bg-night-900 px-6 py-5 shadow-2xl sm:bottom-6 sm:left-6 sm:right-auto sm:max-w-sm sm:rounded-sm sm:border"
+      className="fixed bottom-[calc(3.5rem+env(safe-area-inset-bottom))] left-0 right-0 z-50 border-t border-night-700 bg-night-900 px-6 py-5 shadow-2xl sm:bottom-[calc(5rem+env(safe-area-inset-bottom))] md:bottom-6 sm:left-6 sm:right-auto sm:max-w-sm sm:rounded-sm sm:border"
     >
       <p className="text-sm text-paper/90 leading-relaxed">
         {dict.message}{' '}

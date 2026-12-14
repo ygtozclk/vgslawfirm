@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import LangSwitcher from './LangSwitcher'
 import MobileNav from './MobileNav'
+import HeaderContact from './HeaderContact'
 import VgsLogo from './VgsLogo'
 import type { Dictionary } from '@/lib/i18n'
 
@@ -70,7 +71,7 @@ export default function Header({ locale, dict }: HeaderProps) {
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Ana navigasyon">
           <Link
             href={`/${locale}`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               pathname === `/${locale}` ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -78,7 +79,7 @@ export default function Header({ locale, dict }: HeaderProps) {
           </Link>
           <Link
             href={`/${locale}/sgk-ilac-davasi`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/sgk-ilac-davasi`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -86,7 +87,7 @@ export default function Header({ locale, dict }: HeaderProps) {
           </Link>
           <Link
             href={`/${locale}/hakkimizda`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/hakkimizda`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -101,7 +102,7 @@ export default function Header({ locale, dict }: HeaderProps) {
           >
             <Link
               href={`/${locale}/calisma-alanlari`}
-              className={`flex items-center gap-1 rounded-sm px-3 py-2 text-sm transition-colors ${
+              className={`flex items-center gap-1 rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
                 isPracticeAreaPage ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
               }`}
             >
@@ -132,7 +133,7 @@ export default function Header({ locale, dict }: HeaderProps) {
 
           <Link
             href={`/${locale}/ekibimiz`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/ekibimiz`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -141,7 +142,7 @@ export default function Header({ locale, dict }: HeaderProps) {
 
           <Link
             href={`/${locale}/yayinlar`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/yayinlar`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -150,7 +151,7 @@ export default function Header({ locale, dict }: HeaderProps) {
 
           <Link
             href={`/${locale}/ictihat`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/ictihat`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -159,7 +160,7 @@ export default function Header({ locale, dict }: HeaderProps) {
 
           <Link
             href={`/${locale}/kararlarimiz`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/kararlarimiz`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -168,7 +169,7 @@ export default function Header({ locale, dict }: HeaderProps) {
 
           <Link
             href={`/${locale}/iletisim`}
-            className={`rounded-sm px-3 py-2 text-sm transition-colors ${
+            className={`rounded-sm px-3 py-2 text-sm xl:px-2 transition-colors xl:whitespace-nowrap 2xl:px-3 ${
               isActive(`/${locale}/iletisim`) ? 'text-gold-500' : 'text-paper/80 hover:text-paper'
             }`}
           >
@@ -178,6 +179,7 @@ export default function Header({ locale, dict }: HeaderProps) {
 
         {/* Right side */}
         <div className="flex items-center gap-3">
+          <HeaderContact locale={locale} />
           <LangSwitcher locale={locale} />
           <MobileNav locale={locale} dict={dict} />
         </div>

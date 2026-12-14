@@ -5,7 +5,7 @@ import type { Locale } from '@/lib/i18n'
 import ContactForm from '@/components/ContactForm'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import FadeIn from '@/components/FadeIn'
-import { site } from '@/lib/site'
+import { site, telHref, waHref } from '@/lib/site'
 import { orgRef } from '@/lib/seo'
 
 export async function generateMetadata({
@@ -103,7 +103,8 @@ export default async function IletisimPage({
                   <span className="sr-only">{d.phone}</span>
                 </dt>
                 <dd className="flex flex-col gap-1 text-sm">
-                  <a href="tel:+905396595584" className="text-ink hover:text-gold-500 transition-colors">+90 539 659 5584</a>
+                  <a href={telHref} data-event="call-click" className="text-ink hover:text-gold-500 transition-colors">{site.phone}</a>
+                  <a href={waHref(locale)} target="_blank" rel="noopener" data-event="whatsapp-click" className="text-ink hover:text-gold-500 transition-colors">WhatsApp</a>
                 </dd>
               </div>
 

@@ -11,7 +11,19 @@ function getLocale(request: NextRequest): string {
 }
 
 export function proxy(request: NextRequest) {
-  const { pathname } = request.nextUrl
+  const { pathname, searchParams } = request.nextUrl
+
+  // Old Wix URLs used ?lang=en for the English version (e.g.
+  // /tr/calisma-alanlari/ozel-hukuk?lang=en, /hakkimizda?lang=en). Send them
+  // to the /en/... equivalent and drop the parameter (308).
+  if (searchParams.get('lang') === 'en') {
+    const rest = pathname.replace(/^\/(tr|en)(?=\/|$)/, '')
+    const target = new URL(`/en${rest === '/' ? '' : rest}`, request.url)
+    const params = new URLSearchParams(searchParams)
+    params.delete('lang')
+    target.search = params.toString()
+    return NextResponse.redirect(target, 308)
+  }
 
   const pathnameHasLocale = locales.some(
     (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`

@@ -76,7 +76,7 @@ export const articles: Article[] = [
         'meme-kanseri-enhertu-is-mahkemesi-karari',
         'mide-kanseri-enhertu-idare-mahkemesi-karari',
         'adenoid-kistik-karsinom-enhertu-is-mahkemesi-karari',
-        'meme-kanseri-enhertu-is-mahkemesi-karari-2',
+        'meme-kanseri-enhertu-is-mahkemesi-ihtiyati-tedbir-karari',
       ],
     },
     tr: {
@@ -139,7 +139,7 @@ VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyalarda Enhertu'ya ilişki
 - [Meme kanseri — Ankara 33. İş Mahkemesi gerekçeli kararı](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari): Mahkeme, sağlık kurulu raporunda ilacın hayati öneme haiz olduğu ve muadilinin bulunmadığının belirtilmesi üzerine ilaç bedelinin kesintisiz karşılanması gerektiğinin tespitine ve dava öncesi ödenen bedelin yasal faiziyle iadesine karar vermiştir.
 - [Mide kanseri — İdare mahkemesi yürütmenin durdurulması kararı](/tr/kararlarimiz/mide-kanseri-enhertu-idare-mahkemesi-karari): Ret işleminin yürütmesi teminatsız olarak durdurulmuştur.
 - [Adenoid kistik karsinom — Ankara 87. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/adenoid-kistik-karsinom-enhertu-is-mahkemesi-karari): İlacın 6 ay süreyle SGK tarafından karşılanmasına tedbiren karar verilmiştir.
-- [Meme kanseri — Ankara 27. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari-2): İlaç bedelinin ön inceleme duruşmasına kadar SGK tarafından karşılanmasına tedbiren karar verilmiştir.
+- [Meme kanseri — Ankara 27. İş Mahkemesi ihtiyati tedbir kararı](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-ihtiyati-tedbir-karari): İlaç bedelinin ön inceleme duruşmasına kadar SGK tarafından karşılanmasına tedbiren karar verilmiştir.
 
 Tedbir ve yürütmenin durdurulması kararları geçici nitelikte ara kararlardır; davanın esasına ilişkin kesin bir sonuç anlamına gelmez. Her dosya kendi tıbbi ve hukuki koşulları içinde değerlendirilir.
 
@@ -157,9 +157,9 @@ Tedbir ve yürütmenin durdurulması kararları geçici nitelikte ara kararlard�
 
 Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Enhertu'nun SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
       `.trim(),
-      seoTitle: 'Enhertu SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk',
+      seoTitle: 'Enhertu Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Enhertu'nun SGK tarafından karşılanıp karşılanmadığı, Türkiye'deki ruhsatlı endikasyonları, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+        "Enhertu 100 mg flakon fiyatı 44.538,10 TL (2026). İlaç SGK ödeme listesinde değil; bedelin SGK'dan alınması için dava yolu ve ihtiyati tedbir.",
       faq: [
         {
           question: "Enhertu SGK ödeme listesinde var mı?",
@@ -275,7 +275,7 @@ At VGS Hukuk & Danışmanlık, we publish the anonymised full texts of decisions
 - [Breast cancer — reasoned judgment of the Ankara 33rd Labour Court](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari): Upon the health board report stating that the drug was of vital importance and had no equivalent, the court ruled that the drug cost must be covered without interruption and that the amount paid before the lawsuit be refunded with statutory interest.
 - [Gastric cancer — stay of execution decision of the administrative court](/tr/kararlarimiz/mide-kanseri-enhertu-idare-mahkemesi-karari): The execution of the refusal was stayed without security.
 - [Adenoid cystic carcinoma — interim injunction of the Ankara 87th Labour Court](/tr/kararlarimiz/adenoid-kistik-karsinom-enhertu-is-mahkemesi-karari): The court ordered, as an interim measure, that the drug be covered by SGK for 6 months.
-- [Breast cancer — interim injunction of the Ankara 27th Labour Court](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari-2): The court ordered, as an interim measure, that the drug cost be covered by SGK until the preliminary hearing.
+- [Breast cancer — interim injunction of the Ankara 27th Labour Court](/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-ihtiyati-tedbir-karari): The court ordered, as an interim measure, that the drug cost be covered by SGK until the preliminary hearing.
 
 Interim injunctions and stay of execution decisions are temporary interlocutory decisions; they do not constitute a final outcome on the merits of the case. Each file is assessed within its own medical and legal circumstances.
 
@@ -459,9 +459,9 @@ Kararlar ilk derece kararlarıdır ve kanun yolu açıktır. Her dosya kendi tı
 
 Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. SUT koşulları ve fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Keytruda'nın SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
       `.trim(),
-      seoTitle: 'Keytruda SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk',
+      seoTitle: 'Keytruda Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Keytruda'nın SGK tarafından hangi kanser türlerinde karşılandığı, kapsam dışı kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+        "Keytruda 100 mg flakon fiyatı 88.783,52 TL (2026). SGK yalnızca 6 endikasyonda karşılıyor; kapsam dışı kullanımda ilaç bedeli için dava yolu.",
       faq: [
         {
           question: "Keytruda SGK ödeme listesinde var mı?",

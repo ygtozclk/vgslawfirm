@@ -45,7 +45,7 @@ function getCopy(locale: Locale) {
         faqHeading: 'Frequently Asked Questions',
       }
     : {
-        seoTitle: 'SGK İlaç Davası — Kanser İlacı Bedeli Nasıl Alınır?',
+        seoTitle: 'SGK İlaç Davası 2026: Kanser İlacı Bedeli, Dilekçe ve Görevli Mahkeme',
         seoDescription:
           "SGK'nın karşılamadığı kanser ilaçları için SGK ilaç davası: idare ve iş mahkemesinde dava, ihtiyati tedbir, gerekli belgeler, süreler ve kararlar.",
         heading: "SGK İlaç Davası: Kanser İlacı Bedelinin SGK'dan Alınması",
@@ -94,19 +94,32 @@ export async function generateMetadata({
   }
 }
 
-// **bold** -> <strong>
+// **bold** -> <strong>, [label](/internal/path) -> <Link>
 function Inline({ text }: { text: string }) {
   return (
     <>
-      {text.split(/(\*\*[^*]+\*\*)/).map((part, i) =>
-        part.startsWith('**') && part.endsWith('**') ? (
-          <strong key={i} className="font-semibold text-ink">
-            {part.slice(2, -2)}
-          </strong>
-        ) : (
-          part
-        )
-      )}
+      {text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\(\/[^)\s]+\))/).map((part, i) => {
+        if (part.startsWith('**') && part.endsWith('**')) {
+          return (
+            <strong key={i} className="font-semibold text-ink">
+              {part.slice(2, -2)}
+            </strong>
+          )
+        }
+        const link = part.match(/^\[([^\]]+)\]\((\/[^)\s]+)\)$/)
+        if (link) {
+          return (
+            <Link
+              key={i}
+              href={link[2]}
+              className="font-medium text-ink underline underline-offset-4 transition-colors hover:text-gold-500"
+            >
+              {link[1]}
+            </Link>
+          )
+        }
+        return part
+      })}
     </>
   )
 }

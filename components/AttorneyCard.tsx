@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import type { Attorney } from '@/content/team'
 import type { Dictionary } from '@/lib/i18n'
+import { toE164 } from '@/lib/site'
 
 interface AttorneyCardProps {
   attorney: Attorney
@@ -65,7 +66,7 @@ export default function AttorneyCard({ attorney, locale, dict }: AttorneyCardPro
         </a>
         {attorney.contact.phone && (
           <a
-            href={`tel:${attorney.contact.phone.replace(/\s/g, '')}`}
+            href={`tel:${toE164(attorney.contact.phone)}`}
             className="flex items-center gap-1.5 text-sm text-slate hover:text-gold-500 transition-colors"
             aria-label={`${dict.phone}: ${attorney.contact.phone}`}
           >
@@ -148,7 +149,7 @@ export default function AttorneyCard({ attorney, locale, dict }: AttorneyCardPro
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-slate">{dict.phone}</dt>
                 <dd className="mt-1">
-                  <a href={`tel:${attorney.contact.phone.replace(/\s/g, '')}`} className="text-ink hover:text-gold-500 transition-colors">
+                  <a href={`tel:${toE164(attorney.contact.phone)}`} className="text-ink hover:text-gold-500 transition-colors">
                     {attorney.contact.phone}
                   </a>
                 </dd>

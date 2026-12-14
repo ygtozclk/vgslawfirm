@@ -30,6 +30,9 @@ const nextConfig: NextConfig = {
     // Eski yer tutucu Enhertu makalesi → yeni Enhertu makalesi
     { source: '/tr/yayinlar/trastuzumab-derukstekan-sgk-ilac-bedeli', destination: '/tr/yayinlar/enhertu-sgk-karsiliyor-mu', permanent: true },
     { source: '/en/yayinlar/trastuzumab-derukstekan-sgk-ilac-bedeli', destination: '/en/yayinlar/enhertu-sgk-karsiliyor-mu', permanent: true },
+    // Ayrı karar (ihtiyati tedbir ara kararı) — anlamsız "-2" slug'ından yeni slug'a
+    { source: '/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari-2', destination: '/tr/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-ihtiyati-tedbir-karari', permanent: true },
+    { source: '/en/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-karari-2', destination: '/en/kararlarimiz/meme-kanseri-enhertu-is-mahkemesi-ihtiyati-tedbir-karari', permanent: true },
     // Wix contact
     { source: '/iletisim', destination: '/tr/iletisim', permanent: true },
     // İçtihat sayfaları: dava numarası bazlı eski slug'lardan konu bazlı yeni slug'lara 301
@@ -45,6 +48,13 @@ const nextConfig: NextConfig = {
     { source: '/en/ictihat/ygt-10hd-2025-3244', destination: '/en/ictihat/kanser-ilaci-davasinin-acilmamis-sayilmasi', permanent: true },
     { source: '/tr/ictihat/ygt-10hd-2024-10976', destination: '/tr/ictihat/ihtiyati-tedbirin-kaldirilmasi', permanent: true },
     { source: '/en/ictihat/ygt-10hd-2024-10976', destination: '/en/ictihat/ihtiyati-tedbirin-kaldirilmasi', permanent: true },
+    // Eski Wix ?lang=en kök adresi → İngilizce anasayfa (tek adım)
+    {
+      source: '/',
+      has: [{ type: 'query', key: 'lang', value: 'en' }],
+      destination: '/en',
+      permanent: true,
+    },
     // Root → Turkish, permanent (308)
     { source: '/', destination: '/tr', permanent: true },
   ],

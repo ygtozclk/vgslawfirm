@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Dictionary } from '@/lib/i18n'
-import { site } from '@/lib/site'
+import { site, telHref } from '@/lib/site'
 import VgsLogo from './VgsLogo'
 
 interface FooterProps {
@@ -106,7 +106,7 @@ export default function Footer({ locale, dict }: FooterProps) {
             </h3>
             <address className="flex flex-col gap-3 not-italic text-sm text-mist-2">
               <span className="leading-relaxed">{address}</span>
-              <a href={`tel:${phone.replace(/\s/g, '')}`} className="hover:text-gold-300 transition-colors">
+              <a href={telHref} className="hover:text-gold-300 transition-colors">
                 {phone}
               </a>
               <a href={`mailto:${email}`} className="hover:text-gold-300 transition-colors break-all">

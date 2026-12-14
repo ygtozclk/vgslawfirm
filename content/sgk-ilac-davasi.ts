@@ -1,6 +1,7 @@
 // Static copy for the /sgk-ilac-davasi pillar page. Bodies are plain text —
 // blank lines separate blocks; a block whose lines start with "1. " renders as
-// an ordered list, "- " as a bullet list, and **text** as bold. A section or
+// an ordered list, "- " as a bullet list, **text** as bold and
+// [label](/internal/path) as an internal link. A section or
 // FAQ item that is empty for the current locale is not rendered; the FAQPage
 // JSON-LD is only emitted once at least one FAQ item exists.
 
@@ -49,7 +50,9 @@ Uygulamada SGK'nın ret gerekçeleri genellikle ilacın Bedeli Ödenecek İlaçl
     id: 'gorevli-mahkeme',
     heading: { tr: 'İş Mahkemesi mi, İdare Mahkemesi mi?', en: 'Labour Court or Administrative Court?' },
     body: {
-      tr: `Görevli mahkeme hastanın sigortalılık statüsüne göre belirlenir. Uygulamada 4/a (SSK) ve 4/b (Bağ-Kur) kapsamındaki sigortalılar ve bunların bakmakla yükümlü olduğu kişiler bakımından davalar iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler bakımından ise idare mahkemesinde görülmektedir. Yanlış mahkemede dava açılması zaman kaybına yol açabileceğinden, statünün dava öncesinde doğru tespit edilmesi önemlidir.`,
+      tr: `Görevli mahkeme hastanın sigortalılık statüsüne göre belirlenir. Uygulamada 4/a (SSK) ve 4/b (Bağ-Kur) kapsamındaki sigortalılar ve bunların bakmakla yükümlü olduğu kişiler bakımından davalar iş mahkemesinde, kamu görevlileri ve Emekli Sandığı kapsamındaki kişiler bakımından ise idare mahkemesinde görülmektedir. Yanlış mahkemede dava açılması zaman kaybına yol açabileceğinden, statünün dava öncesinde doğru tespit edilmesi önemlidir.
+
+Davanın hangi yer mahkemesinde açılacağına (yetkili mahkeme) ilişkin Yargıtay'ın yaklaşımı için: [Kanser İlacı Davasında Yetkili Mahkeme — Yargıtay Kararı](/tr/ictihat/kanser-ilaci-yetkili-mahkeme).`,
       en: '',
     },
   },

@@ -5,6 +5,7 @@ import { getDictionary, hasLocale } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n'
 import { team, getAttorneyBySlug } from '@/content/team'
 import { getArticlesByAuthor } from '@/content/articles'
+import { toE164 } from '@/lib/site'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import CTASection from '@/components/CTASection'
 import { attorneyProfileUrl, clip, personNode, titleWithBrand, MAX_DESCRIPTION } from '@/lib/seo'
@@ -201,7 +202,7 @@ export default async function AttorneyProfilePage({
                 {attorney.contact.phone && (
                   <li>
                     <a
-                      href={`tel:${attorney.contact.phone.replace(/\s/g, '')}`}
+                      href={`tel:${toE164(attorney.contact.phone)}`}
                       className="text-ink transition-colors hover:text-gold-500"
                     >
                       {attorney.contact.phone}

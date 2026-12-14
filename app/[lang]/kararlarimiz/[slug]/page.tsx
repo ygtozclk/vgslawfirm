@@ -12,6 +12,7 @@ import ReadingProgress from '@/components/ReadingProgress'
 import KararBody from '@/components/KararBody'
 import KararCard from '@/components/KararCard'
 import Byline from '@/components/Byline'
+import ContactBox from '@/components/ContactBox'
 import { clip, kararSeoTitle, orgRef, MAX_DESCRIPTION } from '@/lib/seo'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.vgshukuk.com'
@@ -86,6 +87,27 @@ export default async function KararDetailPage({
       : relatedArticle.tr
     : undefined
 
+  // Box above the decision text: the drug's article when one exists,
+  // otherwise the SGK ilaç davası pillar.
+  const drugShortName = relatedArticle?.drugName
+    ? relatedArticle.drugName[locale].replace(/\s*\(.*\)$/, '')
+    : ''
+  const guideLink = relatedArticle
+    ? {
+        href: `/${locale}/yayinlar/${relatedArticle.slug}`,
+        lead: tr
+          ? 'Bu ilacın SGK durumu, 2026 fiyatı ve dava süreci'
+          : "This drug's SGK status, 2026 price and litigation process",
+        label: tr ? `${drugShortName} SGK Karşılıyor mu?` : `Does SGK Cover ${drugShortName}?`,
+      }
+    : {
+        href: `/${locale}/sgk-ilac-davasi`,
+        lead: tr
+          ? 'SGK ilaç davasının işleyişi, gerekli belgeler ve görevli mahkeme'
+          : 'How an SGK drug lawsuit works, required documents and the competent court',
+        label: tr ? 'SGK İlaç Davası rehberi' : 'SGK Drug Lawsuit guide',
+      }
+
   const relatedKararlar = getRelatedKararlar(karar)
   const about = drugAboutNode(getDrugForKarar(karar), 'tr')
 
@@ -94,7 +116,6 @@ export default async function KararDetailPage({
     ctaText: tr
       ? 'Benzer bir durumla karşı karşıyaysanız bizimle iletişime geçin.'
       : 'If you are facing a similar situation, get in touch with us.',
-    ctaContact: tr ? 'İletişim Sayfası' : 'Contact Page',
     relatedKararlarHeading: tr ? 'İlgili Kararlar' : 'Related Decisions',
     back: tr ? 'Emsal Kararlara Dön' : 'Back to Precedent Decisions',
     relatedArticleHeading: tr ? 'İlgili Hukuki Rehber' : 'Related Legal Guide',
@@ -195,29 +216,27 @@ export default async function KararDetailPage({
             </section>
           )}
 
+          {/* Drug guide box — sends karar-page traffic to the drug article
+              (or the pillar when the drug has no article yet) */}
+          <aside
+            className="rounded-sm border border-gold-500/50 bg-paper-2 px-6 py-5"
+            aria-label={labels.relatedArticleHeading}
+          >
+            <p className="text-sm text-slate leading-relaxed">
+              {guideLink.lead} →{' '}
+              <Link
+                href={guideLink.href}
+                className="font-semibold text-ink underline underline-offset-4 transition-colors hover:text-gold-500"
+              >
+                {guideLink.label}
+              </Link>
+            </p>
+          </aside>
+
           <KararBody body={karar.body} mahkemeTuru={karar.mahkemeTuru} />
 
           {/* Contact CTA */}
-          <aside
-            className="flex flex-col gap-5 rounded-sm bg-paper-2 px-6 py-6 sm:flex-row sm:items-center sm:justify-between md:px-8"
-            aria-label={labels.ctaContact}
-          >
-            <p className="text-body font-medium text-ink leading-relaxed">{labels.ctaText}</p>
-            <div className="flex flex-shrink-0 flex-wrap gap-3">
-              <Link
-                href={`/${locale}/iletisim`}
-                className="inline-flex items-center rounded-sm bg-gold-500 px-5 py-2.5 text-sm font-semibold text-night-900 transition-colors hover:bg-gold-300"
-              >
-                {labels.ctaContact}
-              </Link>
-              <a
-                href={`tel:${site.phone.replace(/\s/g, '')}`}
-                className="inline-flex items-center rounded-sm border border-night-900/20 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-gold-500 hover:text-gold-500"
-              >
-                {site.phone}
-              </a>
-            </div>
-          </aside>
+          <ContactBox locale={locale} text={labels.ctaText} />
 
           {/* Related legal guide — links to the matching drug article when one
               exists, otherwise to the /ilaclar hub */}

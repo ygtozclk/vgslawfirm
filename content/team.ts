@@ -1,3 +1,5 @@
+import { site } from '@/lib/site'
+
 export interface Attorney {
   id: string
   // Profile URL: /[lang]/ekibimiz/[slug]; also the JSON-LD Person @id fragment
@@ -65,7 +67,7 @@ export const team: Attorney[] = [
       bar: 'Ankara Bar Association',
     },
     contact: {
-      phone: '+90 539 659 5584',
+      phone: site.phone,
       email: 'baris.urun@vgshukuk.com',
       linkedin: 'https://linkedin.com/in/avbaris',
     },

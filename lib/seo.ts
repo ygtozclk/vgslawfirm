@@ -1,4 +1,4 @@
-import { site, sitePhoneE164 } from './site'
+import { site, sitePhoneE164, toE164 } from './site'
 import { team, plainName, type Attorney } from '@/content/team'
 
 // Title / meta description length limits used across the site.
@@ -129,7 +129,7 @@ export function personNode(attorney: Attorney, locale: string) {
     worksFor: orgRef,
     url: attorneyProfileUrl(attorney.slug, locale),
     email: attorney.contact.email,
-    ...(attorney.contact.phone && { telephone: attorney.contact.phone.replace(/\s/g, '') }),
+    ...(attorney.contact.phone && { telephone: toE164(attorney.contact.phone) }),
     knowsAbout: p.practiceAreas,
     knowsLanguage: p.languages,
     ...(p.education && { alumniOf: { '@type': 'CollegeOrUniversity', name: p.education } }),
