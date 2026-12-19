@@ -279,6 +279,12 @@ export default async function ArticleDetailPage({
   const updatedAt = articleUpdatedAt(article)
   const authorHref = `/${locale}/ekibimiz/${article.authorSlug}`
   const authorNode = personNodeBySlug(article.authorSlug, locale)
+  // Brand only ("Enhertu (Trastuzumab Derukstekan)" → "Enhertu") for the
+  // Short Answer heading, which mirrors the "{Marka} SGK Karşılıyor mu?" query.
+  const brand = article.drugName?.[locale].replace(/\s*\(.*\)\s*$/, '')
+  const shortAnswerHeading = brand
+    ? tr ? `${brand} SGK Karşılıyor mu?` : `Does SGK Cover ${brand}?`
+    : undefined
   const about = drugAboutNode(getDrugForArticle(article.slug), locale)
 
   const disclaimer =
@@ -367,7 +373,12 @@ export default async function ArticleDetailPage({
           />
 
           {content.shortAnswer && (
-            <ShortAnswer locale={locale} text={content.shortAnswer} className="mt-6 max-w-2xl" />
+            <ShortAnswer
+              locale={locale}
+              text={content.shortAnswer}
+              heading={shortAnswerHeading}
+              className="mt-6 max-w-2xl"
+            />
           )}
 
           {article.drugName && <ContactBox locale={locale} dark className="mt-6 max-w-2xl" />}

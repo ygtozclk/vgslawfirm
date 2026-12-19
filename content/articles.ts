@@ -111,7 +111,7 @@ Hayır. Enhertu Türkiye'de ruhsatlı olmasına rağmen, SUT'un "Özel Düzenlem
 
 Uygulamada hastalar ilacı eczaneden kendi bütçeleriyle temin etmekte, ardından ilacın ileriye dönük olarak karşılanması ve ödedikleri bedelin iadesi için hukuki yola başvurmaktadır.
 
-## Enhertu 2026 Fiyatı
+## Enhertu 100 mg Fiyatı 2026 (Trastuzumab Deruxtecan)
 
 Güncel ilaç fiyat listesine göre **Enhertu 100 mg** flakonun perakende satış fiyatı **44.538,10 TL**'dir (2026 yılı ilk yarısı itibarıyla). Fiyat, ilacın Türkiye'ye girdiği Ağustos 2024'te yaklaşık 27.160 TL iken döviz kuruna bağlı güncellemelerle yükselmiştir.
 
@@ -247,7 +247,7 @@ No. Although Enhertu is authorised in Turkey, Article 4.2.14.C of the SUT, title
 
 In practice, patients buy the drug from the pharmacy with their own funds and then take legal action to have the drug covered going forward and to recover the amounts they have paid.
 
-## Enhertu 2026 Price
+## Enhertu 100 mg Price 2026 (Trastuzumab Deruxtecan)
 
 According to the current drug price list, the retail price of an **Enhertu 100 mg** vial is **44,538.10 TL** (as of the first half of 2026). The price was approximately 27,160 TL when the drug entered Turkey in August 2024 and has risen with exchange-rate-linked updates.
 
@@ -421,7 +421,7 @@ Yukarıdaki tabloda yer almayan **tüm kullanımlar** SGK ödeme kapsamı dış�
 
 Bu durumlarda SGK başvuruyu reddetmekte ve hasta ilacı kendi imkanlarıyla temin etmek zorunda kalmaktadır.
 
-## Keytruda 2026 Fiyatı
+## Keytruda 100 mg Fiyatı 2026 (Pembrolizumab)
 
 Güncel ilaç fiyat listesine göre **Keytruda 100 mg/4 ml** flakonun perakende satış fiyatı **88.783,52 TL**'dir (2026 yılı ilk yarısı itibarıyla). Standart doz olan 200 mg için her kürde 2 flakon kullanıldığından **tek kürün maliyeti yaklaşık 177.500 TL**'dir. İlaç genellikle üç haftada bir uygulandığından birkaç aylık tedavinin maliyeti milyonlarca liraya ulaşabilir. Güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
 
@@ -568,7 +568,7 @@ General conditions also apply to these uses: the patient's general condition mus
 
 In these situations SGK rejects the application and the patient has to obtain the drug at their own expense.
 
-## Keytruda 2026 Price
+## Keytruda 100 mg Price 2026 (Pembrolizumab)
 
 According to the current drug price list, the retail price of a **Keytruda 100 mg/4 ml** vial is **88,783.52 TL** (as of the first half of 2026). Since 2 vials are used per cycle for the standard 200 mg dose, **the cost of a single cycle is approximately 177,500 TL**. As the drug is usually administered every three weeks, a few months of treatment can cost millions of lira. We recommend confirming the current price with the pharmacy from which you will obtain the drug.
 
@@ -725,7 +725,7 @@ Yukarıdaki iki kullanım dışında kalan **tüm durumlar** SGK ödeme kapsamı
 
 Bu durumlarda SGK başvuruyu reddetmekte ve hasta ilacı kendi imkanlarıyla temin etmek zorunda kalmaktadır.
 
-## Imfinzi 2026 Fiyatı
+## Imfinzi 500 mg ve 120 mg Fiyatı 2026 (Durvalumab)
 
 Güncel ilaç fiyat listesine göre (2026 yılı ilk yarısı itibarıyla):
 
@@ -772,9 +772,9 @@ Esas kararlar ilk derece kararlarıdır ve kanun yolu açıktır. Tedbir kararla
 
 Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. SUT koşulları ve fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Imfinzi'nin SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
       `.trim(),
-      seoTitle: 'Imfinzi SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk',
+      seoTitle: 'Imfinzi Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Imfinzi'nin SGK tarafından hangi kanser türlerinde karşılandığı, kapsam dışı kullanımlar, 2026 fiyatı ve ilaç bedelinin dava yoluyla talep edilmesi.",
+        "Imfinzi (durvalumab) 500 mg flakon fiyatı 99.990,11 TL (2026). SGK yalnızca 2 endikasyonda ödüyor; diğer kullanımlarda dava yolu ve emsal kararlar.",
       faq: [
         {
           question: "Imfinzi SGK ödeme listesinde var mı?",
@@ -871,7 +871,7 @@ In both uses the drug must be supplied by the hospital in inpatient treatment, p
 
 In these situations SGK refuses the application and the patient has to obtain the drug at their own expense.
 
-## Imfinzi 2026 Price
+## Imfinzi 500 mg and 120 mg Price 2026 (Durvalumab)
 
 According to the current drug price list (as of the first half of 2026):
 
@@ -918,9 +918,9 @@ The decisions on the merits are first-instance decisions and are open to appeal.
 
 This content is for general informational purposes only and does not constitute legal advice. The SUT conditions and price information are valid as of the publication date and may change. To have your specific situation regarding SGK coverage of Imfinzi assessed, you can contact VGS Hukuk & Danışmanlık.
       `.trim(),
-      seoTitle: 'Does SGK Cover Imfinzi? 2026 Price and Litigation | VGS Law',
+      seoTitle: 'Imfinzi Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        "In which cancer types SGK covers Imfinzi, uses outside reimbursement, its 2026 price, and claiming the drug cost through litigation.",
+        "Imfinzi (durvalumab) 500 mg vial price: TRY 99,990.11 (2026). SGK covers only 2 indications; the lawsuit route and precedent decisions for other uses.",
       faq: [
         {
           question: "Is Imfinzi on SGK's reimbursement list?",
@@ -1026,7 +1026,7 @@ Hayır. Lumakras Türkiye'de ruhsatlı olmasına rağmen SUT'ta sotorasib için 
 - Ret, hastanın ruhsattaki tüm koşulları taşıyıp taşımadığından bağımsızdır; KRAS G12C mutasyonu kanıtlanmış ve önceki tedavileri tamamlamış bir hastanın başvurusu da reddedilebilmektedir.
 - Ruhsat ile geri ödeme ayrı süreçlerdir; ilacın ruhsatlı olması SGK'nın ödeme yapacağı anlamına gelmez.
 
-## Lumakras 2026 Fiyatı
+## Lumakras 120 mg Fiyatı 2026 (Sotorasib)
 
 Lumakras 120 mg tablet formunda satılır. Bir aylık tedaviye karşılık gelen kutunun fiyatı **yaklaşık 258.000 TL**'dir (2026 yılı itibarıyla). İlaç her gün kullanıldığından tedavinin yıllık maliyeti **3 milyon TL'yi aşabilmektedir.** Fiyat döviz kuruna bağlı olarak güncellendiğinden, güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
 
@@ -1059,9 +1059,9 @@ Yürütmenin durdurulması kararı geçici nitelikte bir ara karardır; davanın
 
 Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Lumakras'ın SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
       `.trim(),
-      seoTitle: "Lumakras SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk",
+      seoTitle: 'Lumakras Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Lumakras'ın SGK tarafından karşılanıp karşılanmadığı, KRAS G12C mutasyonlu akciğer kanserinde ruhsat koşulları, 2026 fiyatı ve ilaç bedeli için dava.",
+        "Lumakras (sotorasib) 120 mg aylık kutu fiyatı yaklaşık 258.000 TL (2026). SGK ödemiyor; ilaç bedeli için dava yolu, ihtiyati tedbir ve emsal karar.",
       faq: [
         {
           question: "Lumakras SGK ödeme listesinde var mı?",
@@ -1147,7 +1147,7 @@ No. Although Lumakras is licensed in Turkey, the SUT defines no reimbursement co
 - The refusal is independent of whether the patient meets all the conditions in the licence; the application of a patient with a proven KRAS G12C mutation who has completed previous treatments can also be refused.
 - Licensing and reimbursement are separate processes; a drug being licensed does not mean SGK will pay for it.
 
-## Lumakras 2026 Price
+## Lumakras 120 mg Price 2026 (Sotorasib)
 
 Lumakras is sold as 120 mg tablets. The price of a box corresponding to one month of treatment is **approximately TRY 258,000** (as of 2026). Since the drug is used every day, the annual cost of treatment **can exceed TRY 3 million.** As the price is updated in line with the exchange rate, we recommend confirming the current price with the pharmacy from which you will obtain the drug.
 
@@ -1180,9 +1180,9 @@ A stay of execution is a temporary interlocutory decision; it does not mean a fi
 
 This content is for general informational purposes only and does not constitute legal advice. Price information is valid as of the publication date and may change. To have your specific situation regarding SGK coverage of Lumakras assessed, you can contact VGS Hukuk & Danışmanlık.
       `.trim(),
-      seoTitle: "Does SGK Cover Lumakras? 2026 Price and Litigation | VGS Law",
+      seoTitle: 'Lumakras Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        "Whether SGK covers Lumakras, its licensing conditions in KRAS G12C-mutated lung cancer, its 2026 price, and claiming the drug cost through litigation.",
+        "Lumakras (sotorasib) 120 mg monthly box price: about TRY 258,000 (2026). SGK does not cover it; the lawsuit route, interim injunction and a precedent.",
       faq: [
         {
           question: "Is Lumakras on SGK's reimbursement list?",
@@ -1284,7 +1284,7 @@ Hayır. Yulareb Türkiye'de ruhsatlı olmasına rağmen SUT'ta abemasiklib için
 - Ret hem erken evre (adjuvan) hem de metastatik kullanımda verilmektedir.
 - Aynı sınıftaki palbosiklib ve ribosiklib metastatik meme kanserinde SUT koşullarıyla karşılanmakta, ancak abemasiklib bu kapsama alınmamıştır. Erken evre (adjuvan) kullanımda ise bu sınıfın hiçbir ilacı ödeme kapsamında değildir.
 
-## Yulareb 2026 Fiyatı
+## Yulareb 150 mg Fiyatı 2026 (Abemasiklib)
 
 Güncel ilaç fiyat listesine göre **Yulareb 150 mg 42 tablet** kutunun perakende satış fiyatı **62.529,69 TL**'dir (2026 yılı ilk yarısı itibarıyla). Erken evrede ilaç günde iki kez 150 mg kullanıldığından bir kutu yaklaşık 3 hafta yeter. Bu fiyatla **2 yıllık tedavinin maliyeti 2 milyon TL'nin üzerine** çıkmaktadır. Güncel fiyat için ilacı temin edeceğiniz eczaneden teyit almanızı öneririz.
 
@@ -1317,9 +1317,9 @@ VGS Hukuk & Danışmanlık olarak takip ettiğimiz dosyada verilen kararın anon
 
 Bu içerik genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz. Fiyat bilgileri yayın tarihi itibarıyla geçerlidir ve değişebilir. Yulareb'in SGK tarafından karşılanmasına ilişkin somut durumunuzun değerlendirilmesi için VGS Hukuk & Danışmanlık ile iletişime geçebilirsiniz.
       `.trim(),
-      seoTitle: "Yulareb SGK Karşılıyor mu? 2026 Fiyatı ve Dava Süreci | VGS Hukuk",
+      seoTitle: 'Yulareb Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Yulareb'in SGK tarafından karşılanıp karşılanmadığı, erken evre ve metastatik meme kanserinde ruhsat koşulları, 2026 fiyatı ve ilaç bedeli için dava.",
+        "Yulareb (abemasiklib) 150 mg 42 tablet kutu fiyatı 62.529,69 TL (2026). SGK ödemiyor; ilaç bedeli için izlenecek dava yolu ve emsal karar.",
       faq: [
         {
           question: "Yulareb SGK ödeme listesinde var mı?",
@@ -1401,7 +1401,7 @@ No. Although Yulareb is licensed in Turkey, the SUT defines no reimbursement con
 - The refusal is given both in early-stage (adjuvant) and in metastatic use.
 - Palbociclib and ribociclib, in the same class, are covered under SUT conditions in metastatic breast cancer, but abemaciclib has not been brought within this scope. In early-stage (adjuvant) use, none of the drugs in this class is reimbursed.
 
-## Yulareb 2026 Price
+## Yulareb 150 mg Price 2026 (Abemaciclib)
 
 According to the current drug price list, the retail price of a box of **Yulareb 150 mg, 42 tablets** is **TRY 62,529.69** (as of the first half of 2026). In early-stage disease the drug is taken at 150 mg twice a day, so one box lasts about 3 weeks. At this price, **the cost of 2 years of treatment exceeds TRY 2 million**. We recommend confirming the current price with the pharmacy from which you will obtain the drug.
 
@@ -1434,9 +1434,9 @@ An interim injunction is a temporary interlocutory decision; it does not mean a 
 
 This content is for general informational purposes only and does not constitute legal advice. Price information is valid as of the publication date and may change. To have your specific situation regarding SGK coverage of Yulareb assessed, you can contact VGS Hukuk & Danışmanlık.
       `.trim(),
-      seoTitle: "Does SGK Cover Yulareb? 2026 Price and Litigation | VGS Law",
+      seoTitle: 'Yulareb Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        "Whether SGK covers Yulareb, its licensing conditions in early-stage and metastatic breast cancer, its 2026 price, and claiming the drug cost through litigation.",
+        "Yulareb (abemaciclib) 150 mg 42-tablet box price: TRY 62,529.69 (2026). SGK does not cover it; the lawsuit route for the drug cost and a precedent.",
       faq: [
         {
           question: "Is Yulareb on SGK's reimbursement list?",
@@ -1536,7 +1536,7 @@ Perjeta, SUT'un EK-4/A listesinde yer aldığından, **yukarıda sayılan onayl�
 
 Sorun, hastanın klinik tablosunun SUT'ta tarif edilen protokolün tam olarak dışında kalması durumunda ortaya çıkmaktadır. Örneğin ilacın SUT'ta öngörülmeyen bir kombinasyonla, farklı bir tedavi basamağında ya da onaylı olmayan bir endikasyonda kullanılması gerektiği hekim tarafından değerlendirildiğinde, SGK bu talebi "endikasyon dışı kullanım" olarak nitelendirip reddedebilmektedir. Bu noktada hastanın hukuki yola başvurması gündeme gelir.
 
-## Perjeta 2026 Fiyatı
+## Perjeta 420 mg Fiyatı 2026 (Pertuzumab)
 
 Güncel verilere göre Perjeta 420 mg flakonun fiyatı yaklaşık **76.500 TL** seviyesindedir. Tedaviye başlarken uygulanan yükleme dozu, idame dozunun iki katı olduğundan ilk kürün maliyeti yaklaşık **153.000 TL**'ye ulaşmakta, sonraki kürler ise flakon başına belirtilen fiyat üzerinden devam etmektedir. Perjeta genellikle üç haftada bir uygulandığından, tedavinin toplam süresine göre maliyet önemli ölçüde artabilir. Onaylı endikasyonda ve SUT şartlarına uygun kullanıldığında bu maliyetin SGK tarafından karşılanması beklenir; ret halinde ise idari işlemin iptali için dava yolu açıktır.
 
@@ -1565,9 +1565,9 @@ Güncel verilere göre Perjeta 420 mg flakonun fiyatı yaklaşık **76.500 TL** 
 
 Onaylı endikasyondaki haksız retlere ilişkin davalar SUT hükümlerinin açık olması nedeniyle görece daha öngörülebilir sürede ilerleyebilirken, endikasyon dışı kullanım iddiasına dayanan davalarda bilirkişi süreci nedeniyle **6-18 ay** arası bir süre beklenebilir.
       `.trim(),
-      seoTitle: "Perjeta (Pertuzumab) SGK Karşılama Şartları ve Dava Süreci | VGS Hukuk",
+      seoTitle: 'Perjeta Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Perjeta'nın (pertuzumab) hangi HER2 pozitif meme kanseri vakalarında SGK tarafından karşılandığı, onay dışı kullanımlarda izlenecek hukuki yol ve 2026 fiyatı.",
+        "Perjeta (pertuzumab) 420 mg flakon fiyatı yaklaşık 76.500 TL (2026). SGK SUT protokolünde ödüyor; protokol dışı kullanımda ret için dava yolu.",
       faq: [
         {
           question: "Perjeta SGK'nın listesinde mi?",
@@ -1650,7 +1650,7 @@ Because Perjeta is listed in SUT's Annex 4/A, it is covered by SGK **when used i
 
 The problem arises when the patient's clinical picture falls entirely outside the protocol described in SUT — for example, when the treating physician determines that the drug is needed in a combination, treatment line, or indication not foreseen by SUT. In that case SGK may classify the request as "off-label use" and reject it, at which point the patient's legal remedy becomes relevant.
 
-## Perjeta 2026 Price
+## Perjeta 420 mg Price 2026 (Pertuzumab)
 
 Based on current data, a 420 mg vial of Perjeta costs approximately **76,500 TL**. Because the loading dose administered at the start of treatment is double the maintenance dose, the cost of the first cycle reaches approximately **153,000 TL**, with subsequent cycles billed at the per-vial price. Since Perjeta is typically administered every three weeks, the total cost can rise considerably depending on the length of treatment. When used within the approved indication and SUT conditions, this cost is expected to be covered by SGK; if refused, an action to annul the administrative decision is available.
 
@@ -1679,9 +1679,9 @@ Based on current data, a 420 mg vial of Perjeta costs approximately **76,500 TL*
 
 Cases based on an unjustified refusal within the approved indication tend to proceed relatively predictably because the SUT provisions are clear, whereas cases based on off-label use generally take **6 to 18 months** due to the expert examination process.
       `.trim(),
-      seoTitle: 'Does SGK Cover Perjeta (Pertuzumab)? Conditions & Litigation | VGS Law',
+      seoTitle: 'Perjeta Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        'Which HER2-positive breast cancer cases SGK covers for Perjeta (pertuzumab), the legal route for off-label use, and the 2026 price.',
+        "Perjeta (pertuzumab) 420 mg vial price: about TRY 76,500 (2026). SGK pays within the SUT protocol; the lawsuit route if off-protocol use is refused.",
       faq: [
         {
           question: 'Is Perjeta on the SGK reimbursement list?',
@@ -1779,7 +1779,7 @@ SUT'a göre Erbitux'un geri ödeme kapsamına girebilmesi için aranan başlıca
 
 Bu koşullar sağlandığında Erbitux'un bedeli SGK tarafından karşılanır. Ancak SUT açıkça şu sınırı da koymaktadır: **tedavi sırasında hastalıkta ilerleme (progresyon) görülmesi veya birlikte uygulanan kemoterapi rejiminin değiştirilmesi halinde**, Erbitux'un (veya başka bir anti-EGFR tedavinin) bedeli artık geri ödeme kapsamında değildir. Baş-boyun kanserinde de radyoterapi veya kemoterapi ile kombinasyon şartına uyulmadığında aynı sonuç doğar. Uygulamada uyuşmazlıkların büyük kısmı bu sınır noktalarında -yani ilacın SUT'ta tarif edilen "penceresinin" dışına çıkıldığı iddia edilen durumlarda- ortaya çıkmaktadır.
 
-## Erbitux 2026 Fiyatı
+## Erbitux 100 mg Fiyatı 2026 (Setuksimab)
 
 Güncel verilere göre Erbitux 100 mg flakonun satış fiyatı yaklaşık **9.200-9.300 TL** seviyesindedir; 500 mg'lık büyük flakon ise vücut yüzey alanına göre hesaplanan doza bağlı olarak orantılı biçimde daha yüksek bir fiyata sahiptir. Tedavinin haftalık uygulanması nedeniyle, aylık toplam maliyet kullanılan doza göre yüz bin TL'yi aşabilmektedir. Güncel fiyat için eczane veya hastane ile teyit edilmesi önerilir.
 
@@ -1812,9 +1812,9 @@ Erbitux'a ilişkin uyuşmazlıklarda iki farklı senaryo söz konusu olabilir:
 
 SUT kapsamındaki bir hakkın haksız reddine dayanan davalar görece daha hızlı ilerleyebilirken, endikasyon dışı kullanım iddiasına dayanan davalarda bilirkişi süreci nedeniyle ortalama **6-18 ay** arasında bir süre söz konusu olabilir. İhtiyati tedbir talebinin kabulü halinde, tedaviye dava süresince ara verilmeden devam edilebilir.
       `.trim(),
-      seoTitle: 'Erbitux (Setuksimab) SGK Karşılama Şartları ve Dava Süreci | VGS Hukuk',
+      seoTitle: 'Erbitux Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Erbitux'un (setuksimab/cetuximab) SGK tarafından karşılandığı şartlar, karşılanmadığı durumlarda izlenecek hukuki yol, 2026 fiyatı ve gerekli belgeler.",
+        "Erbitux (setuksimab) 100 mg flakon fiyatı yaklaşık 9.200-9.300 TL (2026). SGK SUT şartlarıyla ödüyor; şart dışı kullanımda ret için dava yolu.",
       faq: [
         {
           question: "Erbitux'u SGK her zaman karşılıyor mu?",
@@ -1895,7 +1895,7 @@ According to SUT, the main conditions for Erbitux to be reimbursed are:
 
 When these conditions are met, Erbitux is covered by SGK. However, SUT also clearly sets a limit: **if disease progression is observed during treatment, or the accompanying chemotherapy regimen is changed**, Erbitux (or another anti-EGFR therapy) is no longer within the reimbursement scope. The same result follows in head and neck cancer if the required combination with radiotherapy or chemotherapy is not met. In practice, most disputes arise at these boundary points — situations where the drug is alleged to fall outside the "window" defined in SUT.
 
-## Erbitux 2026 Price
+## Erbitux 100 mg Price 2026 (Cetuximab)
 
 Based on current data, a 100 mg vial of Erbitux costs approximately **9,200-9,300 TL**; the larger 500 mg vial is priced proportionally higher based on the body-surface-area dose calculation. Because treatment is administered weekly, the total monthly cost can exceed one hundred thousand TL depending on the dose used. It is advisable to confirm the current price with a pharmacy or hospital.
 
@@ -1928,9 +1928,9 @@ Two different scenarios may arise in disputes concerning Erbitux:
 
 Cases based on an unjustified refusal within SUT conditions can proceed relatively quickly, while cases alleging off-label use typically take an average of **6 to 18 months** due to the expert examination process. If the request for an interim injunction is granted, treatment can continue without interruption while the case is pending.
       `.trim(),
-      seoTitle: 'Does SGK Cover Erbitux (Cetuximab)? Conditions & Litigation | VGS Law',
+      seoTitle: 'Erbitux Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        'The conditions under which SGK covers Erbitux (cetuximab), the legal route when payment is refused, the 2026 price, and required documents.',
+        "Erbitux (cetuximab) 100 mg vial price: about TRY 9,200-9,300 (2026). SGK pays under SUT conditions; the lawsuit route if other use is refused.",
       faq: [
         {
           question: 'Does SGK always cover Erbitux?',
@@ -2031,7 +2031,7 @@ hallerinde SGK tarafından karşılanmaktadır. Ancak SUT'ta tanımlanan bu şar
 
 Bu nedenle "Bevax'ı SGK karşılıyor mu?" sorusunun tek bir cevabı yoktur; cevap, **hangi kanser türü, hangi tedavi basamağı ve hangi kombinasyonla kullanıldığına** göre değişir.
 
-## Bevax 2026 Fiyatı
+## Bevax 100 mg ve 400 mg Fiyatı 2026 (Bevasizumab)
 
 Bevax, bevasizumab etken maddesini taşıyan biyobenzer bir üründür ve fiyatı, aynı etken maddeye sahip referans ürünle benzer bir bantta seyretmektedir. Güncel referans fiyatlara göre 100 mg flakon yaklaşık **6.000-6.500 TL**, 400 mg flakon ise yaklaşık **23.000 TL** civarındadır. Tedavi protokolüne göre hastanın kilosuna dayalı doz hesaplaması yapıldığından, bir kürün toplam maliyeti kullanılan flakon sayısına göre değişir. Güncel ve kesine yakın fiyat için eczane veya hastane ile teyit edilmesi önerilir.
 
@@ -2057,9 +2057,9 @@ Bevax'ın SUT kapsamındaki bir endikasyonda usulüne uygun reçete edildiği ha
 
 Bevax'a ilişkin SGK davaları, dosyanın SUT kapsamındaki bir endikasyona mı yoksa endikasyon dışı bir kullanıma mı dayandığına göre farklı sürede sonuçlanabilir. SUT kapsamındaki bir endikasyonda haksız ret söz konusuysa süreç görece hızlı ilerleyebilirken, endikasyon dışı kullanımlarda bilirkişi incelemesi nedeniyle süreç **6-18 ay** arasında sürebilir. İhtiyati tedbir talebi kabul edildiğinde, tedavi dava süresince kesintiye uğramadan devam edebilir.
       `.trim(),
-      seoTitle: 'Bevax (Bevasizumab) SGK Karşılama Şartları ve Dava Yolu | VGS Hukuk',
+      seoTitle: 'Bevax Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Bevax'ın (bevasizumab) hangi endikasyonlarda SGK tarafından karşılandığı, karşılanmadığı durumlarda izlenecek hukuki süreç ve güncel fiyat bilgisi.",
+        "Bevax (bevasizumab) 400 mg flakon yaklaşık 23.000 TL, 100 mg flakon 6.000-6.500 TL (2026). SGK yalnızca SUT endikasyonlarında ödüyor; ret halinde dava.",
       faq: [
         {
           question: 'Bevax ile Altuzan arasında SGK ödemesi açısından fark var mı?',
@@ -2145,7 +2145,7 @@ However, when these SUT-defined conditions are exceeded — for example, in a di
 
 For this reason, the question "does SGK cover Bevax?" has no single answer; it depends on **which cancer type, which treatment line, and which combination** it is used with.
 
-## Bevax 2026 Price
+## Bevax 100 mg and 400 mg Price 2026 (Bevacizumab)
 
 Bevax is a biosimilar product containing bevacizumab, and its price tracks a similar band to the reference product containing the same active substance. Based on current reference prices, a 100 mg vial costs approximately **6,000-6,500 TL**, and a 400 mg vial approximately **23,000 TL**. Because dosing is calculated based on the patient's weight according to the treatment protocol, the total cost of a cycle varies with the number of vials used. It is advisable to confirm the current, near-exact price with a pharmacy or hospital.
 
@@ -2171,9 +2171,9 @@ If Bevax is properly prescribed within an indication covered by SUT, SGK's refus
 
 SGK cases concerning Bevax can conclude in different timeframes depending on whether the case is based on an indication covered by SUT or an off-label use. Cases based on an unjustified refusal within SUT's scope can proceed relatively quickly, while off-label cases can take **6 to 18 months** due to the expert examination process. If the request for an interim injunction is granted, treatment can continue without interruption while the case is pending.
       `.trim(),
-      seoTitle: 'Does SGK Cover Bevax (Bevacizumab)? Coverage & Litigation | VGS Law',
+      seoTitle: 'Bevax Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        'Which indications SGK covers for Bevax (bevacizumab), the legal process when coverage is refused, and current pricing.',
+        "Bevax (bevacizumab) 400 mg vial about TRY 23,000, 100 mg vial TRY 6,000-6,500 (2026). SGK pays only SUT indications; the lawsuit route if refused.",
       faq: [
         {
           question: 'Is there a difference between Bevax and Altuzan in terms of SGK payment?',
@@ -2271,7 +2271,7 @@ Trodelvy, Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) nezdinde ruhsatlı bir
 - İlaç, çoğunlukla **yurt dışından temin edilen bir ilaç** statüsündedir ve reçete edilen hastalar bedeli önce kendi imkanlarıyla ödemek durumunda kalmaktadır.
 - Reçete eden onkoloji uzmanının, ilacın hastanın tedavisi için tıbben zorunlu olduğunu belgeleyen bir sağlık kurulu raporu düzenlemesi, sonraki hukuki süreç açısından önem taşımaktadır.
 
-## Trodelvy 2026 Fiyatı
+## Trodelvy 180 mg Fiyatı 2026 (Sacituzumab Govitecan)
 
 Trodelvy, ithal bir ilaç olduğu için fiyatı döviz kuruna bağlı olarak değişkenlik göstermektedir ve piyasada tek bir sabit liste fiyatı bulunmamaktadır. Uluslararası kaynaklara göre 180 mg'lık bir flakonun maliyeti yaklaşık **1.100-1.200 ABD Doları** bandındadır; tedavi protokolüne göre bir kürde birden fazla flakon kullanılabildiğinden, aylık tedavi maliyeti yüz binlerce TL'yi bulabilmektedir. Güncel ve kesin fiyat bilgisi için ilacı temin eden eczane veya hastane ile doğrudan teyit yapılması önerilir; bu tür ithal ürünlerde fiyatlar kur hareketlerine bağlı olarak sık aralıklarla değişebilmektedir.
 
@@ -2316,9 +2316,9 @@ Mahkeme, dosyayı genellikle üniversitelerin tıbbi onkoloji birimlerinden bili
 
 SGK'ya karşı açılan ilaç davaları uygulamada ortalama **6 ay ile 18 ay** arasında sonuçlanmaktadır; bu süre mahkemenin iş yoğunluğuna ve bilirkişi sürecine göre değişebilir. İlaç bedelinin geri alınmasına ilişkin taleplerde, 5510 sayılı Kanun'un 97. maddesi uyarınca **5 yıllık zamanaşımı** söz konusudur ve süre, ödemenin yapıldığı veya SGK'nın ödemeyi reddettiği tarihten itibaren işlemeye başlar.
       `.trim(),
-      seoTitle: 'Trodelvy (Sacituzumab Govitecan) SGK Karşılıyor mu? | VGS Hukuk',
+      seoTitle: 'Trodelvy Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Trodelvy'nin SGK tarafından karşılanıp karşılanmadığı, 2026 güncel fiyatı, TİTCK onay süreci ve ilaç bedelinin dava yoluyla geri alınması.",
+        "Trodelvy (sasituzumab govitekan) 180 mg flakon fiyatı yaklaşık 1.100-1.200 ABD Doları (2026). SGK ödemiyor; ilaç bedeli için dava yolu ve tedbir.",
       faq: [
         {
           question: "Trodelvy'yi SGK hiç karşılamıyor mu?",
@@ -2400,7 +2400,7 @@ Although Trodelvy is licensed by the Turkish Medicines and Medical Devices Agenc
 - The drug is largely treated as one **procured from abroad**, and prescribed patients must initially cover the cost themselves.
 - It is important for subsequent legal proceedings that the prescribing oncologist issues a health board report documenting that the drug is medically necessary for the patient's treatment.
 
-## Trodelvy 2026 Price
+## Trodelvy 180 mg Price 2026 (Sacituzumab Govitecan)
 
 As an imported drug, Trodelvy's price fluctuates with the exchange rate and there is no single fixed list price on the market. According to international sources, a 180 mg vial costs approximately **1,100-1,200 USD**; since more than one vial may be used per cycle depending on the treatment protocol, the monthly treatment cost can reach hundreds of thousands of TL. It is advisable to confirm the current, exact price directly with the pharmacy or hospital supplying the drug, as prices for such imported products can change frequently with currency movements.
 
@@ -2445,9 +2445,9 @@ The court typically refers the file to experts from university medical oncology 
 
 Drug cases filed against SGK generally conclude within an average of **6 to 18 months** in practice; this period can vary depending on the court's workload and the expert examination process. For claims to reclaim the drug cost, a **5-year limitation period** applies under Article 97 of Law No. 5510, running from the date payment was made or SGK refused payment.
       `.trim(),
-      seoTitle: 'Does SGK Cover Trodelvy (Sacituzumab Govitecan)? | VGS Law',
+      seoTitle: 'Trodelvy Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        'Whether SGK covers Trodelvy, its current 2026 price, the TİTCK approval process, and reclaiming the drug cost through litigation.',
+        "Trodelvy (sacituzumab govitecan) 180 mg vial price: about USD 1,100-1,200 (2026). SGK does not cover it; the lawsuit route and interim injunction.",
       faq: [
         {
           question: "Does SGK not cover Trodelvy at all?",
@@ -2546,7 +2546,7 @@ Evet. Pemetreksed etken maddeli ürünler (Prexet dahil), SUT'un ilgili maddeler
 
 Bu gibi durumlarda SGK, ödemeyi kısmen veya tamamen reddedebilmekte ya da inceleme sürecini uzatarak fiilen gecikmeye yol açabilmektedir.
 
-## Prexet 2026 Fiyatı
+## Prexet 100 mg ve 500 mg Fiyatı 2026 (Pemetreksed Disodyum)
 
 Güncel verilere göre Prexet 100 mg flakonun fiyatı yaklaşık **6.750 TL**, 500 mg flakonun fiyatı ise yaklaşık **33.250 TL** seviyesindedir. Doz, hastanın vücut yüzey alanına göre hesaplandığından toplam kür maliyeti kullanılan flakon kombinasyonuna göre değişmektedir. SUT şartlarına uygun kullanımda bu bedelin SGK tarafından karşılanması esastır.
 
@@ -2576,9 +2576,9 @@ Eğer uyuşmazlık SUT'ta hiç tanımlanmayan bir kullanım biçimine (gerçek a
 
 SUT kapsamındaki bir hakkın haksız reddine dayanan davalar, konunun teknik olarak daha sınırlı olması nedeniyle görece daha kısa sürede sonuçlanabilirken, gerçek anlamda endikasyon dışı kullanım iddiası içeren dosyalarda bilirkişi süreci nedeniyle **6-18 ay** arası bir süre söz konusu olabilir.
       `.trim(),
-      seoTitle: 'Prexet (Pemetreksed Disodyum) SGK Karşılama Durumu | VGS Hukuk',
+      seoTitle: 'Prexet Fiyatı 2026 ve SGK Karşılıyor mu? | VGS Hukuk',
       seoDescription:
-        "Prexet'in (pemetreksed disodyum) SGK tarafından genel karşılanma durumu, ret veya gecikme yaşandığında izlenecek hukuki yol, gerekli belgeler ve 2026 fiyatı.",
+        "Prexet (pemetreksed disodyum) 500 mg flakon yaklaşık 33.250 TL, 100 mg 6.750 TL (2026). SGK SUT koşullarıyla ödüyor; ret veya gecikmede dava yolu.",
       faq: [
         {
           question: "Prexet'i SGK genel olarak karşılıyor mu?",
@@ -2660,7 +2660,7 @@ Yes. Products containing pemetrexed (including Prexet) are **paid for by SGK** w
 
 In such cases, SGK may partially or fully refuse payment, or effectively cause a delay by prolonging the review process.
 
-## Prexet 2026 Price
+## Prexet 100 mg and 500 mg Price 2026 (Pemetrexed Disodium)
 
 Based on current data, a 100 mg vial of Prexet costs approximately **6,750 TL**, and a 500 mg vial approximately **33,250 TL**. Since dosing is calculated based on the patient's body surface area, the total cost of a cycle varies with the vial combination used. When used in accordance with SUT conditions, this cost is, in principle, covered by SGK.
 
@@ -2690,9 +2690,9 @@ If the dispute is based on a mode of use not defined in SUT at all (genuine off-
 
 Cases based on an unjustified refusal of a right covered by SUT can conclude relatively quickly, as the matter is technically more limited, while files genuinely alleging off-label use can take **6 to 18 months** due to the expert examination process.
       `.trim(),
-      seoTitle: 'Does SGK Cover Prexet (Pemetrexed Disodium)? | VGS Law',
+      seoTitle: 'Prexet Price 2026 and SGK Coverage | VGS Law',
       seoDescription:
-        "Prexet's (pemetrexed disodium) general SGK coverage status, the legal route in case of refusal or delay, required documents, and the 2026 price.",
+        "Prexet (pemetrexed disodium) 500 mg vial about TRY 33,250, 100 mg TRY 6,750 (2026). SGK pays under SUT conditions; the lawsuit route if refused or delayed.",
       faq: [
         {
           question: 'Does SGK generally cover Prexet?',

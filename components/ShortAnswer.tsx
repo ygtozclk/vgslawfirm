@@ -1,13 +1,16 @@
 interface ShortAnswerProps {
   locale: string
   text: string
+  // Overrides the default "Kısa Cevap" / "Short Answer" label, e.g. with the
+  // exact search question ("Enhertu SGK Karşılıyor mu?") on drug articles.
+  heading?: string
   className?: string
 }
 
 // Highlighted "Kısa Cevap" box under the H1 + byline of article and pillar
 // pages — a self-contained answer passage for search snippets and AI answers.
-export default function ShortAnswer({ locale, text, className = '' }: ShortAnswerProps) {
-  const heading = locale === 'en' ? 'Short Answer' : 'Kısa Cevap'
+export default function ShortAnswer({ locale, text, heading: headingProp, className = '' }: ShortAnswerProps) {
+  const heading = headingProp ?? (locale === 'en' ? 'Short Answer' : 'Kısa Cevap')
   return (
     <section
       aria-label={heading}
